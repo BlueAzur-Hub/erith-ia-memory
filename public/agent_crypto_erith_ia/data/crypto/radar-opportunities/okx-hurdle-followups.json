@@ -3189,7 +3189,21 @@
       "contract_identity_proven": false,
       "orders_enabled": false,
       "executed_order": false,
-      "followups": []
+      "followups": [
+        {
+          "observed_at_utc": "2026-11-28T20:52:01Z",
+          "observed_bid_usdt": "0.03731",
+          "observed_bid_change_pct": -3.9886,
+          "status": "INSUFFICIENT_BEST_BID_DEPTH",
+          "real_orders": 0,
+          "orders_enabled": false,
+          "execution_proven": false,
+          "liquidity_at_other_levels_unknown": true,
+          "hypothetical_pnl_usdt": null,
+          "window": "24h",
+          "elapsed_hours": 26.72
+        }
+      ]
     },
     {
       "id": "nesa|2026-11-27",
@@ -3208,7 +3222,23 @@
       "contract_identity_proven": false,
       "orders_enabled": false,
       "executed_order": false,
-      "followups": []
+      "followups": [
+        {
+          "observed_at_utc": "2026-11-28T20:52:01Z",
+          "observed_bid_usdt": "0.2654",
+          "observed_bid_change_pct": 7.93,
+          "status": "QUOTE_ABOVE_HYPOTHETICAL_HURDLE",
+          "real_orders": 0,
+          "orders_enabled": false,
+          "execution_proven": false,
+          "liquidity_at_other_levels_unknown": true,
+          "hypothetical_pnl_usdt": "7.02142093",
+          "hypothetical_pnl_pct": 7.0216,
+          "bid_depth_proven_for_hypothetical_size": true,
+          "window": "24h",
+          "elapsed_hours": 26.72
+        }
+      ]
     }
   ]
 }
