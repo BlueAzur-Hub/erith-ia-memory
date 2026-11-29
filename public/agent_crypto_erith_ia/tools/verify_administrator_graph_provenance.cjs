@@ -6,7 +6,7 @@ const root=path.join(__dirname,"..","administrator");
 const app=fs.readFileSync(path.join(root,"app.js"),"utf8");
 const build=JSON.parse(fs.readFileSync(path.join(root,"build.json"),"utf8"));
 const html=fs.readFileSync(path.join(root,"index.html"),"utf8");
-assert.match(build.build,/^\\d+\\.\\d+\\.\\d+$/);
+assert.match(build.build,/^\d+\.\d+\.\d+$/);
 assert.equal(build.engine,"38.15.11");
 assert.equal(typeof build.terrain_verified,"boolean");
 assert.ok(html.includes(`./app.js?v=${build.build}`));
