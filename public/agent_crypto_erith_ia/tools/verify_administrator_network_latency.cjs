@@ -19,6 +19,7 @@ const ctx={state,Date,DOMException,AbortController,setTimeout,clearTimeout,queue
   ATLAS_NETWORK_MAX_CHART:2,ATLAS_NETWORK_MAX_OTHER:1,
   ATLAS_NETWORK_WAIT_TIMEOUT_MS:1000,ATLAS_CHART_DIRECT_TIMEOUT_MS:100,
   atlasChartAbortError:()=>Object.assign(new Error("aborted"),{name:"AbortError"}),
+  atlasCoinGeckoObserve:()=>{},
   fetch:async()=>({ok:true,json:async()=>({ok:true})})};
 vm.createContext(ctx);vm.runInContext(funcs,ctx);
 const soon=()=>new Promise(resolve=>setImmediate(resolve));
@@ -59,9 +60,9 @@ async function testNetwork(){
  console.log("PASS: two bounded chart lanes, market slot, abort, HTTP timeout after permit");
 }
 async function testNativeCache(){
- const n=fs.readFileSync(path.join(__dirname,"../administrator/js/graph-native-usd-406520.js"),"utf8");
+ const n=fs.readFileSync(path.join(__dirname,"../administrator/js/graph-native-usd.js"),"utf8");
  const at=n.indexOf("async function cmp(c,p,opt={}){");
- const end=n.indexOf("\nasync function scan(",at);
+ const end=n.indexOf("\nfunction live(",at);
  assert.ok(at>=0&&end>at,"actual native USD comparison function missing");
  let requests=0,storedCurrency="USD",stale=false,lookups=[];
  const usd={currency:"USD",series:[[100,40],[200,42]],integrity:{ok:true}};
