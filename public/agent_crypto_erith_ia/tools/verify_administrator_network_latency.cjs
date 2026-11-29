@@ -19,6 +19,7 @@ const ctx={state,Date,DOMException,AbortController,setTimeout,clearTimeout,queue
   ATLAS_NETWORK_MAX_CHART:2,ATLAS_NETWORK_MAX_OTHER:1,
   ATLAS_NETWORK_WAIT_TIMEOUT_MS:1000,ATLAS_CHART_DIRECT_TIMEOUT_MS:100,
   atlasChartAbortError:()=>Object.assign(new Error("aborted"),{name:"AbortError"}),
+  atlasCoinGeckoReserve:async()=>{},
   atlasCoinGeckoObserve:()=>{},
   fetch:async()=>({ok:true,json:async()=>({ok:true})})};
 vm.createContext(ctx);vm.runInContext(funcs,ctx);
