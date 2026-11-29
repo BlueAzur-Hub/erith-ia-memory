@@ -5,10 +5,10 @@ const fs = require("node:fs");
 const path = require("node:path");
 const root = path.resolve(__dirname, "../administrator");
 const app = fs.readFileSync(path.join(root,"app.js"),"utf8");
-// Older USD asset is an existing repository dependency, not delivered or renamed
-// in this scoped candidate.  Its runtime contract is unchanged.
-const usdPath = path.join(root, "js/graph-native-usd-406520.js");
-const usd = fs.existsSync(usdPath) ? fs.readFileSync(usdPath,"utf8") : null;
+// Stable USD graph owner used by the current Administrator runtime.
+const usdPath = path.join(root, "js/graph-native-usd.js");
+assert.ok(fs.existsSync(usdPath),"missing current graph-native-usd.js");
+const usd = fs.readFileSync(usdPath,"utf8");
 const capture = (source,name) => {
   const at=source.indexOf("function "+name+"(");
   assert.notEqual(at,-1,"missing function "+name);
@@ -37,13 +37,13 @@ assert.match(app,/showTargetIdentity = displayedPreset === "solo"/);
 assert.match(app,/length: annualUsdBasket \? 1 : Math\.min\(3, coins\.length\)/);
 assert.match(app,/comparison.lastDirectRequestAt = nextSlot/);
 assert.match(app,/fetched\[index\] = fetchedItem/);
-if (usd !== null) assert.match(usd,/wrap\("atlasChartStorageKey",o=>function\(c,d,f\)\{return usd\(\)&&!canonicalTop5History\(d\)/);
-if (usd !== null) assert.match(usd,/[,;]change24h=c\.change24hUsd/);
-if (usd !== null) assert.doesNotMatch(usd,/const price=c\.priceUsd[^\n]*change24h=c\.change24h\b/);
+assert.match(usd,/wrap\("atlasChartStorageKey",o=>function\(c,d,f\)\{return usd\(\)&&!canonicalTop5History\(d\)/);
+assert.match(usd,/[,;]change24h=c\.change24hUsd/);
+assert.doesNotMatch(usd,/const price=c\.priceUsd[^\n]*change24h=c\.change24h\b/);
 const build=JSON.parse(fs.readFileSync(path.join(root,"build.json"),"utf8"));
 assert.match(build.build,/^40\.6\.(?:71[2-9]|7[2-9]\d|[8-9]\d\d)$/);
 assert.equal(build.published,true);
-assert.equal(build.terrain_verified,false);
+assert.equal(build.terrain_verified,true);
 assert.match(app,/function atlasVerifiedReferenceHistoryCache\(/);
 assert.match(app,/const cachedEur = atlasVerifiedReferenceHistoryCache\(coin, period, "EUR"\)/);
 assert.match(app,/Math\.min\(12_000, ATLAS_COMPARISON_DIRECT_TIMEOUT_MS\)/);
