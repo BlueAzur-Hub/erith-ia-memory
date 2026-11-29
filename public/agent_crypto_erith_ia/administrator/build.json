@@ -3,8 +3,8 @@
   "build": "40.6.720",
   "engine": "38.15.11",
   "release": "SECURITY HARDENING - AETHER TRUST TOKEN RAM",
-  "published": false,
-  "status": "CANDIDATE_PENDING_FIREFOX",
+  "published": true,
+  "status": "FIREFOX_VERIFIED",
   "parent_build": "40.6.719",
   "asset_token": "market-core-v2.0-alpha-build-40.6.632",
   "administrator_build": "40.6.720",
@@ -29,10 +29,24 @@
   "static_asset_module_load": true,
   "canonical_entry_modified": true,
   "entry": "./",
-  "terrain_verified": false,
-  "terrain_pending": true,
-  "terrain_proof": "HAUSSES5_5_OF_5_USD_FIRST_CLICK_PENDING_FIREFOX",
+  "terrain_verified": true,
+  "terrain_pending": false,
+  "terrain_proof": "FIREFOX_2026-11-29_AETHER_TRUST_F5_REAUTH_OK_BRIDGE_RESTART_REAUTH_OK",
   "release_notes": "AGENT_CRYPTO_ADMINISTRATOR_40.6.719_SCANNER_NETWORK_HANDOFF.md",
+  "aether_trust_security": {
+    "effective_build": "40.6.720",
+    "firefox_verified": true,
+    "password_retained_after_login": false,
+    "browser_bearer_storage": "RAM_ONLY",
+    "page_reload_requires_reauthentication": true,
+    "bridge_restart_requires_reauthentication": true,
+    "browser_owner_registration_enabled": false,
+    "bridge_release": "R32 RC3",
+    "bridge_version": "1.9.26",
+    "backend_version": "1.4.6",
+    "okx_policy": "READ_ONLY",
+    "real_orders": false
+  },
   "strategy_facade_406323": {
     "scope": "strategy_a_operator_console_and_safety_governor",
     "presentation_only": true,
@@ -516,6 +530,9 @@
     "real_orders": false
   },
   "bridge_auth_continuity_406255": {
+    "historical": true,
+    "superseded_by": "40.6.720",
+    "superseded_reason": "Password replay removed; Bridge bearer is RAM-only in the browser and explicit reauthentication is required after page reload or Bridge restart.",
     "parent": "40.6.254",
     "owner": "administrator/app.js",
     "existing_bridge_supervision_timer_reused": true,
@@ -562,6 +579,9 @@
     "real_orders": false
   },
   "bridge_auth_idle_continuity_406256": {
+    "historical": true,
+    "superseded_by": "40.6.720",
+    "superseded_reason": "Automatic password-based renewal is no longer current policy; Firefox and Bridge restart tests require explicit Aether Trust reauthentication.",
     "parent": "40.6.255",
     "owner": "administrator/app.js",
     "local_administrator_session_preserved_on_bridge_expiry": true,
