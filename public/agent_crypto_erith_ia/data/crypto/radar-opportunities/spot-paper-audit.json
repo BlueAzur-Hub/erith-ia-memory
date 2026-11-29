@@ -3,13 +3,41 @@
   "blocked_paper_candidates": 24,
   "candidates": [
     {
-      "aggregate_change_pct_observed": -0.68288,
-      "coin_id": "ssv-network",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
+      "aggregate_change_pct_observed": -39.63711,
+      "coin_id": "bulla-3",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
       "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 2.7725328011553425,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 2.753599815631459,
+      "entry_day_aggregate_price_usd": 0.07948228306560699,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.04797780510159313,
+      "name": "BULLA",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": null,
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "BULLA"
+    },
+    {
+      "aggregate_change_pct_observed": -7.71333,
+      "coin_id": "ssv-network",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "momentum_24h_7d",
+      "entry_day_aggregate_price_usd": 2.8143078112049795,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 2.5972310389763384,
       "name": "SSV Network",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
@@ -40,106 +68,13 @@
       "symbol": "SSV"
     },
     {
-      "aggregate_change_pct_observed": -4.05619,
-      "coin_id": "theta-fuel",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
-      "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.007635818761372569,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.007326095510040919,
-      "name": "Theta Fuel",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": {
-          "identity_certified": false,
-          "later_than_detection": true,
-          "pair": "TFUELUSDT",
-          "public_spread_bps_at_snapshot": 29.5421,
-          "quote": "USDT",
-          "recorded_at_utc": "2026-11-27T22:52:02Z",
-          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
-          "venue": "Binance"
-        },
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "TFUEL"
-    },
-    {
-      "aggregate_change_pct_observed": 2.10948,
-      "coin_id": "elsa",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
-      "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.09766071145254714,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.09972084180136309,
-      "name": "HeyElsa",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "ELSA"
-    },
-    {
-      "aggregate_change_pct_observed": -6.24398,
-      "coin_id": "pieverse",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
-      "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 4.044624938443695,
-      "last_day_aggregate_at_utc": "2026-11-28T13:05:03.871Z",
-      "last_day_aggregate_price_usd": 3.792079415170555,
-      "name": "Pieverse",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "PIEVERSE"
-    },
-    {
-      "aggregate_change_pct_observed": -21.72,
+      "aggregate_change_pct_observed": -21.31331,
       "coin_id": "okzoo",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
       "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.10806799731780717,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.08459562781203167,
+      "entry_day_aggregate_price_usd": 0.11175942343081725,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.08793978600595263,
       "name": "OKZOO",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
@@ -161,14 +96,14 @@
       "symbol": "AIOT"
     },
     {
-      "aggregate_change_pct_observed": -7.55077,
-      "coin_id": "creditcoin-2",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
+      "aggregate_change_pct_observed": 12.85918,
+      "coin_id": "elsa",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
       "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.0683166781410779,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.06315824114653386,
-      "name": "Creditcoin",
+      "entry_day_aggregate_price_usd": 0.0976406032316995,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.11019638044421033,
+      "name": "HeyElsa",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
         "decision": "BLOCKED",
@@ -186,54 +121,17 @@
         "later_spot_qualification": null,
         "quote_conversion_usd_to_usdt_proven": false
       },
-      "symbol": "CTC"
+      "symbol": "ELSA"
     },
     {
-      "aggregate_change_pct_observed": -11.91454,
-      "coin_id": "magic-eden",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
+      "aggregate_change_pct_observed": 7.17642,
+      "coin_id": "spacecoin-2",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
       "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.041378445536591486,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.036448394607417084,
-      "name": "Magic Eden",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": {
-          "identity_certified": false,
-          "later_than_detection": true,
-          "pair": "MEUSDT",
-          "public_spread_bps_at_snapshot": 2.55722,
-          "quote": "USDT",
-          "recorded_at_utc": "2026-11-27T22:52:02Z",
-          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
-          "venue": "Binance"
-        },
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "ME"
-    },
-    {
-      "aggregate_change_pct_observed": 4.73633,
-      "coin_id": "niu-lai",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
-      "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.04444574222555177,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.04655083884406545,
-      "name": "牛来 (Niu Lai)",
+      "entry_day_aggregate_price_usd": 0.004059696457519619,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.0043510375058164455,
+      "name": "Spacecoin",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
         "decision": "BLOCKED",
@@ -251,16 +149,16 @@
         "later_spot_qualification": null,
         "quote_conversion_usd_to_usdt_proven": false
       },
-      "symbol": "牛来"
+      "symbol": "SPACE"
     },
     {
-      "aggregate_change_pct_observed": 14.21312,
+      "aggregate_change_pct_observed": -2.95892,
       "coin_id": "sky",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
+      "detected_at_utc": "2026-11-27T02:54:29.562Z",
       "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.04540846196495535,
-      "last_day_aggregate_at_utc": "2026-11-28T13:05:03.871Z",
-      "last_day_aggregate_price_usd": 0.05186242339782379,
+      "entry_day_aggregate_price_usd": 0.04858713699083964,
+      "last_day_aggregate_at_utc": "2026-11-29T01:17:39.789Z",
+      "last_day_aggregate_price_usd": 0.04714948363799722,
       "name": "Sky",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
@@ -291,199 +189,13 @@
       "symbol": "SKY"
     },
     {
-      "aggregate_change_pct_observed": -8.39451,
-      "coin_id": "doublezero",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
-      "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.017874077465897975,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.016373637011283276,
-      "name": "DoubleZero",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "2Z"
-    },
-    {
-      "aggregate_change_pct_observed": -2.32831,
-      "coin_id": "derive",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
-      "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.36225008980549694,
-      "last_day_aggregate_at_utc": "2026-11-28T13:05:03.871Z",
-      "last_day_aggregate_price_usd": 0.3538157907162335,
-      "name": "Derive",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "DRV"
-    },
-    {
-      "aggregate_change_pct_observed": 13.34333,
-      "coin_id": "comedian",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
-      "detected_group": "momentum_24h_7d",
-      "entry_day_aggregate_price_usd": 0.042661173125009104,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.048353594949919414,
-      "name": "Comedian",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "BAN"
-    },
-    {
-      "aggregate_change_pct_observed": 8.39333,
-      "coin_id": "nesa",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
-      "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.2570175571764322,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.27858988466465184,
-      "name": "Nesa",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": {
-          "identity_certified": false,
-          "later_than_detection": true,
-          "pair": "NES-USDT",
-          "public_spread_bps_at_snapshot": 7.19424,
-          "quote": "USDT",
-          "recorded_at_utc": "2026-11-27T22:52:02Z",
-          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
-          "venue": "OKX"
-        },
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "NES"
-    },
-    {
-      "aggregate_change_pct_observed": 8.02985,
-      "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
-      "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 33.3295203290025,
-      "last_day_aggregate_at_utc": "2026-11-28T13:05:03.871Z",
-      "last_day_aggregate_price_usd": 36.00583116024849,
-      "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": {
-          "identity_certified": false,
-          "later_than_detection": true,
-          "pair": "SOXLBUSDT",
-          "public_spread_bps_at_snapshot": 2.81254,
-          "quote": "USDT",
-          "recorded_at_utc": "2026-11-27T22:52:02Z",
-          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
-          "venue": "Binance"
-        },
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "SOXLB"
-    },
-    {
-      "aggregate_change_pct_observed": -6.49706,
-      "coin_id": "unitas",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
-      "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.21322250538223964,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.19936932039036376,
-      "name": "Unitas",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "UP"
-    },
-    {
-      "aggregate_change_pct_observed": 0.21546,
+      "aggregate_change_pct_observed": -3.64326,
       "coin_id": "sei-network",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
-      "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.037892627598721085,
-      "last_day_aggregate_at_utc": "2026-11-28T13:05:03.871Z",
-      "last_day_aggregate_price_usd": 0.03797426958720017,
+      "detected_at_utc": "2026-11-27T02:54:29.562Z",
+      "detected_group": "momentum_24h_7d",
+      "entry_day_aggregate_price_usd": 0.03860152569847906,
+      "last_day_aggregate_at_utc": "2026-11-29T01:17:39.789Z",
+      "last_day_aggregate_price_usd": 0.0371951733111344,
       "name": "Sei",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
@@ -514,14 +226,199 @@
       "symbol": "SEI"
     },
     {
-      "aggregate_change_pct_observed": -5.68147,
-      "coin_id": "build-on",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
+      "aggregate_change_pct_observed": 3.82958,
+      "coin_id": "opengradient",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "momentum_24h_7d",
+      "entry_day_aggregate_price_usd": 0.1693292408955987,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.1758138453828255,
+      "name": "OpenGradient",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "OPGUSDT",
+          "public_spread_bps_at_snapshot": 16.92525,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Binance"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "OPG"
+    },
+    {
+      "aggregate_change_pct_observed": -1.16022,
+      "coin_id": "theta-fuel",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "momentum_24h_7d",
+      "entry_day_aggregate_price_usd": 0.0071836678292009955,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.0071003212948599955,
+      "name": "Theta Fuel",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "TFUELUSDT",
+          "public_spread_bps_at_snapshot": 29.5421,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Binance"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "TFUEL"
+    },
+    {
+      "aggregate_change_pct_observed": 12.30442,
+      "coin_id": "velvet",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "momentum_24h_7d",
+      "entry_day_aggregate_price_usd": 0.08999726827213415,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.10107090731262618,
+      "name": "Velvet",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "VELVETUSDT",
+          "public_spread_bps_at_snapshot": 10.81178,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Bitget"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "VELVET"
+    },
+    {
+      "aggregate_change_pct_observed": -6.51567,
+      "coin_id": "wormhole",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "momentum_24h_7d",
+      "entry_day_aggregate_price_usd": 0.00922828598906995,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.008627001210754921,
+      "name": "Wormhole",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "WUSDT",
+          "public_spread_bps_at_snapshot": 10.99505,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Binance"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "W"
+    },
+    {
+      "aggregate_change_pct_observed": -23.26531,
+      "coin_id": "magic-eden",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "momentum_24h_7d",
+      "entry_day_aggregate_price_usd": 0.04411889496046177,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.033854497393864334,
+      "name": "Magic Eden",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "MEUSDT",
+          "public_spread_bps_at_snapshot": 2.55722,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Binance"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "ME"
+    },
+    {
+      "aggregate_change_pct_observed": -8.17842,
+      "coin_id": "kinetiq",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
       "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.09815763152152877,
-      "last_day_aggregate_at_utc": "2026-11-28T13:05:03.871Z",
-      "last_day_aggregate_price_usd": 0.0925808310951611,
-      "name": "BUILDon",
+      "entry_day_aggregate_price_usd": 0.22066363523646063,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.20261684154014262,
+      "name": "Kinetiq",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
         "decision": "BLOCKED",
@@ -539,17 +436,91 @@
         "later_spot_qualification": null,
         "quote_conversion_usd_to_usdt_proven": false
       },
-      "symbol": "B"
+      "symbol": "KNTQ"
     },
     {
-      "aggregate_change_pct_observed": 0.45154,
-      "coin_id": "zero-gravity",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
+      "aggregate_change_pct_observed": 16.97593,
+      "coin_id": "nesa",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
       "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.10201532414161818,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.10247596847163992,
-      "name": "0G",
+      "entry_day_aggregate_price_usd": 0.2636821890383108,
+      "last_day_aggregate_at_utc": "2026-11-29T01:17:39.789Z",
+      "last_day_aggregate_price_usd": 0.3084446926464269,
+      "name": "Nesa",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "NES-USDT",
+          "public_spread_bps_at_snapshot": 7.19424,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "OKX"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "NES"
+    },
+    {
+      "aggregate_change_pct_observed": 11.61841,
+      "coin_id": "meet48",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "rebound_24h_only",
+      "entry_day_aggregate_price_usd": 0.01818200003524269,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.020294459147168823,
+      "name": "MEET48",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "IDOLUSDT",
+          "public_spread_bps_at_snapshot": 11.87648,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Bitget"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "IDOL"
+    },
+    {
+      "aggregate_change_pct_observed": -5.57365,
+      "coin_id": "metaplex",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "rebound_24h_only",
+      "entry_day_aggregate_price_usd": 0.05899103242362671,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.05570308152102097,
+      "name": "Metaplex",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
         "decision": "BLOCKED",
@@ -567,17 +538,17 @@
         "later_spot_qualification": null,
         "quote_conversion_usd_to_usdt_proven": false
       },
-      "symbol": "0G"
+      "symbol": "MPLX"
     },
     {
-      "aggregate_change_pct_observed": -0.03566,
-      "coin_id": "useless-3",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
+      "aggregate_change_pct_observed": -0.5426,
+      "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
+      "detected_at_utc": "2026-11-27T02:54:29.562Z",
       "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.07305372960983719,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.0730276798638072,
-      "name": "Useless Coin",
+      "entry_day_aggregate_price_usd": 36.36902993693047,
+      "last_day_aggregate_at_utc": "2026-11-29T01:17:39.789Z",
+      "last_day_aggregate_price_usd": 36.1716932508689,
+      "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
         "decision": "BLOCKED",
@@ -586,26 +557,35 @@
         "executed_order": false,
         "exit_price_usdt": null,
         "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
         "trade_count": 0
       },
       "spot": {
         "contract_identity_proven": false,
         "early_public_spot_book": null,
-        "later_spot_qualification": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "SOXLBUSDT",
+          "public_spread_bps_at_snapshot": 2.81254,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Binance"
+        },
         "quote_conversion_usd_to_usdt_proven": false
       },
-      "symbol": "USELESS"
+      "symbol": "SOXLB"
     },
     {
-      "aggregate_change_pct_observed": -1.3091,
-      "coin_id": "strategy-tokenized-bstocks",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
+      "aggregate_change_pct_observed": -7.6046,
+      "coin_id": "layerzero",
+      "detected_at_utc": "2026-11-27T02:54:29.562Z",
       "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 81.40859761266294,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 80.34287738094514,
-      "name": "Strategy (bStocks Tokenized Stock)",
+      "entry_day_aggregate_price_usd": 1.1546565568704064,
+      "last_day_aggregate_at_utc": "2026-11-29T01:17:39.789Z",
+      "last_day_aggregate_price_usd": 1.066849599450881,
+      "name": "LayerZero",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
         "decision": "BLOCKED",
@@ -614,109 +594,34 @@
         "executed_order": false,
         "exit_price_usdt": null,
         "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
         "trade_count": 0
       },
       "spot": {
         "contract_identity_proven": false,
         "early_public_spot_book": null,
-        "later_spot_qualification": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "ZROUSDT",
+          "public_spread_bps_at_snapshot": 9.28936,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Binance"
+        },
         "quote_conversion_usd_to_usdt_proven": false
       },
-      "symbol": "MSTRB"
+      "symbol": "ZRO"
     },
     {
-      "aggregate_change_pct_observed": 4.23204,
-      "coin_id": "dogwifcoin",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
-      "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.1342665851388185,
-      "last_day_aggregate_at_utc": "2026-11-28T13:05:03.871Z",
-      "last_day_aggregate_price_usd": 0.13994880202278387,
-      "name": "dogwifhat",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "WIF"
-    },
-    {
-      "aggregate_change_pct_observed": -1.06379,
-      "coin_id": "microstrategy-xstock",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
-      "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 81.51786304786575,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 80.65068596905682,
-      "name": "MicroStrategy xStock",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "MSTRX"
-    },
-    {
-      "aggregate_change_pct_observed": 7.06267,
-      "coin_id": "purr-2",
-      "detected_at_utc": "2026-11-26T15:50:46.542Z",
-      "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.07120929307120671,
-      "last_day_aggregate_at_utc": "2026-11-28T12:27:11.962Z",
-      "last_day_aggregate_price_usd": 0.07623857143950183,
-      "name": "Purr",
-      "outcome_state": "OBSERVED_LATER",
-      "paper": {
-        "decision": "BLOCKED",
-        "entry_at_utc": null,
-        "entry_price_usdt": null,
-        "executed_order": false,
-        "exit_price_usdt": null,
-        "net_profit_usdt": null,
-        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
-        "trade_count": 0
-      },
-      "spot": {
-        "contract_identity_proven": false,
-        "early_public_spot_book": null,
-        "later_spot_qualification": null,
-        "quote_conversion_usd_to_usdt_proven": false
-      },
-      "symbol": "PURR"
-    },
-    {
-      "aggregate_change_pct_observed": 7.88777,
+      "aggregate_change_pct_observed": 0.75595,
       "coin_id": "fetch-ai",
-      "detected_at_utc": "2026-11-26T15:51:26.963Z",
+      "detected_at_utc": "2026-11-27T02:54:29.562Z",
       "detected_group": "rebound_24h_only",
-      "entry_day_aggregate_price_usd": 0.11460058529519249,
-      "last_day_aggregate_at_utc": "2026-11-28T13:05:03.871Z",
-      "last_day_aggregate_price_usd": 0.12364001115731241,
+      "entry_day_aggregate_price_usd": 0.12283974892446484,
+      "last_day_aggregate_at_utc": "2026-11-29T01:17:39.789Z",
+      "last_day_aggregate_price_usd": 0.12376835687460533,
       "name": "Artificial Superintelligence Alliance",
       "outcome_state": "OBSERVED_LATER",
       "paper": {
@@ -745,23 +650,181 @@
         "quote_conversion_usd_to_usdt_proven": false
       },
       "symbol": "FET"
+    },
+    {
+      "aggregate_change_pct_observed": -0.76293,
+      "coin_id": "spark-2",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "rebound_24h_only",
+      "entry_day_aggregate_price_usd": 0.01239526618021941,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.012300698719114699,
+      "name": "Spark",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "SPKUSDT",
+          "public_spread_bps_at_snapshot": 7.12279,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "Binance"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "SPK"
+    },
+    {
+      "aggregate_change_pct_observed": -3.02403,
+      "coin_id": "velo",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "rebound_24h_only",
+      "entry_day_aggregate_price_usd": 0.002476347421124215,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.0024014620527830774,
+      "name": "Velo",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": null,
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "VELO"
+    },
+    {
+      "aggregate_change_pct_observed": -5.42848,
+      "coin_id": "creditcoin-2",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "rebound_24h_only",
+      "entry_day_aggregate_price_usd": 0.06574425663550446,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.062175342213633376,
+      "name": "Creditcoin",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": null,
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "CTC"
+    },
+    {
+      "aggregate_change_pct_observed": -2.53671,
+      "coin_id": "purr-2",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "rebound_24h_only",
+      "entry_day_aggregate_price_usd": 0.07797884173623645,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.07600074211203457,
+      "name": "Purr",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "NO_PUBLIC_SPOT_BOOK_OR_PAIR_FOR_CANDIDATE",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": null,
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "PURR"
+    },
+    {
+      "aggregate_change_pct_observed": 14.71445,
+      "coin_id": "pons",
+      "detected_at_utc": "2026-11-27T02:54:07.377Z",
+      "detected_group": "rebound_24h_only",
+      "entry_day_aggregate_price_usd": 0.09368549723284836,
+      "last_day_aggregate_at_utc": "2026-11-29T00:51:33.965Z",
+      "last_day_aggregate_price_usd": 0.10747080676547643,
+      "name": "Pons",
+      "outcome_state": "OBSERVED_LATER",
+      "paper": {
+        "decision": "BLOCKED",
+        "entry_at_utc": null,
+        "entry_price_usdt": null,
+        "executed_order": false,
+        "exit_price_usdt": null,
+        "net_profit_usdt": null,
+        "reason": "CONTRACT_IDENTITY_UNVERIFIED",
+        "trade_count": 0
+      },
+      "spot": {
+        "contract_identity_proven": false,
+        "early_public_spot_book": null,
+        "later_spot_qualification": {
+          "identity_certified": false,
+          "later_than_detection": true,
+          "pair": "PONS-USDT",
+          "public_spread_bps_at_snapshot": 4.85366,
+          "quote": "USDT",
+          "recorded_at_utc": "2026-11-27T22:52:02Z",
+          "status": "RESEARCH_DATA_QUALIFIED_IDENTITY_REVIEW",
+          "venue": "OKX"
+        },
+        "quote_conversion_usd_to_usdt_proven": false
+      },
+      "symbol": "PONS"
     }
   ],
-  "later_price_rises": 11,
+  "later_price_rises": 8,
   "later_prices_comparable": 24,
   "no_eligible_paper_trade_without_contract_and_timestamp_proof": true,
   "note": "Variations CoinGecko USD sur deux jours ≠ rendement Spot USDT exécuté. Qualif Spot du dernier jour = preuve TARDIVE, jamais preuve à l'entrée. Toutes les entrées PAPER restent bloquées en l'absence d'identité de contrat certifiée, carnet au bon instant et hypothèses de frais vérifiables. Les baisses et dossiers sans cotation restent visibles.",
   "orders_enabled": false,
   "paper_trades_opened": 0,
-  "public_spot_evidence_candidates": 8,
+  "public_spot_evidence_candidates": 15,
   "qualification_observed_at_utc": "2026-11-27T22:52:02Z",
   "qualification_time_is_not_entry_time": true,
   "read_only": true,
   "schema": "erith.radar.spot-paper-decision-audit.v1",
   "source_basis": "Archived Radar CoinGecko USD groups plus later Spot USDT evidence",
-  "source_first_day_utc": "2026-11-26",
-  "source_intermediate_day_utc": "2026-11-27",
-  "source_last_day_utc": "2026-11-28",
+  "source_first_day_utc": "2026-11-27",
+  "source_intermediate_day_utc": "2026-11-28",
+  "source_last_day_utc": "2026-11-29",
   "strategy_certified": false,
   "total_detected": 24,
   "trades_executed": 0
