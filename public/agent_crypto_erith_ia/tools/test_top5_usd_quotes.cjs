@@ -1,7 +1,7 @@
 "use strict";
 const test=require("node:test"), assert=require("node:assert/strict");
 const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
-const source=fs.readFileSync(path.join(__dirname,"../administrator/js/graph-native-usd-406520.js"),"utf8");
+const source=fs.readFileSync(path.join(__dirname,"../administrator/js/graph-native-usd.js"),"utf8");
 const IDs=["bitcoin","ethereum","binancecoin","ripple","solana"];
 const SYMBOLS=["BTC","ETH","BNB","XRP","SOL"];
 const USD=[80500.51,2380.41,738.51,1.29,102.12];
@@ -38,7 +38,7 @@ function build(opts={}){
    AgentCryptoQuoteCurrencyArchitecture:{snapshot(){return {displayCurrency:"USD"};}},
    Intl,Number,String,Array,Object,Map,Set,Math,RegExp,Symbol,console};
  context.globalThis=context;
- vm.runInNewContext(source,context,{filename:"graph-native-usd-406520.js"});
+ vm.runInNewContext(source,context,{filename:"graph-native-usd.js"});
  const run=()=>context.atlasExternalChartTooltip({chart:{},tooltip:{dataPoints:[{
    dataset:{atlasCoin:coins[0],data:[1,2,3]},dataIndex:1
  }]}});

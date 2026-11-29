@@ -2,7 +2,7 @@ name: Administrator Top5 USD quote identity
 on:
   pull_request:
     paths:
-      - 'public/agent_crypto_erith_ia/administrator/js/graph-native-usd-406520.js'
+      - 'public/agent_crypto_erith_ia/administrator/js/graph-native-usd.js'
       - 'public/agent_crypto_erith_ia/administrator/app.js'
       - 'public/agent_crypto_erith_ia/tools/test_top5_canonical_owner.cjs'
       - 'public/agent_crypto_erith_ia/tools/test_scanner_full_window.cjs'
@@ -14,7 +14,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'public/agent_crypto_erith_ia/administrator/js/graph-native-usd-406520.js'
+      - 'public/agent_crypto_erith_ia/administrator/js/graph-native-usd.js'
       - 'public/agent_crypto_erith_ia/administrator/app.js'
       - 'public/agent_crypto_erith_ia/tools/test_top5_canonical_owner.cjs'
       - 'public/agent_crypto_erith_ia/tools/test_scanner_full_window.cjs'
@@ -35,7 +35,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /public/agent_crypto_erith_ia/administrator/js/graph-native-usd-406520.js
+            /public/agent_crypto_erith_ia/administrator/js/graph-native-usd.js
             /public/agent_crypto_erith_ia/administrator/app.js
             /public/agent_crypto_erith_ia/tools/test_top5_canonical_owner.cjs
             /public/agent_crypto_erith_ia/tools/test_scanner_full_window.cjs
@@ -48,6 +48,6 @@ jobs:
           node-version: '22'
       - name: Verify code syntax and identity-safe USD quotes without live orders
         run: |
-          node --check public/agent_crypto_erith_ia/administrator/js/graph-native-usd-406520.js
+          node --check public/agent_crypto_erith_ia/administrator/js/graph-native-usd.js
           node --check public/agent_crypto_erith_ia/administrator/app.js
           node --test public/agent_crypto_erith_ia/tools/test_top5_usd_quotes.cjs public/agent_crypto_erith_ia/tools/test_top5_canonical_owner.cjs public/agent_crypto_erith_ia/administrator/js/test-graph-native-usd-tooltip.cjs public/agent_crypto_erith_ia/tools/test_scanner_full_window.cjs public/agent_crypto_erith_ia/tools/test_scanner_native_usd_reuse.cjs

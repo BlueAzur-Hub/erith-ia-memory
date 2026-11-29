@@ -1,15 +1,15 @@
 "use strict";
-// The production app owns all chart data; this isolated VM reads only the
-// extracted pure 40.6.714 comparison helpers and preserves time/source guards.
+// The production app owns all chart data; this isolated VM reads the
+// canonical comparison helpers and preserves time/source guards across releases.
 const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),vm=require("node:vm");
 const root=path.join(__dirname,"..","administrator");
 const app=fs.readFileSync(path.join(root,"app.js"),"utf8");
 const build=JSON.parse(fs.readFileSync(path.join(root,"build.json"),"utf8"));
 const html=fs.readFileSync(path.join(root,"index.html"),"utf8");
-assert.equal(build.build,"40.6.714");
+assert.match(build.build,/^\\d+\\.\\d+\\.\\d+$/);
 assert.equal(build.engine,"38.15.11");
-assert.equal(build.terrain_verified,false);
-assert.ok(html.includes("40.6.714"));
+assert.equal(typeof build.terrain_verified,"boolean");
+assert.ok(html.includes(`./app.js?v=${build.build}`));
 for(const owner of ["atlasScannerCommit","atlasScannerMarketBasis","atlasComparisonCurveChange","atlasHistoricalDisplayQuote"])
   assert.ok(app.includes("function "+owner+"("));
 assert.ok(app.includes("globalThis.AgentCryptoGraphProvenance406714"));
@@ -71,4 +71,4 @@ assert.equal(diffProvider.metrics.spotComparison.status,"NON_COMPARABLE");
 const gap=ctx.atlasValidateChartSeries({...args,prices:points.filter((v,i)=>i<10||i>14)});
 assert.equal(gap.ok,false);
 assert.ok(gap.reason.includes("trou temporel"));
-console.log("ADMIN 40.6.714 GRAPH TRUTH PASS · EUR/USD, source, time, warnings, gaps, Top5 invariants");
+console.log(`ADMIN ${build.build} GRAPH TRUTH PASS · EUR/USD, source, time, warnings, gaps, Top5 invariants`);

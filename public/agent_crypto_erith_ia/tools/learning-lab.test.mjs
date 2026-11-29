@@ -305,10 +305,10 @@ test("AXIS selection uses exactly the existing Bitget owner and refuses a ticker
 });
 
 test("USD price card does not forge a CoinGecko origin or zero variation",()=>{
-  const graph=fs.readFileSync(new URL("../administrator/js/graph-native-usd-406520.js",import.meta.url),"utf8");
+  const graph=fs.readFileSync(new URL("../administrator/js/graph-native-usd.js",import.meta.url),"utf8");
   assert.doesNotMatch(graph,/replace\("PRIX LIVE BINANCE","PRIX SNAPSHOT COINGECKO"\)/);
   assert.match(graph,/function usdTooltipSource\(/);
   assert.match(graph,/coingecko-stale/);
   assert.doesNotMatch(graph,/"PRIX INDICATIF · SOURCE NON CONFIRMÉE"/);
-  assert.match(graph,/c\.change24h==null/);
+  assert.match(graph,/change24hUsd==null/);
 });
