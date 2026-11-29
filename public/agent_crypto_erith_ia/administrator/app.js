@@ -1784,21 +1784,15 @@ const ATLAS_ACCESS_OPERATOR_ROLE = "operator"; // 40.4.140 — existing Intermed
 
 let atlasAccessPendingHash = "";
 
-/* 40.6.255 — BRIDGE AUTH CONTINUITY · EPHEMERAL SECRET ONLY.
-   The already-validated Administrator secret may live in JS memory for the
-   lifetime of this document so the existing Bridge supervisor can renew a
-   loopback session before expiry. It is never written to localStorage,
-   sessionStorage, IndexedDB, GitHub or any export, and is cleared on explicit
-   lock / role handoff. */
-let atlasBridgeAuthEphemeralSecret406255 = "";
+/* 40.6.720 — AETHER TRUST SECURITY HARDENING.
+   The Administrator password is used only for the explicit validation/login
+   transaction and is never retained in JavaScript memory afterwards.
+   RC3+ Bridge owner sessions remain valid until logout or Bridge stop; if the
+   session disappears, Aether Trust asks the operator again. */
 function atlasBridgeAuthEphemeralRemember406255(secret) {
-  const value = String(secret || "");
-  if (!value) return false;
-  atlasBridgeAuthEphemeralSecret406255 = value;
-  return true;
+  return String(secret || "").length > 0;
 }
 function atlasBridgeAuthEphemeralClear406255() {
-  atlasBridgeAuthEphemeralSecret406255 = "";
   return true;
 }
 
@@ -2041,7 +2035,7 @@ async function atlasAccessSubmit(event) {
       }
     }
 
-    atlasBridgeAuthEphemeralRemember406255(secret);
+    /* 40.6.720: never retain the Administrator password beyond this login transaction. */
     atlasAccessSetStatus("Mot de passe local validé · vérification Bridge…");
     try {
       atlasAccessPortalState("atlasAccessBridgeState","VÉRIFICATION…","warn");
@@ -65509,9 +65503,9 @@ queueMicrotask(() => {
 /* ============================================================
    40.3.75 — BRIDGE ADMIN AUTHENTICATION FOUNDATION
    Supersedes the transitional 40.3.74 loopback publisher path.
-   Administrator password remains browser-local for UI gating, and the same
-   operator secret enrolls/authenticates the Ryzen Bridge over loopback.
-   Bridge session tokens are sessionStorage-only and never written to GitHub.
+   Administrator password is used only for the explicit login transaction and
+   is not retained by the runtime. Bridge session tokens are sessionStorage-only
+   and never written to GitHub.
    ============================================================ */
 const ATLAS_BRIDGE_AUTH_40375_TOKEN_KEY="agent_crypto_bridge_auth_40375_token";
 const ATLAS_BRIDGE_AUTH_40375_EXPIRES_KEY="agent_crypto_bridge_auth_40375_expires";
@@ -65560,8 +65554,15 @@ async function atlasBridgeAuthLogin(secret){
   const status=await atlasBridgeAuthFetch("/auth/status",{method:"GET"},2600);
   if(!status.reachable)return status;
   if(!status.ok)return {...status,error:new Error(status.payload?.error||"Bridge auth status refusé")};
-  const endpoint=status.payload?.configured?"/auth/login":"/auth/register";
-  const result=await atlasBridgeAuthFetch(endpoint,{
+  if(status.payload?.configured!==true){
+    return {
+      reachable:true,
+      ok:false,
+      status:409,
+      payload:{ok:false,error:"Bridge Owner non configuré · utilise le Control Center Aether Trust local."}
+    };
+  }
+  const result=await atlasBridgeAuthFetch("/auth/login",{
     method:"POST",
     headers:{"Content-Type":"application/json; charset=utf-8"},
     body:JSON.stringify({secret:String(secret||""),role:"owner",client:"administrator"})
@@ -65569,39 +65570,14 @@ async function atlasBridgeAuthLogin(secret){
   if(result.ok)atlasBridgeAuthRemember(result.payload);
   return result;
 }
-const ATLAS_BRIDGE_AUTH_RENEW_WINDOW_406255_MS = 5 * 60 * 1000;
-let atlasBridgeAuthRenewInFlight406255 = null;
 
 async function atlasBridgeAuthMaybeRenew406255(reason = "bridge-supervision") {
   if (!atlasAccessIsAuthorized() || !atlasDeviceComputeAllowed()) return false;
-  const secret = String(atlasBridgeAuthEphemeralSecret406255 || "");
-  if (!secret) return false;
-
   const auth = atlasBridgeAuthLocalState();
-  const expiresAt = Number(auth?.expires_at_ms);
-  const remainingMs = Number.isFinite(expiresAt) ? expiresAt - Date.now() : Infinity;
-  const due = !auth?.token_present || auth?.expired === true || remainingMs <= ATLAS_BRIDGE_AUTH_RENEW_WINDOW_406255_MS;
-  if (!due) return false;
-  if (atlasBridgeAuthRenewInFlight406255) return atlasBridgeAuthRenewInFlight406255;
-
-  atlasBridgeAuthRenewInFlight406255 = (async () => {
-    const result = await atlasBridgeAuthLogin(secret);
-    if (result?.ok) {
-      try { atlasBridgeAuthRecoveryResolved(); } catch (_) {}
-      try {
-        document.dispatchEvent(new CustomEvent("agentcrypto:bridge-auth-renewed", {
-          detail: { reason: String(reason || "bridge-supervision"), expires_at: result?.payload?.expires_at || null }
-        }));
-      } catch (_) {}
-      return true;
-    }
-    if (result?.reachable && !result?.ok) atlasBridgeAuthEphemeralClear406255();
-    return false;
-  })().finally(() => {
-    atlasBridgeAuthRenewInFlight406255 = null;
-  });
-
-  return atlasBridgeAuthRenewInFlight406255;
+  if (auth?.valid) return false;
+  /* 40.6.720 — no password-backed silent renewal.
+     A lost RC3+ session is recovered only through explicit Aether Trust login. */
+  return false;
 }
 
 async function atlasBridgeAuthLogout(){
