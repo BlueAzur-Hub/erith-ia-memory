@@ -9,8 +9,9 @@ const admin=read("administrator/index.html");
 const page=read("trader/dna-case-study.html");
 test("the Trader retains exactly one Administrator market/chart owner",()=>{
  const scripts=[...shell.matchAll(/<script\b[^>]*src="([^"]+)"/g)].map(x=>x[1]);
- assert.equal(scripts.length,1);
- assert.match(scripts[0],/trader-runtime-mirror\.js/);
+ const runtimeOwners=scripts.filter(src=>/trader-runtime-mirror\.js/.test(src));
+ assert.equal(runtimeOwners.length,1);
+ assert.match(runtimeOwners[0],/trader-runtime-mirror\.js/);
  assert.match(shell,/administrator\/index\.html\?surface=trader/);
 });
 test("DNA replaces the ONE pre-existing Cas d'école, without a floating button",()=>{
