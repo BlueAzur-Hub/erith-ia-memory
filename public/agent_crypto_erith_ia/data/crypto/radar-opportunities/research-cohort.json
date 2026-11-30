@@ -1,7 +1,7 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-11-27T22:52:02Z",
-  "source_observation_date_utc": "2026-11-27",
+  "source_qualification_at_utc": "2026-11-30T02:09:13Z",
+  "source_observation_date_utc": "2026-11-30",
   "forward_archive_dates_utc": [
     "2026-10-16",
     "2026-10-17",
@@ -42,12 +42,15 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
   ],
   "count": 20,
-  "spot_documented": 15,
-  "additional_spot": 5,
-  "unpaired": 5,
+  "spot_documented": 14,
+  "additional_spot": 4,
+  "unpaired": 6,
   "reference": {
     "coin_id": "bitcoin",
     "role": "benchmark",
@@ -58,79 +61,130 @@
   "note": "Recherche, pas classement d'achat. Prix/volume agrégés en USD, Spot en USDT; données datées. Identité de contrat non certifiée. Pas de rendement inventé.",
   "candidates": [
     {
-      "coin_id": "fetch-ai",
-      "symbol": "FET",
-      "name": "Artificial Superintelligence Alliance",
+      "coin_id": "concrete",
+      "symbol": "CT",
+      "name": "Concrete",
+      "group": "primary_research",
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 630,
+      "change24h_pct_at_snapshot": 7.7875,
+      "change7d_pct_at_snapshot": 3.7124,
+      "volume24h_aggregate_usd": 11251601,
+      "spot": {
+        "venue": "OKX",
+        "pair": "CT-USDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 1.49054,
+        "roundtrip_cost_pct_assumed": 0.28001
+      },
+      "detections_archived": 1,
+      "j1_observed": 0,
+      "j7_observed": 0,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "impossible-cloud-network-token",
+      "symbol": "ICNT",
+      "name": "Impossible Cloud Network Token",
       "group": "primary_research",
       "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 126,
-      "change24h_pct_at_snapshot": 9.36403,
-      "change7d_pct_at_snapshot": -3.9252,
-      "volume24h_aggregate_usd": 70965085,
+      "rank_at_snapshot": 261,
+      "change24h_pct_at_snapshot": 30.0331,
+      "change7d_pct_at_snapshot": -3.6524,
+      "volume24h_aggregate_usd": 22527240,
+      "spot": {
+        "venue": "Bitget",
+        "pair": "ICNTUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 8.75018,
+        "roundtrip_cost_pct_assumed": 0.33048
+      },
+      "detections_archived": 14,
+      "j1_observed": 12,
+      "j7_observed": 12,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "extreme_24h_move"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "lighter",
+      "symbol": "LIT",
+      "name": "Lighter",
+      "group": "primary_research",
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 81,
+      "change24h_pct_at_snapshot": 12.908,
+      "change7d_pct_at_snapshot": 19.5662,
+      "volume24h_aggregate_usd": 44136885,
+      "spot": {
+        "venue": "OKX",
+        "pair": "LIT-USDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 2.46787,
+        "roundtrip_cost_pct_assumed": 0.22453
+      },
+      "detections_archived": 6,
+      "j1_observed": 5,
+      "j7_observed": 5,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "meet48",
+      "symbol": "IDOL",
+      "name": "MEET48",
+      "group": "primary_research",
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 365,
+      "change24h_pct_at_snapshot": 18.01036,
+      "change7d_pct_at_snapshot": 57.3634,
+      "volume24h_aggregate_usd": 16056550,
+      "spot": {
+        "venue": "Bitget",
+        "pair": "IDOLUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 16.52893,
+        "roundtrip_cost_pct_assumed": 0.36472
+      },
+      "detections_archived": 15,
+      "j1_observed": 14,
+      "j7_observed": 10,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "optimism",
+      "symbol": "OP",
+      "name": "Optimism",
+      "group": "primary_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 176,
+      "change24h_pct_at_snapshot": 4.16745,
+      "change7d_pct_at_snapshot": -2.1679,
+      "volume24h_aggregate_usd": 48549088,
       "spot": {
         "venue": "Binance",
-        "pair": "FETUSDT",
+        "pair": "OPUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.95229,
-        "roundtrip_cost_pct_assumed": 0.27923
+        "spread_bps_at_snapshot": 14.54545,
+        "roundtrip_cost_pct_assumed": 0.34496
       },
       "detections_archived": 2,
       "j1_observed": 1,
-      "j7_observed": 0,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "magic-eden",
-      "symbol": "ME",
-      "name": "Magic Eden",
-      "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 599,
-      "change24h_pct_at_snapshot": 8.21354,
-      "change7d_pct_at_snapshot": 19.4136,
-      "volume24h_aggregate_usd": 29716696,
-      "spot": {
-        "venue": "Binance",
-        "pair": "MEUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 2.55722,
-        "roundtrip_cost_pct_assumed": 0.23341
-      },
-      "detections_archived": 3,
-      "j1_observed": 2,
       "j7_observed": 1,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "opengradient",
-      "symbol": "OPG",
-      "name": "OpenGradient",
-      "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 447,
-      "change24h_pct_at_snapshot": 12.0327,
-      "change7d_pct_at_snapshot": 24.537,
-      "volume24h_aggregate_usd": 7633771,
-      "spot": {
-        "venue": "Binance",
-        "pair": "OPGUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 16.92525,
-        "roundtrip_cost_pct_assumed": 0.36867
-      },
-      "detections_archived": 4,
-      "j1_observed": 3,
-      "j7_observed": 2,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
@@ -143,20 +197,20 @@
       "symbol": "PONS",
       "name": "Pons",
       "group": "primary_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 337,
-      "change24h_pct_at_snapshot": 6.95293,
-      "change7d_pct_at_snapshot": -21.6433,
-      "volume24h_aggregate_usd": 12299543,
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 278,
+      "change24h_pct_at_snapshot": 16.26816,
+      "change7d_pct_at_snapshot": 27.2098,
+      "volume24h_aggregate_usd": 29175046,
       "spot": {
         "venue": "OKX",
         "pair": "PONS-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 4.85366,
-        "roundtrip_cost_pct_assumed": 0.28899
+        "spread_bps_at_snapshot": 4.96114,
+        "roundtrip_cost_pct_assumed": 0.3475
       },
-      "detections_archived": 5,
-      "j1_observed": 3,
+      "detections_archived": 7,
+      "j1_observed": 5,
       "j7_observed": 4,
       "risks_and_missing_evidence": [
         "token_contract_not_verified"
@@ -165,24 +219,24 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "sei-network",
-      "symbol": "SEI",
-      "name": "Sei",
+      "coin_id": "south-korea-bull-3x-etf-bstocks-tokenized-stock",
+      "symbol": "KORUB",
+      "name": "South Korea Bull 3X ETF (bStocks Tokenized ETF)",
       "group": "primary_research",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 136,
-      "change24h_pct_at_snapshot": 12.26901,
-      "change7d_pct_at_snapshot": 1.8307,
-      "volume24h_aggregate_usd": 97282173,
+      "rank_at_snapshot": 604,
+      "change24h_pct_at_snapshot": 7.34105,
+      "change7d_pct_at_snapshot": 23.4597,
+      "volume24h_aggregate_usd": 50387828,
       "spot": {
         "venue": "Binance",
-        "pair": "SEIUSDT",
+        "pair": "KORUBUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 5.22739,
-        "roundtrip_cost_pct_assumed": 0.27663
+        "spread_bps_at_snapshot": 15.32567,
+        "roundtrip_cost_pct_assumed": 0.35273
       },
-      "detections_archived": 2,
-      "j1_observed": 1,
+      "detections_archived": 1,
+      "j1_observed": 0,
       "j7_observed": 0,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
@@ -192,129 +246,74 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
-      "symbol": "SOXLB",
-      "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
-      "group": "primary_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 209,
-      "change24h_pct_at_snapshot": 10.17994,
-      "change7d_pct_at_snapshot": -20.4434,
-      "volume24h_aggregate_usd": 27147915,
-      "spot": {
-        "venue": "Binance",
-        "pair": "SOXLBUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 2.81254,
-        "roundtrip_cost_pct_assumed": 0.22797
-      },
-      "detections_archived": 13,
-      "j1_observed": 12,
-      "j7_observed": 8,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "sky",
-      "symbol": "SKY",
-      "name": "Sky",
-      "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 66,
-      "change24h_pct_at_snapshot": 12.89328,
-      "change7d_pct_at_snapshot": 1.2398,
-      "volume24h_aggregate_usd": 36084704,
-      "spot": {
-        "venue": "Binance",
-        "pair": "SKYUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 9.49577,
-        "roundtrip_cost_pct_assumed": 0.32453
-      },
-      "detections_archived": 2,
-      "j1_observed": 1,
-      "j7_observed": 0,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "spark-2",
-      "symbol": "SPK",
-      "name": "Spark",
-      "group": "primary_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 438,
-      "change24h_pct_at_snapshot": 8.39611,
-      "change7d_pct_at_snapshot": -9.4083,
-      "volume24h_aggregate_usd": 7721902,
-      "spot": {
-        "venue": "Binance",
-        "pair": "SPKUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 7.12279,
-        "roundtrip_cost_pct_assumed": 0.29186
-      },
-      "detections_archived": 2,
-      "j1_observed": 1,
-      "j7_observed": 1,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "ssv-network",
-      "symbol": "SSV",
-      "name": "SSV Network",
-      "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 456,
-      "change24h_pct_at_snapshot": 23.46076,
-      "change7d_pct_at_snapshot": 54.5335,
-      "volume24h_aggregate_usd": 44324065,
-      "spot": {
-        "venue": "Binance",
-        "pair": "SSVUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 7.51033,
-        "roundtrip_cost_pct_assumed": 0.31019
-      },
-      "detections_archived": 2,
-      "j1_observed": 1,
-      "j7_observed": 0,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "wormhole",
-      "symbol": "W",
-      "name": "Wormhole",
+      "coin_id": "tagger",
+      "symbol": "TAG",
+      "name": "TAGGER",
       "group": "primary_research",
       "movement_class": "momentum_24h_7d",
       "rank_at_snapshot": 335,
-      "change24h_pct_at_snapshot": 8.23533,
-      "change7d_pct_at_snapshot": 2.3249,
-      "volume24h_aggregate_usd": 11401567,
+      "change24h_pct_at_snapshot": 13.48154,
+      "change7d_pct_at_snapshot": 23.0069,
+      "volume24h_aggregate_usd": 16235218,
+      "spot": {
+        "venue": "Bitget",
+        "pair": "TAGUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 16.15944,
+        "roundtrip_cost_pct_assumed": 0.36104
+      },
+      "detections_archived": 7,
+      "j1_observed": 6,
+      "j7_observed": 4,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "zama",
+      "symbol": "ZAMA",
+      "name": "Zama",
+      "group": "primary_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 190,
+      "change24h_pct_at_snapshot": 6.89594,
+      "change7d_pct_at_snapshot": -14.0019,
+      "volume24h_aggregate_usd": 5771811,
       "spot": {
         "venue": "Binance",
-        "pair": "WUSDT",
+        "pair": "ZAMAUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 10.99505,
-        "roundtrip_cost_pct_assumed": 0.31811
+        "spread_bps_at_snapshot": 7.22152,
+        "roundtrip_cost_pct_assumed": 0.27194
+      },
+      "detections_archived": 5,
+      "j1_observed": 3,
+      "j7_observed": 3,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "group": "primary_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 11,
+      "change24h_pct_at_snapshot": 7.091,
+      "change7d_pct_at_snapshot": -3.9299,
+      "volume24h_aggregate_usd": 753916686,
+      "spot": {
+        "venue": "Binance",
+        "pair": "ZECUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 0.39213,
+        "roundtrip_cost_pct_assumed": 0.20769
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -332,19 +331,19 @@
       "name": "LayerZero",
       "group": "additional_spot_research",
       "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 103,
-      "change24h_pct_at_snapshot": 10.13784,
-      "change7d_pct_at_snapshot": -12.1891,
-      "volume24h_aggregate_usd": 70013237,
+      "rank_at_snapshot": 101,
+      "change24h_pct_at_snapshot": 5.62615,
+      "change7d_pct_at_snapshot": -4.681,
+      "volume24h_aggregate_usd": 44301012,
       "spot": {
         "venue": "Binance",
         "pair": "ZROUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 9.28936,
-        "roundtrip_cost_pct_assumed": 0.3758
+        "spread_bps_at_snapshot": 17.76199,
+        "roundtrip_cost_pct_assumed": 0.37701
       },
-      "detections_archived": 5,
-      "j1_observed": 3,
+      "detections_archived": 6,
+      "j1_observed": 4,
       "j7_observed": 4,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
@@ -354,146 +353,160 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "meet48",
-      "symbol": "IDOL",
-      "name": "MEET48",
-      "group": "additional_spot_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 449,
-      "change24h_pct_at_snapshot": 15.97397,
-      "change7d_pct_at_snapshot": -19.0457,
-      "volume24h_aggregate_usd": 10176969,
-      "spot": {
-        "venue": "Bitget",
-        "pair": "IDOLUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 11.87648,
-        "roundtrip_cost_pct_assumed": 0.39388
-      },
-      "detections_archived": 12,
-      "j1_observed": 11,
-      "j7_observed": 8,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "nesa",
-      "symbol": "NES",
-      "name": "Nesa",
-      "group": "additional_spot_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 283,
-      "change24h_pct_at_snapshot": 16.62325,
-      "change7d_pct_at_snapshot": -9.2203,
-      "volume24h_aggregate_usd": 4615191,
-      "spot": {
-        "venue": "OKX",
-        "pair": "NES-USDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 7.19424,
-        "roundtrip_cost_pct_assumed": 0.50885
-      },
-      "detections_archived": 7,
-      "j1_observed": 6,
-      "j7_observed": 5,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "theta-fuel",
-      "symbol": "TFUEL",
-      "name": "Theta Fuel",
+      "coin_id": "marscoin-4",
+      "symbol": "MARSCOIN",
+      "name": "MarsCoin",
       "group": "additional_spot_research",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 371,
-      "change24h_pct_at_snapshot": 11.33266,
-      "change7d_pct_at_snapshot": 9.0408,
-      "volume24h_aggregate_usd": 22267272,
+      "rank_at_snapshot": 513,
+      "change24h_pct_at_snapshot": 22.29216,
+      "change7d_pct_at_snapshot": 3.7737,
+      "volume24h_aggregate_usd": 11414851,
       "spot": {
         "venue": "Binance",
-        "pair": "TFUELUSDT",
+        "pair": "MARSCOINUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 29.5421,
-        "roundtrip_cost_pct_assumed": 0.64945
+        "spread_bps_at_snapshot": 29.89537,
+        "roundtrip_cost_pct_assumed": 0.49781
       },
-      "detections_archived": 2,
-      "j1_observed": 1,
-      "j7_observed": 0,
+      "detections_archived": 4,
+      "j1_observed": 3,
+      "j7_observed": 3,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
-        "high_hypothetical_cost",
         "book_time_unverified"
       ],
       "identity_certified": false,
       "trade_authorized": false
     },
     {
-      "coin_id": "velvet",
-      "symbol": "VELVET",
-      "name": "Velvet",
+      "coin_id": "spacecoin-2",
+      "symbol": "SPACE",
+      "name": "Spacecoin",
       "group": "additional_spot_research",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 443,
-      "change24h_pct_at_snapshot": 9.20279,
-      "change7d_pct_at_snapshot": 34.5153,
-      "volume24h_aggregate_usd": 4036875,
+      "rank_at_snapshot": 492,
+      "change24h_pct_at_snapshot": 26.00307,
+      "change7d_pct_at_snapshot": 72.9005,
+      "volume24h_aggregate_usd": 8696747,
       "spot": {
-        "venue": "Bitget",
-        "pair": "VELVETUSDT",
+        "venue": "OKX",
+        "pair": "SPACE-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 10.81178,
-        "roundtrip_cost_pct_assumed": 0.39141
+        "spread_bps_at_snapshot": 1.84723,
+        "roundtrip_cost_pct_assumed": 0.47231
       },
-      "detections_archived": 4,
-      "j1_observed": 3,
-      "j7_observed": 1,
+      "detections_archived": 3,
+      "j1_observed": 2,
+      "j7_observed": 0,
       "risks_and_missing_evidence": [
-        "token_contract_not_verified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "bulla-3",
-      "symbol": "BULLA",
-      "name": "BULLA",
-      "group": "no_observed_spot",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 540,
-      "change24h_pct_at_snapshot": 116.76118,
-      "change7d_pct_at_snapshot": 257.2841,
-      "volume24h_aggregate_usd": 15863861,
-      "spot": null,
-      "detections_archived": 4,
-      "j1_observed": 3,
-      "j7_observed": 3,
-      "risks_and_missing_evidence": [
-        "no_spot_pair",
+        "token_contract_not_verified",
         "extreme_24h_move"
       ],
       "identity_certified": false,
       "trade_authorized": false
     },
     {
-      "coin_id": "elsa",
-      "symbol": "ELSA",
-      "name": "HeyElsa",
+      "coin_id": "syrup",
+      "symbol": "SYRUP",
+      "name": "Maple Finance",
+      "group": "additional_spot_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 277,
+      "change24h_pct_at_snapshot": 4.09478,
+      "change7d_pct_at_snapshot": -22.6022,
+      "volume24h_aggregate_usd": 4562514,
+      "spot": {
+        "venue": "Binance",
+        "pair": "SYRUPUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 14.39885,
+        "roundtrip_cost_pct_assumed": 0.47635
+      },
+      "detections_archived": 1,
+      "j1_observed": 0,
+      "j7_observed": 0,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "beldex",
+      "symbol": "BDX",
+      "name": "Beldex",
+      "group": "no_observed_spot",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 95,
+      "change24h_pct_at_snapshot": 9.87214,
+      "change7d_pct_at_snapshot": -14.4655,
+      "volume24h_aggregate_usd": 10074221,
+      "spot": null,
+      "detections_archived": 3,
+      "j1_observed": 2,
+      "j7_observed": 2,
+      "risks_and_missing_evidence": [
+        "no_spot_pair"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "cash-cat",
+      "symbol": "CASHCAT",
+      "name": "Cash Cat",
       "group": "no_observed_spot",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 571,
-      "change24h_pct_at_snapshot": 16.70323,
-      "change7d_pct_at_snapshot": 71.7127,
-      "volume24h_aggregate_usd": 36450142,
+      "rank_at_snapshot": 376,
+      "change24h_pct_at_snapshot": 22.46512,
+      "change7d_pct_at_snapshot": 12.783,
+      "volume24h_aggregate_usd": 20226734,
+      "spot": null,
+      "detections_archived": 6,
+      "j1_observed": 4,
+      "j7_observed": 5,
+      "risks_and_missing_evidence": [
+        "no_spot_pair"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "derive",
+      "symbol": "DRV",
+      "name": "Derive",
+      "group": "no_observed_spot",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 109,
+      "change24h_pct_at_snapshot": 5.04116,
+      "change7d_pct_at_snapshot": -1.1404,
+      "volume24h_aggregate_usd": 6868996,
+      "spot": null,
+      "detections_archived": 5,
+      "j1_observed": 4,
+      "j7_observed": 3,
+      "risks_and_missing_evidence": [
+        "no_spot_pair"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "geodnet",
+      "symbol": "GEOD",
+      "name": "Geodnet",
+      "group": "no_observed_spot",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 183,
+      "change24h_pct_at_snapshot": 5.84142,
+      "change7d_pct_at_snapshot": -0.0659,
+      "volume24h_aggregate_usd": 18206138,
       "spot": null,
       "detections_archived": 2,
       "j1_observed": 1,
-      "j7_observed": 0,
+      "j7_observed": 1,
       "risks_and_missing_evidence": [
         "no_spot_pair"
       ],
@@ -505,36 +518,15 @@
       "symbol": "KNTQ",
       "name": "Kinetiq",
       "group": "no_observed_spot",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 273,
-      "change24h_pct_at_snapshot": 41.94361,
-      "change7d_pct_at_snapshot": -2.4239,
-      "volume24h_aggregate_usd": 16103918,
-      "spot": null,
-      "detections_archived": 7,
-      "j1_observed": 6,
-      "j7_observed": 6,
-      "risks_and_missing_evidence": [
-        "no_spot_pair",
-        "extreme_24h_move"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "metaplex",
-      "symbol": "MPLX",
-      "name": "Metaplex",
-      "group": "no_observed_spot",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 608,
-      "change24h_pct_at_snapshot": 15.0101,
-      "change7d_pct_at_snapshot": -3.1918,
-      "volume24h_aggregate_usd": 13719722,
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 253,
+      "change24h_pct_at_snapshot": 22.50971,
+      "change7d_pct_at_snapshot": 44.5368,
+      "volume24h_aggregate_usd": 27622252,
       "spot": null,
       "detections_archived": 8,
       "j1_observed": 7,
-      "j7_observed": 7,
+      "j7_observed": 6,
       "risks_and_missing_evidence": [
         "no_spot_pair"
       ],
@@ -542,18 +534,18 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "okzoo",
-      "symbol": "AIOT",
-      "name": "OKZOO",
+      "coin_id": "useless-3",
+      "symbol": "USELESS",
+      "name": "Useless Coin",
       "group": "no_observed_spot",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 344,
-      "change24h_pct_at_snapshot": 17.82938,
-      "change7d_pct_at_snapshot": 34.0618,
-      "volume24h_aggregate_usd": 6337626,
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 300,
+      "change24h_pct_at_snapshot": 7.0568,
+      "change7d_pct_at_snapshot": -10.4113,
+      "volume24h_aggregate_usd": 6794815,
       "spot": null,
-      "detections_archived": 10,
-      "j1_observed": 9,
+      "detections_archived": 7,
+      "j1_observed": 5,
       "j7_observed": 5,
       "risks_and_missing_evidence": [
         "no_spot_pair"
