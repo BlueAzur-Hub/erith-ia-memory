@@ -1,20 +1,20 @@
-# Seven Heaven — suivi public BTC : 2026-11-30T03:35:36Z
+# Seven Heaven — suivi public BTC : 2026-11-30T15:52:01Z
 
-**Statut : OPERATIONAL_PARTIAL_COVERAGE** — lecture seule, couverture partielle documentée, aucune exécution réelle.
+**Statut : DEGRADED_OR_UNVERIFIED** — lecture seule, couverture partielle documentée, aucune exécution réelle.
 
-Fenêtre UTC : 2026-11-29T03:35:36Z au 2026-11-30T03:35:36Z.
+Fenêtre UTC : 2026-11-29T15:52:01Z au 2026-11-30T15:52:01Z.
 
 ## Santé et provenance
 
-- **OKX Spot BTC-USDC 1H** : 23 bougies clôturées dans cette fenêtre ; dernière bougie 2026-11-30T02:00:00Z ; source fraîche : OUI.
-- **Liquidations dérivées** : 35 messages observés dans les archives ; 9 fenêtres de connexion par fournisseur (les périodes sans connexion sont inconnues, **pas des liquidations nulles**).
-- **Actualités de l'Interface** : 2 événements BTC ; relevé source 2026-11-29T23:21:49.915596+00:00.
+- **OKX Spot BTC-USDC 1H** : 23 bougies clôturées dans cette fenêtre ; dernière bougie 2026-11-30T14:00:00Z ; source fraîche : OUI.
+- **Liquidations dérivées** : 79 messages observés dans les archives ; 9 fenêtres de connexion par fournisseur (les périodes sans connexion sont inconnues, **pas des liquidations nulles**).
+- **Actualités de l'Interface** : 3 événements BTC ; relevé source 2026-11-30T04:32:22.838544+00:00.
 
 | Source dérivés | Messages observés | Fenêtres de connexion |
 |---|---:|---:|
-| bybit | 10 | 3 |
-| binance | 21 | 3 |
-| okx | 4 | 3 |
+| bybit | 26 | 3 |
+| binance | 44 | 3 |
+| okx | 9 | 3 |
 
 ## Interprétation autorisée
 
@@ -26,24 +26,24 @@ Les montants OKX en contrats ne sont pas convertis en USDT sans multiplicateur v
 
 | UTC | Ouverture (USDC) | Clôture (USDC) | Volume Spot BTC | Messages de liquidations observés | Couverture |
 |---|---:|---:|---:|---:|---|
-| 2026-11-29T15:00:00Z | 59880.3 | 59930.7 | 13.98132456 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-29T16:00:00Z | 59940.5 | 60062.8 | 6.78821363 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-29T17:00:00Z | 60077.8 | 60008.7 | 93.34418681 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-29T18:00:00Z | 60010.6 | 60589.4 | 121.35705402 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-29T19:00:00Z | 60579.1 | 60409.8 | 16.14866965 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-29T20:00:00Z | 60421.6 | 60187.3 | 7.07528417 | 18 | SAMPLED_WITH_GAPS |
-| 2026-11-29T21:00:00Z | 60181.7 | 59454.5 | 39.47927864 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-29T22:00:00Z | 59447.4 | 59343.2 | 11.13873965 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-29T23:00:00Z | 59346.6 | 59957.2 | 39.56793353 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-30T00:00:00Z | 59944.7 | 60136.6 | 23.73576404 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-30T01:00:00Z | 60111.3 | 59860 | 24.16320677 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-11-30T02:00:00Z | 59865.5 | 60365.4 | 11.38893533 | 13 | SAMPLED_WITH_GAPS |
+| 2026-11-30T03:00:00Z | 60355.5 | 60375.4 | 10.21312225 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T04:00:00Z | 60376.5 | 60269.6 | 6.50613506 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T05:00:00Z | 60272.6 | 60045.4 | 12.6827144 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T06:00:00Z | 60049.4 | 60020.7 | 7.04163269 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T07:00:00Z | 60028.3 | 59641.1 | 17.35400307 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T08:00:00Z | 59640.8 | 59499.4 | 34.17230718 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T09:00:00Z | 59494 | 59203.6 | 27.2403649 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T10:00:00Z | 59209.9 | 59638.8 | 9.6277039 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T11:00:00Z | 59631.4 | 59322.3 | 20.26084004 | 48 | SAMPLED_WITH_GAPS |
+| 2026-11-30T12:00:00Z | 59314.2 | 59542.4 | 35.60071103 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T13:00:00Z | 59534.5 | 59097.2 | 32.11476623 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-11-30T14:00:00Z | 59108.8 | 59055.4 | 104.87691642 | 0 | NO_DOCUMENTED_OBSERVATION |
 
 ## Étude de stratégie — structure EMA 5/13/34 (observation, pas backtest)
 
-- Source : OKX Spot BTC-USDC 1H ; 71 bougies consécutives du 2026-11-27T04:00:00Z au 2026-11-30T02:00:00Z.
-- Dernière clôture : 60365.4 USDC/BTC ; EMA 5 : 60056.06 ; EMA 13 : 59893.13 ; EMA 34 : 59741.97 USDC.
-- Structure horaire observée : **ALIGNEMENT_HAUSSIER_HORAIRE**.
+- Source : OKX Spot BTC-USDC 1H ; 71 bougies consécutives du 2026-11-27T16:00:00Z au 2026-11-30T14:00:00Z.
+- Dernière clôture : 59055.4 USDC/BTC ; EMA 5 : 59273.49 ; EMA 13 : 59522.96 ; EMA 34 : 59629.06 USDC.
+- Structure horaire observée : **ALIGNEMENT_BAISSIER_HORAIRE**.
 - **Stratégie Swing Trading NON validée** : cet échantillon horaire ne démontre ni rentabilité, ni règles de sortie, ni tenue sur plusieurs jours. Aucun conseil d'achat ou de vente.
 
 ## Restrictions
