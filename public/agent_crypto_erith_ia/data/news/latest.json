@@ -1,7 +1,7 @@
 {
   "schema": "atlas_news_sentinel_world_to_market_v1",
   "version": "V1.1-alpha.26.47.6",
-  "generated_at": "2026-11-29T23:21:49.915596+00:00",
+  "generated_at": "2026-11-30T04:32:22.838544+00:00",
   "status": "ok",
   "observation_only": true,
   "archive_only": true,
@@ -11,10 +11,10 @@
   "causal_claim": false,
   "message": "Flux mondial et crypto filtré par pertinence marché. Aucun conseil financier, aucun ordre automatique.",
   "summary": {
-    "events_24h": 6,
-    "operator_eligible_24h": 6,
+    "events_24h": 8,
+    "operator_eligible_24h": 8,
     "context_only_24h": 0,
-    "critical_24h": 4,
+    "critical_24h": 5,
     "strong_24h": 1,
     "sources_ok": 16,
     "sources_total": 16,
@@ -57,9 +57,9 @@
       "group": "finance",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "fetched_count": 50,
-      "qualified_count": 1,
-      "latency_ms": 40,
+      "fetched_count": 46,
+      "qualified_count": 0,
+      "latency_ms": 239,
       "error": null
     },
     {
@@ -68,9 +68,9 @@
       "group": "world",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "fetched_count": 27,
+      "fetched_count": 31,
       "qualified_count": 0,
-      "latency_ms": 70,
+      "latency_ms": 198,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "fetched_count": 10,
       "qualified_count": 10,
-      "latency_ms": 92,
+      "latency_ms": 112,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "fetched_count": 30,
       "qualified_count": 0,
-      "latency_ms": 227,
+      "latency_ms": 195,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "status": "ok",
       "fetched_count": 25,
       "qualified_count": 24,
-      "latency_ms": 100,
+      "latency_ms": 336,
       "error": null
     },
     {
@@ -113,8 +113,8 @@
       "url": "https://cointelegraph.com/rss",
       "status": "ok",
       "fetched_count": 30,
-      "qualified_count": 24,
-      "latency_ms": 191,
+      "qualified_count": 23,
+      "latency_ms": 125,
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "status": "ok",
       "fetched_count": 36,
       "qualified_count": 23,
-      "latency_ms": 151,
+      "latency_ms": 84,
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "status": "ok",
       "fetched_count": 15,
       "qualified_count": 7,
-      "latency_ms": 318,
+      "latency_ms": 397,
       "error": null
     },
     {
@@ -147,7 +147,7 @@
       "status": "ok",
       "fetched_count": 20,
       "qualified_count": 15,
-      "latency_ms": 138,
+      "latency_ms": 130,
       "error": null
     },
     {
@@ -157,8 +157,8 @@
       "url": "https://www.france24.com/fr/rss",
       "status": "ok",
       "fetched_count": 24,
-      "qualified_count": 1,
-      "latency_ms": 68,
+      "qualified_count": 0,
+      "latency_ms": 215,
       "error": null
     },
     {
@@ -169,7 +169,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 263,
+      "latency_ms": 1851,
       "error": null
     },
     {
@@ -178,9 +178,9 @@
       "group": "finance",
       "url": "https://news.google.com/rss/search?q=bitcoin+ethereum+ETF+flux+entrants+sorties+institutionnels+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
       "status": "ok",
-      "fetched_count": 8,
-      "qualified_count": 7,
-      "latency_ms": 286,
+      "fetched_count": 10,
+      "qualified_count": 9,
+      "latency_ms": 2015,
       "error": null
     },
     {
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched_count": 1,
       "qualified_count": 1,
-      "latency_ms": 268,
+      "latency_ms": 2033,
       "error": null
     },
     {
@@ -202,7 +202,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 276,
+      "latency_ms": 241,
       "error": null
     },
     {
@@ -213,7 +213,7 @@
       "status": "ok",
       "fetched_count": 25,
       "qualified_count": 25,
-      "latency_ms": 96,
+      "latency_ms": 213,
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 8144,
+      "latency_ms": 9365,
       "error": null
     }
   ],
@@ -253,11 +253,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-11-29T17:01:02+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.571205+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.571205+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.079381+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.079381+00:00",
       "freshness": {
         "iso": "2026-11-29T17:01:02+00:00",
-        "hours": 6.34,
+        "hours": 11.52,
         "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
@@ -1801,11 +1801,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-11-28T09:32:51+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.502910+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.502910+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.349817+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.349817+00:00",
       "freshness": {
         "iso": "2026-11-28T09:32:51+00:00",
-        "hours": 37.81,
+        "hours": 42.99,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -2107,11 +2107,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-11-29T08:53:13+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.857760+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.857760+00:00",
+      "first_seen_at": "2026-11-30T04:32:15.313964+00:00",
+      "last_seen_at": "2026-11-30T04:32:15.313964+00:00",
       "freshness": {
         "iso": "2026-11-29T08:53:13+00:00",
-        "hours": 14.47,
+        "hours": 19.65,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -2162,7 +2162,7 @@
         "feed_5dbc939ad198273f"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 5,
       "source_tier_label": "Agrégateur / découverte",
       "market_reaction": {
@@ -2185,6 +2185,9 @@
       "source_discovery_locale": "fr-FR",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_5dbc939ad198273f"
+      ],
       "headline_original": "XRP fait face à un test crucial à 1 $ alors que les entrées d'ETF ravivent les espoirs de reprise de fin d'année - KuCoin",
       "language_original": "fr",
       "translation_contract_build": "40.4.291",
@@ -2401,11 +2404,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-11-25T14:24:25+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.858711+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.858711+00:00",
+      "first_seen_at": "2026-11-30T04:32:15.314853+00:00",
+      "last_seen_at": "2026-11-30T04:32:15.314853+00:00",
       "freshness": {
         "iso": "2026-11-25T14:24:25+00:00",
-        "hours": 104.95,
+        "hours": 110.13,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2548,11 +2551,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-11-25T11:10:01+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.861318+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.861318+00:00",
+      "first_seen_at": "2026-11-30T04:32:15.317081+00:00",
+      "last_seen_at": "2026-11-30T04:32:15.317081+00:00",
       "freshness": {
         "iso": "2026-11-25T11:10:01+00:00",
-        "hours": 108.19,
+        "hours": 113.37,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -5123,11 +5126,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-11-25T14:10:24+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.532123+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.532123+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.292713+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.292713+00:00",
       "freshness": {
         "iso": "2026-11-25T14:10:24+00:00",
-        "hours": 105.19,
+        "hours": 110.36,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -5273,11 +5276,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-11-23T22:00:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.653525+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.653525+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.323846+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.323846+00:00",
       "freshness": {
         "iso": "2026-11-23T22:00:00+00:00",
-        "hours": 145.36,
+        "hours": 150.54,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -5874,11 +5877,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-11-27T11:07:17+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.510767+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.510767+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.357311+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.357311+00:00",
       "freshness": {
         "iso": "2026-11-27T11:07:17+00:00",
-        "hours": 60.24,
+        "hours": 65.42,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6468,11 +6471,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-11-27T13:44:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.633681+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.633681+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.138414+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.138414+00:00",
       "freshness": {
         "iso": "2026-11-27T13:44:00+00:00",
-        "hours": 57.63,
+        "hours": 62.8,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6617,11 +6620,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-11-26T21:13:53+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.650720+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.650720+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.154122+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.154122+00:00",
       "freshness": {
         "iso": "2026-11-26T21:13:53+00:00",
-        "hours": 74.13,
+        "hours": 79.31,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6926,11 +6929,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-11-27T13:24:17+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.590790+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.649635+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.095298+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.366380+00:00",
       "freshness": {
         "iso": "2026-11-27T13:24:17+00:00",
-        "hours": 57.96,
+        "hours": 63.13,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -7998,12 +8001,12 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-11-29T22:37:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.490351+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.490351+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.338190+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.338190+00:00",
       "freshness": {
         "iso": "2026-11-29T22:37:00+00:00",
-        "hours": 0.74,
-        "label": "Immédiate · moins de 2 h",
+        "hours": 5.92,
+        "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
       "evidence": {
@@ -8050,7 +8053,7 @@
         "feed_555bb458a787a54b"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -8072,6 +8075,9 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_555bb458a787a54b"
+      ],
       "headline_original": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
@@ -9045,11 +9051,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-11-27T10:00:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.515212+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.515212+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.360073+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.360073+00:00",
       "freshness": {
         "iso": "2026-11-27T10:00:00+00:00",
-        "hours": 61.36,
+        "hours": 66.54,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9192,11 +9198,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-11-28T19:06:11+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.496936+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.496936+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.344224+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.344224+00:00",
       "freshness": {
         "iso": "2026-11-28T19:06:11+00:00",
-        "hours": 28.26,
+        "hours": 33.43,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -9342,11 +9348,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-11-27T11:22:42+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.509627+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.509627+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.356144+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.356144+00:00",
       "freshness": {
         "iso": "2026-11-27T11:22:42+00:00",
-        "hours": 59.98,
+        "hours": 65.16,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9941,11 +9947,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-26T09:32:57+00:00",
-      "first_seen_at": "2026-11-29T23:21:42.009792+00:00",
-      "last_seen_at": "2026-11-29T23:21:42.009792+00:00",
+      "first_seen_at": "2026-11-30T04:32:15.463722+00:00",
+      "last_seen_at": "2026-11-30T04:32:15.463722+00:00",
       "freshness": {
         "iso": "2026-11-26T09:32:57+00:00",
-        "hours": 85.81,
+        "hours": 90.99,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -10087,11 +10093,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-11-29T10:38:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.620171+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.620171+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.125732+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.125732+00:00",
       "freshness": {
         "iso": "2026-11-29T10:38:00+00:00",
-        "hours": 12.73,
+        "hours": 17.9,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -10199,6 +10205,147 @@
         "watch": "SECURITY_SOURCE_VERIFICATION",
         "money_role": "REPORTED_THEFT_NOT_PROFIT",
         "reported_usd_loss": 5710000,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_b2e5fd49a81a69c2",
+      "event_id": "feed_b2e5fd49a81a69c2",
+      "fingerprint": "b2e5fd49a81a69c2",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "La vente de l’ETF de BlackRock pourrait maintenir le cours de Bitcoin sous 60 000 $ - BeInCrypto",
+      "body": "La vente de l’ETF de BlackRock pourrait maintenir le cours de Bitcoin sous 60 000 $ BeInCrypto",
+      "source_name": "Google News FR · ETF / flux institutionnels",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3VLN2NRN29fNU1tY0N6cmJYMFpZRkhsbGVhd2JRWXNtclAzUkVYTmJ1ZVdnWnkxR3dnVUcxbmpyRFZNcjRSZEFfWUNLeFNXdGlzWUtOVENlLVlUbms2ajk2cnljbWVsajN2ZDdLdXVub0s4NnFDaWh2UkVwbWpIRWRpX0I0WmN5Q0NlU3pLazZvaFUxelIwZw?oc=5",
+      "source_host": "news.google.com",
+      "source_group": "finance",
+      "source_class": "Presse économique reconnue",
+      "source_count": 1,
+      "source_names": [
+        "Google News FR · ETF / flux institutionnels"
+      ],
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3VLN2NRN29fNU1tY0N6cmJYMFpZRkhsbGVhd2JRWXNtclAzUkVYTmJ1ZVdnWnkxR3dnVUcxbmpyRFZNcjRSZEFfWUNLeFNXdGlzWUtOVENlLVlUbms2ajk2cnljbWVsajN2ZDdLdXVub0s4NnFDaWh2UkVwbWpIRWRpX0I0WmN5Q0NlU3pLazZvaFUxelIwZw?oc=5"
+      ],
+      "declared_status": "reported",
+      "event_type": "etf",
+      "event_label": "ETF / institutionnels",
+      "event_time": "2026-11-29T23:14:00+00:00",
+      "first_seen_at": "2026-11-30T04:32:15.307898+00:00",
+      "last_seen_at": "2026-11-30T04:32:15.307898+00:00",
+      "freshness": {
+        "iso": "2026-11-29T23:14:00+00:00",
+        "hours": 5.3,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 58,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 87,
+        "level": "Critique"
+      },
+      "direction": "catalyseur potentiel, sens à confirmer",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 16,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance renforcée",
+        "checks": "Comparer la réaction 24 h / 7 j, les confirmations et la mémoire Atlas.",
+        "tone": "warn"
+      },
+      "confirmations": 1,
+      "relevance_score": 10,
+      "matched_topics": [
+        "crypto",
+        "institutional"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "ETF / institutionnels",
+      "article_ids": [
+        "feed_b2e5fd49a81a69c2"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 5,
+      "source_tier_label": "Agrégateur / découverte",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 62,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "fr",
+      "source_discovery_locale": "fr-FR",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "La vente de l’ETF de BlackRock pourrait maintenir le cours de Bitcoin sous 60 000 $ - BeInCrypto",
+      "language_original": "fr",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": "La vente de l’ETF de BlackRock pourrait maintenir le cours de Bitcoin sous 60 000 $ - BeInCrypto",
+      "translation_engine": "native-fr-source",
+      "translation_quality_score": 100,
+      "translation_quality_flags": [],
+      "translation_status": "ORIGINAL_FR",
+      "display_headline": "La vente de l’ETF de BlackRock pourrait maintenir le cours de Bitcoin sous 60 000 $ - BeInCrypto",
+      "display_language": "fr",
+      "headline_fr_display": "La vente de l’ETF de BlackRock pourrait maintenir le cours de Bitcoin sous 60 000 $ - BeInCrypto",
+      "headline_fr_display_status": "native_fr",
+      "headline_fr_status": "original_fr",
+      "headline_fr_engine": "native-fr-source",
+      "headline_fr_quality_score": 100,
+      "headline_fr_quality_status": "native",
+      "headline_fr_quality_reasons": [],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
         "reported_usd_profit": null,
         "automated_trading_profit_proven": false,
         "bot_is_ai_agent_confirmed": false,
@@ -10386,11 +10533,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-11-24T09:20:28+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.854255+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.854255+00:00",
+      "first_seen_at": "2026-11-30T04:32:15.308958+00:00",
+      "last_seen_at": "2026-11-30T04:32:15.308958+00:00",
       "freshness": {
         "iso": "2026-11-24T09:20:28+00:00",
-        "hours": 134.02,
+        "hours": 139.2,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -11124,11 +11271,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-11-27T14:00:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.766530+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.766530+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.592110+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.592110+00:00",
       "freshness": {
         "iso": "2026-11-27T14:00:00+00:00",
-        "hours": 57.36,
+        "hours": 62.54,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -11272,11 +11419,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-11-28T14:00:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.500096+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.500096+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.347038+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.347038+00:00",
       "freshness": {
         "iso": "2026-11-28T14:00:00+00:00",
-        "hours": 33.36,
+        "hours": 38.54,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -11567,11 +11714,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-11-27T05:22:36+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.642186+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.642186+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.145699+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.145699+00:00",
       "freshness": {
         "iso": "2026-11-27T05:22:36+00:00",
-        "hours": 65.98,
+        "hours": 71.16,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -11713,11 +11860,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-11-25T19:28:54+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.613093+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.613093+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.115932+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.115932+00:00",
       "freshness": {
         "iso": "2026-11-25T19:28:54+00:00",
-        "hours": 99.88,
+        "hours": 105.06,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -12736,11 +12883,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-11-27T08:04:39+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.640562+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.640562+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.144249+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.144249+00:00",
       "freshness": {
         "iso": "2026-11-27T08:04:39+00:00",
-        "hours": 63.28,
+        "hours": 68.46,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -13025,11 +13172,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-11-27T21:15:29+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.626325+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.626325+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.131481+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.131481+00:00",
       "freshness": {
         "iso": "2026-11-27T21:15:29+00:00",
-        "hours": 50.1,
+        "hours": 55.28,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -13461,11 +13608,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-11-28T17:01:02+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.575390+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.575390+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.083098+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.083098+00:00",
       "freshness": {
         "iso": "2026-11-28T17:01:02+00:00",
-        "hours": 30.34,
+        "hours": 35.52,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -13715,155 +13862,6 @@
         "build": "news-truth-2026-10-31",
         "category": "REPORTED_SECURITY_INCIDENT",
         "watch": "SECURITY_SOURCE_VERIFICATION",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_05e0f70c6f1481a2",
-      "event_id": "feed_05e0f70c6f1481a2",
-      "fingerprint": "05e0f70c6f1481a2",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Billionaire Bill Ackman warns Fed will make a rate ‘mistake’ in December",
-      "body": "Markets and economists widely expect the US Federal Reserve to raise interest rates by 25 basis points in its December meeting.",
-      "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/markets/billionaire-bill-ackman-warns-fed-rate-hikes-could-trigger-recession",
-      "source_host": "cointelegraph.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Cointelegraph"
-      ],
-      "source_urls": [
-        "https://cointelegraph.com/markets/billionaire-bill-ackman-warns-fed-rate-hikes-could-trigger-recession"
-      ],
-      "declared_status": "reported",
-      "event_type": "macro",
-      "event_label": "Macroéconomie / banque centrale",
-      "event_time": "2026-11-23T02:47:39+00:00",
-      "first_seen_at": "2026-11-24T11:39:48.609817+00:00",
-      "last_seen_at": "2026-11-24T11:39:48.609817+00:00",
-      "freshness": {
-        "iso": "2026-11-23T02:47:39+00:00",
-        "hours": 32.87,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 54,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 80,
-        "level": "Fort"
-      },
-      "direction": "impact de marché large, sens à confirmer",
-      "assets": [],
-      "sectors": [
-        "Marché global"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 7,
-      "matched_topics": [
-        "macro"
-      ],
-      "driver_domains": [
-        "macro_liquidity"
-      ],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Macroéconomie / banque centrale",
-      "article_ids": [
-        "feed_05e0f70c6f1481a2"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 57,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "driver_domain:macro_liquidity",
-          "market_mechanism"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_05e0f70c6f1481a2"
-      ],
-      "headline_original": "Billionaire Bill Ackman warns Fed will make a rate ‘mistake’ in December",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Billionaire Bill Ackman warns Fed will make a rate ‘mistake’ in December",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
         "money_role": "UNCLASSIFIED",
         "reported_usd_loss": null,
         "reported_usd_profit": null,
@@ -14200,11 +14198,11 @@
       "event_type": "tokenomics",
       "event_label": "Tokenomics / unlock / burn",
       "event_time": "2026-11-26T16:50:23+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.529445+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.529445+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.370936+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.370936+00:00",
       "freshness": {
         "iso": "2026-11-26T16:50:23+00:00",
-        "hours": 78.52,
+        "hours": 83.7,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14495,11 +14493,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-11-28T13:28:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.621816+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.621816+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.127413+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.127413+00:00",
       "freshness": {
         "iso": "2026-11-28T13:28:00+00:00",
-        "hours": 33.89,
+        "hours": 39.07,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -14641,11 +14639,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-11-27T17:37:23+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.629010+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.629010+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.134156+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.134156+00:00",
       "freshness": {
         "iso": "2026-11-27T17:37:23+00:00",
-        "hours": 53.74,
+        "hours": 58.91,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14936,11 +14934,11 @@
       "event_type": "tokenomics",
       "event_label": "Tokenomics / unlock / burn",
       "event_time": "2026-11-27T11:14:28+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.638654+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.638654+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.142738+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.142738+00:00",
       "freshness": {
         "iso": "2026-11-27T11:14:28+00:00",
-        "hours": 60.12,
+        "hours": 65.3,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15083,11 +15081,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T10:15:51+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.592944+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.592944+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.097264+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.097264+00:00",
       "freshness": {
         "iso": "2026-11-27T10:15:51+00:00",
-        "hours": 61.1,
+        "hours": 66.27,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15231,11 +15229,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T04:29:47+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.524396+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.524396+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.368040+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.368040+00:00",
       "freshness": {
         "iso": "2026-11-27T04:29:47+00:00",
-        "hours": 66.87,
+        "hours": 72.04,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15678,12 +15676,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-29T13:22:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.616867+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.616867+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.122611+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.122611+00:00",
       "freshness": {
         "iso": "2026-11-29T13:22:00+00:00",
-        "hours": 9.99,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 15.17,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -15826,11 +15824,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T04:47:36+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.643843+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.643843+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.147132+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.147132+00:00",
       "freshness": {
         "iso": "2026-11-27T04:47:36+00:00",
-        "hours": 66.57,
+        "hours": 71.74,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16250,6 +16248,151 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_beb39785a15d30f5",
+      "event_id": "feed_beb39785a15d30f5",
+      "fingerprint": "beb39785a15d30f5",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "body": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-11-30T04:15:23+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.337022+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.337022+00:00",
+      "freshness": {
+        "iso": "2026-11-30T04:15:23+00:00",
+        "hours": 0.28,
+        "label": "Immédiate · moins de 2 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 55,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1",
+        "IA"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_beb39785a15d30f5"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 53,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_bd46c6b867339630",
       "event_id": "feed_bd46c6b867339630",
       "fingerprint": "bd46c6b867339630",
@@ -16273,11 +16416,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-28T16:01:54+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.498950+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.498950+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.345923+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.345923+00:00",
       "freshness": {
         "iso": "2026-11-28T16:01:54+00:00",
-        "hours": 31.33,
+        "hours": 36.51,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16418,11 +16561,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-28T13:02:18+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.501872+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.501872+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.348729+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.348729+00:00",
       "freshness": {
         "iso": "2026-11-28T13:02:18+00:00",
-        "hours": 34.32,
+        "hours": 39.5,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16565,11 +16708,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T12:16:07+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.504996+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.504996+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.351924+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.351924+00:00",
       "freshness": {
         "iso": "2026-11-27T12:16:07+00:00",
-        "hours": 59.09,
+        "hours": 64.27,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16712,11 +16855,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T11:45:47+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.506699+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.506699+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.353490+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.353490+00:00",
       "freshness": {
         "iso": "2026-11-27T11:45:47+00:00",
-        "hours": 59.6,
+        "hours": 64.77,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16859,11 +17002,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T11:34:37+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.508285+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.508285+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.355080+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.355080+00:00",
       "freshness": {
         "iso": "2026-11-27T11:34:37+00:00",
-        "hours": 59.78,
+        "hours": 64.96,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17006,11 +17149,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T09:49:55+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.516842+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.516842+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.361763+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.361763+00:00",
       "freshness": {
         "iso": "2026-11-27T09:49:55+00:00",
-        "hours": 61.53,
+        "hours": 66.71,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17154,11 +17297,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T07:33:01+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.518513+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.518513+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.363425+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.363425+00:00",
       "freshness": {
         "iso": "2026-11-27T07:33:01+00:00",
-        "hours": 63.81,
+        "hours": 68.99,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17301,11 +17444,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-27T05:06:32+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.520945+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.520945+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.365268+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.365268+00:00",
       "freshness": {
         "iso": "2026-11-27T05:06:32+00:00",
-        "hours": 66.25,
+        "hours": 71.43,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17448,11 +17591,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-11-26T17:30:00+00:00",
-      "first_seen_at": "2026-11-29T23:21:41.528066+00:00",
-      "last_seen_at": "2026-11-29T23:21:41.528066+00:00",
+      "first_seen_at": "2026-11-30T04:32:13.369768+00:00",
+      "last_seen_at": "2026-11-30T04:32:13.369768+00:00",
       "freshness": {
         "iso": "2026-11-26T17:30:00+00:00",
-        "hours": 77.86,
+        "hours": 83.04,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -18015,155 +18158,6 @@
         "read_only": true
       },
       "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_adcef60ae33a7493",
-      "event_id": "feed_adcef60ae33a7493",
-      "fingerprint": "adcef60ae33a7493",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles",
-      "body": "Crypto sentiment is near rock bottom, but Galaxy sees room for a deeper slide and even longtime crypto bulls are wary of buying amid fears of AI and quantum computing.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/11/25/this-time-actually-seems-different-crypto-veterans-brace-for-more-pain-as-bitcoin-tumbles",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/markets/2026/11/25/this-time-actually-seems-different-crypto-veterans-brace-for-more-pain-as-bitcoin-tumbles"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-11-25T17:38:33+00:00",
-      "first_seen_at": "2026-11-27T09:08:34.208918+00:00",
-      "last_seen_at": "2026-11-27T09:08:34.208918+00:00",
-      "freshness": {
-        "iso": "2026-11-25T17:38:33+00:00",
-        "hours": 39.5,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1",
-        "IA"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_adcef60ae33a7493"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 53,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_adcef60ae33a7493"
-      ],
-      "headline_original": "'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] 'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
     }
   ],
   "event_core": {
@@ -18184,8 +18178,8 @@
     "secret_required": false,
     "paid_service": false,
     "total_events": 120,
-    "accepted_french": 15,
-    "archive_english": 105,
+    "accepted_french": 16,
+    "archive_english": 104,
     "display_coverage": 120,
     "operator_lane_rule": "native French only; English preserved as archive evidence"
   },
@@ -18199,8 +18193,8 @@
     "secret_required": false,
     "paid_service": false,
     "total_events": 120,
-    "accepted_french": 15,
-    "archive_english": 105,
+    "accepted_french": 16,
+    "archive_english": 104,
     "display_coverage": 120,
     "operator_lane_rule": "native French only; English preserved as archive evidence"
   },
