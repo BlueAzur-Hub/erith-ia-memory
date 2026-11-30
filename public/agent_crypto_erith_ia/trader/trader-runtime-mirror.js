@@ -91,7 +91,7 @@ function mount(){
     doc.head.appendChild(script);
   }
   // Native Trader-only module. Contract and panel execute in the iframe that
-  // owns the navigation, sessionStorage and private OKX read surface.
+  // owns the navigation and private OKX read surface; Bridge bearer stays in page RAM only.
   if(!doc.getElementById("traderAiCtContractScript")){
     const contract=doc.createElement("script");
     contract.id="traderAiCtContractScript";
