@@ -520,6 +520,15 @@
       "cost_evaluable": 2,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-01|2026-12-01T09:32:57Z",
+      "qualified_at_utc": "2026-12-01T09:32:57Z",
+      "candidates": 20,
+      "okx_pairs": 5,
+      "cost_evaluable": 1,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -3493,6 +3502,25 @@
           "elapsed_hours": 25.63
         }
       ]
+    },
+    {
+      "id": "meteora|2026-12-01",
+      "coin_id": "meteora",
+      "symbol": "MET",
+      "pair": "MET-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-01T09:33:15Z",
+      "entry_bid_usdt": "0.1757",
+      "entry_ask_usdt": "0.176",
+      "entry_investment_usdt": "99.999872544",
+      "net_sellable_qty": "566.479",
+      "break_even_bid_rise_pct": 0.774,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
     }
   ]
 }
