@@ -1346,6 +1346,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-01",
+      "date_utc": "2026-12-01",
+      "first_seen_at_utc": "2026-12-01T02:52:11.178Z",
+      "source_times_utc": [
+        "2026-12-01T02:15:29.764Z",
+        "2026-12-01T02:19:53.489Z"
+      ],
+      "universe_eligible": 352,
+      "policy_matches": 39,
+      "selected": [
+        {
+          "coin_id": "doublezero",
+          "symbol": "2Z",
+          "source_at_utc": "2026-12-01T02:19:53.489Z",
+          "rank": 255,
+          "price_usd": 0.016986487119712183
+        },
+        {
+          "coin_id": "zcash",
+          "symbol": "ZEC",
+          "source_at_utc": "2026-12-01T02:15:29.764Z",
+          "rank": 11,
+          "price_usd": 829.0628663076121
+        },
+        {
+          "coin_id": "fartcoin",
+          "symbol": "FARTCOIN",
+          "source_at_utc": "2026-12-01T02:19:53.489Z",
+          "rank": 272,
+          "price_usd": 0.08404639140422787
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -3034,6 +3069,27 @@
       "file": "observations/2026-11-30T085039806Z--2026-11-30.json",
       "sha256": "3ea256fba13f9c385442c7813945c5533b11eb1f8699fce68d506c2894506165",
       "recorded_at_utc": "2026-11-30T08:50:39.806Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
+    },
+    {
+      "cohort_id": "2026-11-29",
+      "file": "observations/2026-12-01T025211178Z--2026-11-29.json",
+      "sha256": "0a249d4a21240f0cd4bca8048a3686a6967b328de2cc59eb02defc9f7819d0ff",
+      "recorded_at_utc": "2026-12-01T02:52:11.178Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-11-30",
+      "file": "observations/2026-12-01T025211178Z--2026-11-30.json",
+      "sha256": "ee8a0dadf4c947a96dd0edfe10a0b03bf72a812365a0150dae6c137765055cd2",
+      "recorded_at_utc": "2026-12-01T02:52:11.178Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-01",
+      "file": "observations/2026-12-01T025211178Z--2026-12-01.json",
+      "sha256": "cfc3730ca349a62fae1c7ebae1b41313cb429aed4f1cbaae2dc89e87bf3f9f47",
+      "recorded_at_utc": "2026-12-01T02:52:11.178Z",
       "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
