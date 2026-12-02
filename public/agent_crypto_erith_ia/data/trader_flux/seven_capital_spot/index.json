@@ -1381,6 +1381,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-02",
+      "date_utc": "2026-12-02",
+      "first_seen_at_utc": "2026-12-02T21:53:04.774Z",
+      "source_times_utc": [
+        "2026-12-02T21:40:52.060Z",
+        "2026-12-02T21:41:21.568Z"
+      ],
+      "universe_eligible": 335,
+      "policy_matches": 3,
+      "selected": [
+        {
+          "coin_id": "ape-and-pepe",
+          "symbol": "APEPE",
+          "source_at_utc": "2026-12-02T21:40:52.060Z",
+          "rank": 116,
+          "price_usd": 0.000001564249304004083
+        },
+        {
+          "coin_id": "sentient",
+          "symbol": "SENT",
+          "source_at_utc": "2026-12-02T21:40:52.060Z",
+          "rank": 155,
+          "price_usd": 0.026608383784191586
+        },
+        {
+          "coin_id": "orca",
+          "symbol": "ORCA",
+          "source_at_utc": "2026-12-02T21:41:21.568Z",
+          "rank": 289,
+          "price_usd": 1.2758565708236171
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -3105,6 +3140,20 @@
       "sha256": "901f1004a526d795f177b209f03d8c43a69eeea64cd29e06825379aab31dab6a",
       "recorded_at_utc": "2026-12-01T22:57:41.537Z",
       "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-01",
+      "file": "observations/2026-12-02T215304774Z--2026-12-01.json",
+      "sha256": "dbf5a56410135903aacd54df560fd3f3dc267c31e926a80e275dd04f285996cc",
+      "recorded_at_utc": "2026-12-02T21:53:04.774Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-02",
+      "file": "observations/2026-12-02T215304774Z--2026-12-02.json",
+      "sha256": "381d420b274f662dd7c294d835b329926e53a5e6d9167ee2299b795192570572",
+      "recorded_at_utc": "2026-12-02T21:53:04.774Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
 }
