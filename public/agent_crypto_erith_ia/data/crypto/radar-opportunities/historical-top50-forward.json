@@ -1,7 +1,7 @@
 {
   "schema": "erith.radar.top50-retrospective-review.v1",
   "record_kind": "retrospective_descriptive_check_not_paper_trades",
-  "latest_archive_day_utc": "2026-12-02",
+  "latest_archive_day_utc": "2026-12-03",
   "archive_days_scanned": 60,
   "selection_scope": "Top50 historical daily snapshots only; separate criteria from prospective Top1000",
   "selection_filters": {
@@ -15,23 +15,6 @@
   "trade_executions_recorded": false,
   "note": "Pure retrospective, with possible selection and survivorship bias. Only an exact future dated public snapshot with the same asset id is compared; missing is null, not zero.",
   "observations": [
-    {
-      "id": "sky",
-      "symbol": "SKY",
-      "rank": 49,
-      "observed_at": "2026-10-04T21:30:42.297Z",
-      "price_usd": 0.0975766504461182,
-      "change24h_pct": 9.06653,
-      "change7d_pct": 23.6677,
-      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
-      "future_7d_date": "2026-10-11",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "ASSET_NOT_IN_TOP50",
-      "source_path": "data/history/2026-10-04.jsonl",
-      "followup_source_path": null
-    },
     {
       "id": "near",
       "symbol": "NEAR",
@@ -1028,12 +1011,12 @@
       "change7d_pct": 68.5719,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-03",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-03T18:14:11.702Z",
+      "observed_followup_price_usd": 2.2262845665100803,
+      "followup_change_pct": 123.87,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-11-26.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-03.jsonl"
     },
     {
       "id": "whitebit",
@@ -1045,12 +1028,12 @@
       "change7d_pct": 0.6111,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-03",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-03T18:14:11.702Z",
+      "observed_followup_price_usd": 53.470833380034755,
+      "followup_change_pct": -12.73,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-11-26.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-03.jsonl"
     },
     {
       "id": "bitway",
@@ -1271,6 +1254,40 @@
       "followup_change_pct": null,
       "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
       "source_path": "data/history/2026-12-01.jsonl",
+      "followup_source_path": null
+    },
+    {
+      "id": "zcash",
+      "symbol": "ZEC",
+      "rank": 11,
+      "observed_at": "2026-12-03T18:14:11.702Z",
+      "price_usd": 871.0163705514916,
+      "change24h_pct": 11.31195,
+      "change7d_pct": 24.7924,
+      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
+      "future_7d_date": "2026-12-10",
+      "observed_followup_at": null,
+      "observed_followup_price_usd": null,
+      "followup_change_pct": null,
+      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "source_path": "data/history/2026-12-03.jsonl",
+      "followup_source_path": null
+    },
+    {
+      "id": "near",
+      "symbol": "NEAR",
+      "rank": 20,
+      "observed_at": "2026-12-03T18:14:11.702Z",
+      "price_usd": 3.358978393794498,
+      "change24h_pct": 8.41906,
+      "change7d_pct": 11.0903,
+      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
+      "future_7d_date": "2026-12-10",
+      "observed_followup_at": null,
+      "observed_followup_price_usd": null,
+      "followup_change_pct": null,
+      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "source_path": "data/history/2026-12-03.jsonl",
       "followup_source_path": null
     }
   ]
