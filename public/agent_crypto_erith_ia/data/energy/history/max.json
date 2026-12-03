@@ -5,7 +5,7 @@
   "status": "ready",
   "horizon": "max",
   "resolution": "1mo",
-  "generated_at": "2026-12-01T20:55:11.122Z",
+  "generated_at": "2026-12-03T02:02:50.764Z",
   "source": "Yahoo Finance chart endpoint",
   "instrument_scope": "continuous_futures_history",
   "assets_expected": 3,
@@ -2448,14 +2448,23 @@
           "open": 82.55000305175781,
           "high": 87.08999633789062,
           "low": 82.29000091552734,
-          "close": 86.25,
-          "volume": 219541.0
+          "close": 86.41000366210938,
+          "volume": 220341.0
+        },
+        {
+          "time": "2026-12-03T01:52:42Z",
+          "date": "2026-12-03",
+          "open": 87.44000244140625,
+          "high": 87.54000091552734,
+          "low": 87.01000213623047,
+          "close": 87.16000366210938,
+          "volume": 4316.0
         }
       ],
-      "points_count": 269,
+      "points_count": 270,
       "history_start": "2000-09-01T04:00:00Z",
-      "history_end": "2026-12-01T05:00:00Z",
-      "span_years": 26.248
+      "history_end": "2026-12-03T01:52:42Z",
+      "span_years": 26.254
     },
     {
       "asset_id": "brent",
@@ -4261,17 +4270,26 @@
         {
           "time": "2026-12-01T05:00:00Z",
           "date": "2026-12-01",
-          "open": 88.0,
-          "high": 92.58000183105469,
-          "low": 87.88999938964844,
-          "close": 91.97000122070312,
-          "volume": 29709.0
+          "open": 90.48999786376953,
+          "high": 95.31999969482422,
+          "low": 90.4000015258789,
+          "close": 94.79000091552734,
+          "volume": 28660.0
+        },
+        {
+          "time": "2026-12-03T01:52:34Z",
+          "date": "2026-12-03",
+          "open": 92.8499984741211,
+          "high": 93.0199966430664,
+          "low": 92.66000366210938,
+          "close": 92.7300033569336,
+          "volume": 496.0
         }
       ],
-      "points_count": 199,
+      "points_count": 200,
       "history_start": "2007-08-01T04:00:00Z",
-      "history_end": "2026-12-01T05:00:00Z",
-      "span_years": 19.335
+      "history_end": "2026-12-03T01:52:34Z",
+      "span_years": 19.34
     },
     {
       "asset_id": "natural_gas",
@@ -6710,21 +6728,30 @@
           "open": 3.4089999198913574,
           "high": 3.5910000801086426,
           "low": 3.3910000324249268,
-          "close": 3.51200008392334,
-          "volume": 181552.0
+          "close": 3.484999895095825,
+          "volume": 166686.0
+        },
+        {
+          "time": "2026-12-03T01:52:24Z",
+          "date": "2026-12-03",
+          "open": 3.5139999389648438,
+          "high": 3.5299999713897705,
+          "low": 3.50600004196167,
+          "close": 3.513000011444092,
+          "volume": 1435.0
         }
       ],
-      "points_count": 269,
+      "points_count": 270,
       "history_start": "2000-09-01T04:00:00Z",
-      "history_end": "2026-12-01T05:00:00Z",
-      "span_years": 26.248
+      "history_end": "2026-12-03T01:52:24Z",
+      "span_years": 26.254
     }
   ],
   "coverage": {
-    "min_span_years": 19.335,
-    "max_span_years": 26.248,
-    "min_points": 199,
-    "max_points": 269
+    "min_span_years": 19.34,
+    "max_span_years": 26.254,
+    "min_points": 200,
+    "max_points": 270
   },
   "integrity": {
     "no_invented_values": true,
