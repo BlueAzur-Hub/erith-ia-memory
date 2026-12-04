@@ -1,14 +1,14 @@
 {
   "schema": "agent_crypto_metals_collector_status_v1",
   "version": "2.3.0",
-  "status": "ready",
+  "status": "partial",
   "provider_id": "public_metals_multi_source",
   "provider_name": "Gold API + Yahoo Finance Futures + BCE",
   "bridge_required": false,
   "public_page_mode": "github_actions_archive_reader",
-  "last_attempt_at": "2026-12-03T18:08:04.924Z",
-  "last_success_at": "2026-12-03T18:08:04.924Z",
-  "last_error": null,
+  "last_attempt_at": "2026-12-04T10:15:21.484Z",
+  "last_success_at": "2026-12-04T10:15:21.484Z",
+  "last_error": "BCE USD/EUR: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Max retries exceeded with url: /service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=10&format=csvdata (Caused by ResponseError('too many 503 error responses'))",
   "assets_expected": 5,
   "assets_received": 5,
   "current": {
@@ -42,7 +42,7 @@
       "id": "ecb",
       "role": "usd_eur_reference_rate",
       "authentication": "none",
-      "state": "ready"
+      "state": "unavailable"
     }
   ],
   "history": {
@@ -50,8 +50,8 @@
     "preserved": false,
     "file": "history/public_1y.json",
     "snapshots": 262,
-    "oldest_at": "2025-11-18T05:00:00.000Z",
-    "newest_at": "2026-12-03T05:00:00.000Z",
+    "oldest_at": "2025-11-19T05:00:00.000Z",
+    "newest_at": "2026-12-04T05:00:00.000Z",
     "series_points": {
       "gold": 262,
       "silver": 262,
@@ -67,14 +67,14 @@
     "file": "history/intraday_24h.json",
     "assets": 5,
     "series_points": {
-      "gold": 349,
-      "silver": 349,
-      "platinum": 348,
-      "palladium": 344,
-      "copper": 349
+      "gold": 339,
+      "silver": 339,
+      "platinum": 339,
+      "palladium": 328,
+      "copper": 337
     },
-    "oldest_at": "2026-12-02T12:00:00.000Z",
-    "newest_at": "2026-12-03T17:58:19.000Z",
+    "oldest_at": "2026-12-03T05:00:00.000Z",
+    "newest_at": "2026-12-04T10:05:26.000Z",
     "interval": "5m",
     "window_hours": 24,
     "source_id": "yahoo_finance"
@@ -83,10 +83,10 @@
     "available": true,
     "complete_24h": true,
     "file": "history/spot_48h.json",
-    "snapshots": 2,
+    "snapshots": 3,
     "oldest_at": "2026-12-02T13:50:53.606Z",
-    "newest_at": "2026-12-03T18:08:04.924Z",
-    "span_hours": 28.286477,
+    "newest_at": "2026-12-04T10:15:21.484Z",
+    "span_hours": 44.407744,
     "retention_hours": 48,
     "minimum_complete_hours": 20,
     "source_id": "gold_api"
@@ -116,6 +116,6 @@
     "history_never_fabricated": true,
     "intraday_futures_and_current_spot_separated": true
   },
-  "updated_at": "2026-12-03T18:08:04.924Z",
+  "updated_at": "2026-12-04T10:15:21.484Z",
   "collector": "tools/collect_public_metals.py"
 }
