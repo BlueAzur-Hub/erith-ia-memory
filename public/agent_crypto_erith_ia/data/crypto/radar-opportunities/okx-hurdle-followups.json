@@ -529,6 +529,15 @@
       "cost_evaluable": 1,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-04|2026-12-04T16:18:28Z",
+      "qualified_at_utc": "2026-12-04T16:18:28Z",
+      "candidates": 20,
+      "okx_pairs": 3,
+      "cost_evaluable": 1,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -3623,6 +3632,25 @@
           "elapsed_hours": 54.26
         }
       ]
+    },
+    {
+      "id": "zencash|2026-12-04",
+      "coin_id": "zencash",
+      "symbol": "ZEN",
+      "pair": "ZEN-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-04T16:18:36Z",
+      "entry_bid_usdt": "3.973",
+      "entry_ask_usdt": "3.979",
+      "entry_investment_usdt": "99.9996844686",
+      "net_sellable_qty": "25.0566",
+      "break_even_bid_rise_pct": 0.7541,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
     }
   ]
 }
