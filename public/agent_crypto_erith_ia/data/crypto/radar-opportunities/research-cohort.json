@@ -1,6 +1,6 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-12-04T16:55:53Z",
+  "source_qualification_at_utc": "2026-12-04T22:06:36Z",
   "source_observation_date_utc": "2026-12-04",
   "forward_archive_dates_utc": [
     "2026-10-16",
@@ -78,8 +78,8 @@
         "venue": "Bitget",
         "pair": "ARIAUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 15.43433,
-        "roundtrip_cost_pct_assumed": 0.39131
+        "spread_bps_at_snapshot": 25.33363,
+        "roundtrip_cost_pct_assumed": 0.45687
       },
       "detections_archived": 8,
       "j1_observed": 7,
@@ -104,8 +104,8 @@
         "venue": "Bitget",
         "pair": "BLESSUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 26.90384,
-        "roundtrip_cost_pct_assumed": 0.46804
+        "spread_bps_at_snapshot": 14.9803,
+        "roundtrip_cost_pct_assumed": 0.39868
       },
       "detections_archived": 6,
       "j1_observed": 5,
@@ -130,8 +130,8 @@
         "venue": "Bitget",
         "pair": "IDOLUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.7457,
-        "roundtrip_cost_pct_assumed": 0.37462
+        "spread_bps_at_snapshot": 14.37815,
+        "roundtrip_cost_pct_assumed": 0.34329
       },
       "detections_archived": 16,
       "j1_observed": 15,
@@ -157,8 +157,8 @@
         "venue": "OKX",
         "pair": "MERL-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 11.31435,
-        "roundtrip_cost_pct_assumed": 0.39742
+        "spread_bps_at_snapshot": 11.25915,
+        "roundtrip_cost_pct_assumed": 0.39458
       },
       "detections_archived": 4,
       "j1_observed": 2,
@@ -183,8 +183,8 @@
         "venue": "Binance",
         "pair": "NBISBUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 3.88387,
-        "roundtrip_cost_pct_assumed": 0.23865
+        "spread_bps_at_snapshot": 2.9634,
+        "roundtrip_cost_pct_assumed": 0.22947
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -210,8 +210,8 @@
         "venue": "Bitget",
         "pair": "OUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.66539,
-        "roundtrip_cost_pct_assumed": 0.39468
+        "spread_bps_at_snapshot": 12.16017,
+        "roundtrip_cost_pct_assumed": 0.39141
       },
       "detections_archived": 7,
       "j1_observed": 6,
@@ -236,8 +236,8 @@
         "venue": "Binance",
         "pair": "SSVUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 19.78239,
-        "roundtrip_cost_pct_assumed": 0.39713
+        "spread_bps_at_snapshot": 25.31005,
+        "roundtrip_cost_pct_assumed": 0.49536
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -245,6 +245,32 @@
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "tagger",
+      "symbol": "TAG",
+      "name": "TAGGER",
+      "group": "primary_research",
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 309,
+      "change24h_pct_at_snapshot": 5.86085,
+      "change7d_pct_at_snapshot": 34.7173,
+      "volume24h_aggregate_usd": 2776833,
+      "spot": {
+        "venue": "Bitget",
+        "pair": "TAGUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 15.18413,
+        "roundtrip_cost_pct_assumed": 0.3633
+      },
+      "detections_archived": 8,
+      "j1_observed": 7,
+      "j7_observed": 4,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -263,38 +289,12 @@
         "venue": "Bitget",
         "pair": "VELVETUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 9.37537,
-        "roundtrip_cost_pct_assumed": 0.39773
+        "spread_bps_at_snapshot": 16.22262,
+        "roundtrip_cost_pct_assumed": 0.40276
       },
       "detections_archived": 6,
       "j1_observed": 5,
       "j7_observed": 4,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "xdce-crowd-sale",
-      "symbol": "XDC",
-      "name": "XDC Network",
-      "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 93,
-      "change24h_pct_at_snapshot": 5.08633,
-      "change7d_pct_at_snapshot": 1.4632,
-      "volume24h_aggregate_usd": 21186613,
-      "spot": {
-        "venue": "Bitget",
-        "pair": "XDCUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 7.73395,
-        "roundtrip_cost_pct_assumed": 0.33587
-      },
-      "detections_archived": 2,
-      "j1_observed": 1,
-      "j7_observed": 1,
       "risks_and_missing_evidence": [
         "token_contract_not_verified"
       ],
@@ -315,8 +315,8 @@
         "venue": "Binance",
         "pair": "ZENUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.67951,
-        "roundtrip_cost_pct_assumed": 0.27651
+        "spread_bps_at_snapshot": 11.24227,
+        "roundtrip_cost_pct_assumed": 0.31648
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -342,8 +342,8 @@
         "venue": "Bitget",
         "pair": "FUNUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 116.05416,
-        "roundtrip_cost_pct_assumed": 1.35144
+        "spread_bps_at_snapshot": 121.45749,
+        "roundtrip_cost_pct_assumed": 1.7553
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -356,25 +356,25 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "tagger",
-      "symbol": "TAG",
-      "name": "TAGGER",
+      "coin_id": "xdce-crowd-sale",
+      "symbol": "XDC",
+      "name": "XDC Network",
       "group": "additional_spot_research",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 309,
-      "change24h_pct_at_snapshot": 5.86085,
-      "change7d_pct_at_snapshot": 34.7173,
-      "volume24h_aggregate_usd": 2776833,
+      "rank_at_snapshot": 93,
+      "change24h_pct_at_snapshot": 5.08633,
+      "change7d_pct_at_snapshot": 1.4632,
+      "volume24h_aggregate_usd": 21186613,
       "spot": {
         "venue": "Bitget",
-        "pair": "TAGUSDT",
+        "pair": "XDCUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 15.08675,
-        "roundtrip_cost_pct_assumed": 0.48978
+        "spread_bps_at_snapshot": 31.55819,
+        "roundtrip_cost_pct_assumed": 0.59116
       },
-      "detections_archived": 8,
-      "j1_observed": 7,
-      "j7_observed": 4,
+      "detections_archived": 2,
+      "j1_observed": 1,
+      "j7_observed": 1,
       "risks_and_missing_evidence": [
         "token_contract_not_verified"
       ],
