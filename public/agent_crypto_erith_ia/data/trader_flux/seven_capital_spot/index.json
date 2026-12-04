@@ -1416,6 +1416,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-04",
+      "date_utc": "2026-12-04",
+      "first_seen_at_utc": "2026-12-04T13:56:44.734Z",
+      "source_times_utc": [
+        "2026-12-04T13:56:10.220Z",
+        "2026-12-04T13:56:21.572Z"
+      ],
+      "universe_eligible": 369,
+      "policy_matches": 4,
+      "selected": [
+        {
+          "coin_id": "xdce-crowd-sale",
+          "symbol": "XDC",
+          "source_at_utc": "2026-12-04T13:56:10.220Z",
+          "rank": 93,
+          "price_usd": 0.02674254302632122
+        },
+        {
+          "coin_id": "arbitrum",
+          "symbol": "ARB",
+          "source_at_utc": "2026-12-04T13:56:10.220Z",
+          "rank": 72,
+          "price_usd": 0.1222156749295882
+        },
+        {
+          "coin_id": "midnight-3",
+          "symbol": "NIGHT",
+          "source_at_utc": "2026-12-04T13:56:10.220Z",
+          "rank": 74,
+          "price_usd": 0.04953038661303237
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -3153,6 +3188,20 @@
       "file": "observations/2026-12-02T215304774Z--2026-12-02.json",
       "sha256": "381d420b274f662dd7c294d835b329926e53a5e6d9167ee2299b795192570572",
       "recorded_at_utc": "2026-12-02T21:53:04.774Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
+    },
+    {
+      "cohort_id": "2026-12-02",
+      "file": "observations/2026-12-04T135644734Z--2026-12-02.json",
+      "sha256": "955fc0ff874d20153e2fc8b5c5c7f0d235d795c40fe01e31f3641b8b90c35094",
+      "recorded_at_utc": "2026-12-04T13:56:44.734Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-04",
+      "file": "observations/2026-12-04T135644734Z--2026-12-04.json",
+      "sha256": "ab98a77765964ed73780835251b60f45a4f0aa326beb644c14eb9949f85a4945",
+      "recorded_at_utc": "2026-12-04T13:56:44.734Z",
       "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
