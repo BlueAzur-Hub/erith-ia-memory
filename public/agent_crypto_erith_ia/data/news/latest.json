@@ -1,7 +1,7 @@
 {
   "schema": "atlas_news_sentinel_world_to_market_v1",
   "version": "V1.1-alpha.26.47.6",
-  "generated_at": "2026-12-05T13:50:09.280995+00:00",
+  "generated_at": "2026-12-05T21:34:54.679192+00:00",
   "status": "ok",
   "observation_only": true,
   "archive_only": true,
@@ -11,11 +11,11 @@
   "causal_claim": false,
   "message": "Flux mondial et crypto filtré par pertinence marché. Aucun conseil financier, aucun ordre automatique.",
   "summary": {
-    "events_24h": 17,
-    "operator_eligible_24h": 17,
+    "events_24h": 12,
+    "operator_eligible_24h": 12,
     "context_only_24h": 0,
-    "critical_24h": 9,
-    "strong_24h": 1,
+    "critical_24h": 6,
+    "strong_24h": 0,
     "sources_ok": 16,
     "sources_total": 16,
     "sources_failed": 0,
@@ -23,16 +23,16 @@
     "decision": "Surveillance renforcée",
     "driver_coverage": {
       "macro_liquidity": {
-        "events_72h": 11,
+        "events_72h": 8,
         "distinct_sources": 5
       },
       "institutional_flows": {
-        "events_72h": 3,
-        "distinct_sources": 2
+        "events_72h": 2,
+        "distinct_sources": 1
       },
       "regulation": {
-        "events_72h": 8,
-        "distinct_sources": 4
+        "events_72h": 5,
+        "distinct_sources": 3
       },
       "leverage": {
         "events_72h": 1,
@@ -45,8 +45,8 @@
       "build": "40.6.418",
       "schema": "atlas_news_event_core_v1",
       "unique_events": 120,
-      "articles": 133,
-      "clustered_articles": 13,
+      "articles": 134,
+      "clustered_articles": 14,
       "contract": "one real event = one operator story; articles = confirmations"
     }
   },
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched_count": 50,
       "qualified_count": 4,
-      "latency_ms": 387,
+      "latency_ms": 291,
       "error": null
     },
     {
@@ -68,9 +68,9 @@
       "group": "world",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "fetched_count": 28,
+      "fetched_count": 24,
       "qualified_count": 1,
-      "latency_ms": 189,
+      "latency_ms": 345,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "fetched_count": 10,
       "qualified_count": 10,
-      "latency_ms": 101,
+      "latency_ms": 105,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "fetched_count": 30,
       "qualified_count": 0,
-      "latency_ms": 248,
+      "latency_ms": 393,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "status": "ok",
       "fetched_count": 25,
       "qualified_count": 23,
-      "latency_ms": 293,
+      "latency_ms": 113,
       "error": null
     },
     {
@@ -114,7 +114,7 @@
       "status": "ok",
       "fetched_count": 30,
       "qualified_count": 29,
-      "latency_ms": 251,
+      "latency_ms": 204,
       "error": null
     },
     {
@@ -124,8 +124,8 @@
       "url": "https://decrypt.co/feed",
       "status": "ok",
       "fetched_count": 37,
-      "qualified_count": 31,
-      "latency_ms": 99,
+      "qualified_count": 33,
+      "latency_ms": 51,
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "status": "ok",
       "fetched_count": 15,
       "qualified_count": 6,
-      "latency_ms": 664,
+      "latency_ms": 395,
       "error": null
     },
     {
@@ -147,7 +147,7 @@
       "status": "ok",
       "fetched_count": 20,
       "qualified_count": 16,
-      "latency_ms": 121,
+      "latency_ms": 100,
       "error": null
     },
     {
@@ -157,8 +157,8 @@
       "url": "https://www.france24.com/fr/rss",
       "status": "ok",
       "fetched_count": 24,
-      "qualified_count": 3,
-      "latency_ms": 54,
+      "qualified_count": 2,
+      "latency_ms": 132,
       "error": null
     },
     {
@@ -169,7 +169,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 221,
+      "latency_ms": 238,
       "error": null
     },
     {
@@ -180,7 +180,7 @@
       "status": "ok",
       "fetched_count": 5,
       "qualified_count": 4,
-      "latency_ms": 262,
+      "latency_ms": 276,
       "error": null
     },
     {
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched_count": 4,
       "qualified_count": 3,
-      "latency_ms": 228,
+      "latency_ms": 273,
       "error": null
     },
     {
@@ -202,7 +202,7 @@
       "status": "ok",
       "fetched_count": 1,
       "qualified_count": 1,
-      "latency_ms": 306,
+      "latency_ms": 328,
       "error": null
     },
     {
@@ -213,7 +213,7 @@
       "status": "ok",
       "fetched_count": 25,
       "qualified_count": 25,
-      "latency_ms": 75,
+      "latency_ms": 136,
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 147,
+      "latency_ms": 154,
       "error": null
     }
   ],
@@ -868,12 +868,12 @@
       "event_type": "treasury_liquidity",
       "event_label": "Trésor US / liquidité obligataire",
       "event_time": "2026-12-05T13:00:00+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.455882+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.455882+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.743798+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.743798+00:00",
       "freshness": {
         "iso": "2026-12-05T13:00:00+00:00",
-        "hours": 0.84,
-        "label": "Immédiate · moins de 2 h",
+        "hours": 8.58,
+        "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
       "evidence": {
@@ -923,7 +923,7 @@
         "feed_5bac590230795449"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -947,6 +947,9 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_5bac590230795449"
+      ],
       "headline_original": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
@@ -1017,11 +1020,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-04T20:15:03+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.400605+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.400605+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.921716+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.921716+00:00",
       "freshness": {
         "iso": "2026-12-04T20:15:03+00:00",
-        "hours": 17.58,
+        "hours": 25.33,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -1631,11 +1634,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-02T21:16:04+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.284743+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.284743+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.717714+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.717714+00:00",
       "freshness": {
         "iso": "2026-12-02T21:16:04+00:00",
-        "hours": 64.57,
+        "hours": 72.31,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1785,11 +1788,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-02T17:06:03+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.292196+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.292196+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.735129+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.735129+00:00",
       "freshness": {
         "iso": "2026-12-02T17:06:03+00:00",
-        "hours": 68.73,
+        "hours": 76.48,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2394,11 +2397,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-11-29T08:53:13+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.691768+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.691768+00:00",
+      "first_seen_at": "2026-12-05T21:34:54.169668+00:00",
+      "last_seen_at": "2026-12-05T21:34:54.169668+00:00",
       "freshness": {
         "iso": "2026-11-29T08:53:13+00:00",
-        "hours": 148.95,
+        "hours": 156.69,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2820,6 +2823,163 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_c8bfb8cb544ec60d",
+      "event_id": "feed_c8bfb8cb544ec60d",
+      "fingerprint": "c8bfb8cb544ec60d",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "body": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
+      "source_name": "Decrypt",
+      "source_url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+      "source_host": "decrypt.co",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 2,
+      "source_names": [
+        "Decrypt",
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+        "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+      ],
+      "declared_status": "reported",
+      "event_type": "bankruptcy",
+      "event_label": "Faillite / liquidité / retraits",
+      "event_time": "2026-12-04T22:06:02+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.649641+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.759678+00:00",
+      "freshness": {
+        "iso": "2026-12-04T22:06:02+00:00",
+        "hours": 23.48,
+        "label": "Récente · moins de 48 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 100,
+        "level": "Élevé"
+      },
+      "impact": {
+        "score": 100,
+        "level": "Critique"
+      },
+      "direction": "pression négative potentielle",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1",
+        "Marché global"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance renforcée",
+        "checks": "2 sources concordantes. Vérifier la source primaire et la réaction du marché.",
+        "tone": "warn"
+      },
+      "confirmations": 2,
+      "relevance_score": 18,
+      "matched_topics": [
+        "crypto",
+        "geopolitics",
+        "security"
+      ],
+      "driver_domains": [
+        "leverage"
+      ],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Faillite / liquidité / retraits",
+      "article_ids": [
+        "feed_c8bfb8cb544ec60d",
+        "feed_a9949a637996c704"
+      ],
+      "article_count": 2,
+      "cluster_reason": "incident_entity_anchor",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 84,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 70,
+        "reasons": [
+          "asset_anchor",
+          "driver_domain:leverage"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_c8bfb8cb544ec60d",
+        "feed_a9949a637996c704"
+      ],
+      "headline_original": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 2,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_fe537b31549d940e",
       "event_id": "feed_fe537b31549d940e",
       "fingerprint": "fe537b31549d940e",
@@ -3126,53 +3286,48 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_c8bfb8cb544ec60d",
-      "event_id": "feed_c8bfb8cb544ec60d",
-      "fingerprint": "c8bfb8cb544ec60d",
+      "id": "feed_03d84694ef14bc0d",
+      "event_id": "feed_03d84694ef14bc0d",
+      "fingerprint": "03d84694ef14bc0d",
       "version": "V1.1-alpha.26.47.6",
       "origin": "github_news_collector",
-      "headline": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "body": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-      "source_host": "decrypt.co",
+      "headline": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "body": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "source_host": "coindesk.com",
       "source_group": "crypto",
       "source_class": "Média crypto spécialisé",
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Decrypt",
         "CoinDesk"
       ],
       "source_urls": [
-        "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-        "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+        "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
       ],
       "declared_status": "reported",
-      "event_type": "bankruptcy",
-      "event_label": "Faillite / liquidité / retraits",
-      "event_time": "2026-12-04T22:06:02+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.234487+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.467477+00:00",
+      "event_type": "geopolitics",
+      "event_label": "Géopolitique / guerre / sanctions",
+      "event_time": "2026-12-05T16:10:48+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.739554+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.739554+00:00",
       "freshness": {
-        "iso": "2026-12-04T22:06:02+00:00",
-        "hours": 15.74,
-        "label": "Récente · moins de 48 h",
+        "iso": "2026-12-05T16:10:48+00:00",
+        "hours": 5.4,
+        "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
       "evidence": {
-        "score": 91,
-        "level": "Élevé"
+        "score": 66,
+        "level": "Assez élevé"
       },
       "impact": {
-        "score": 100,
+        "score": 90,
         "level": "Critique"
       },
-      "direction": "pression négative potentielle",
-      "assets": [
-        "BTC"
-      ],
+      "direction": "impact global potentiel, sens à confirmer",
+      "assets": [],
       "sectors": [
-        "Layer 1",
         "Marché global"
       ],
       "manipulation": {
@@ -3184,19 +3339,19 @@
         "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
       },
       "decision": {
-        "action": "Surveillance renforcée",
-        "checks": "2 sources concordantes. Vérifier la source primaire et la réaction du marché.",
-        "tone": "warn"
+        "action": "Alerte prioritaire · observation",
+        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
+        "tone": "danger"
       },
-      "confirmations": 2,
-      "relevance_score": 18,
+      "confirmations": 1,
+      "relevance_score": 17,
       "matched_topics": [
         "crypto",
-        "geopolitics",
-        "security"
+        "macro",
+        "geopolitics"
       ],
       "driver_domains": [
-        "leverage"
+        "macro_liquidity"
       ],
       "driver_coverage_build": "40.4.291",
       "causal_claim": false,
@@ -3204,13 +3359,12 @@
       "event_core_build": "40.6.418",
       "event_core_schema": "atlas_news_event_core_v1",
       "taxonomy_build": "40.6.421",
-      "canonical_topic": "Faillite / liquidité / retraits",
+      "canonical_topic": "Géopolitique / guerre / sanctions",
       "article_ids": [
-        "feed_c8bfb8cb544ec60d",
-        "feed_a9949a637996c704"
+        "feed_03d84694ef14bc0d"
       ],
-      "article_count": 2,
-      "cluster_reason": "incident_entity_anchor",
+      "article_count": 1,
+      "cluster_reason": "single_article",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -3222,21 +3376,18 @@
         "score": 83,
         "status": "eligible",
         "eligible": true,
-        "market_anchor_score": 70,
+        "market_anchor_score": 80,
         "reasons": [
-          "asset_anchor",
-          "driver_domain:leverage"
+          "crypto_market_anchor",
+          "driver_domain:macro_liquidity",
+          "market_mechanism"
         ]
       },
       "source_language": "en",
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_c8bfb8cb544ec60d",
-        "feed_a9949a637996c704"
-      ],
-      "headline_original": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "headline_original": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
       "translation_contract_schema": "atlas_news_native_fr_v1",
@@ -3251,7 +3402,7 @@
         "source_not_native_french"
       ],
       "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "display_headline": "[EN] Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "display_language": "en",
       "headline_fr_display": null,
       "headline_fr_display_status": "not_native_fr",
@@ -3275,7 +3426,7 @@
         "claim_conflict_requires_review": false,
         "multi_story_requires_separation": false,
         "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 2,
+        "publisher_article_count": 1,
         "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
@@ -3764,11 +3915,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-04T23:59:34+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.462775+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.462775+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.753291+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.753291+00:00",
       "freshness": {
         "iso": "2026-12-04T23:59:34+00:00",
-        "hours": 13.84,
+        "hours": 21.59,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -4517,11 +4668,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T12:27:35+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.251727+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.251727+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.672210+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.672210+00:00",
       "freshness": {
         "iso": "2026-12-04T12:27:35+00:00",
-        "hours": 25.38,
+        "hours": 33.12,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -4822,11 +4973,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-04T13:55:00+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.296962+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.296962+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.839339+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.839339+00:00",
       "freshness": {
         "iso": "2026-12-04T13:55:00+00:00",
-        "hours": 23.92,
+        "hours": 31.66,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -4972,11 +5123,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-04T11:47:02+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.298428+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.298428+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.841259+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.841259+00:00",
       "freshness": {
         "iso": "2026-12-04T11:47:02+00:00",
-        "hours": 26.05,
+        "hours": 33.8,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -5121,11 +5272,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-02T18:15:00+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.299912+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.299912+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.843228+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.843228+00:00",
       "freshness": {
         "iso": "2026-12-02T18:15:00+00:00",
-        "hours": 67.59,
+        "hours": 75.33,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -5270,11 +5421,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-01T21:00:52+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.301310+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.301310+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.845083+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.845083+00:00",
       "freshness": {
         "iso": "2026-12-01T21:00:52+00:00",
-        "hours": 88.82,
+        "hours": 96.57,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -5419,11 +5570,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-02T18:36:03+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.288861+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.288861+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.728655+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.728655+00:00",
       "freshness": {
         "iso": "2026-12-02T18:36:03+00:00",
-        "hours": 67.23,
+        "hours": 74.98,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6175,7 +6326,7 @@
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-02T17:41:57+00:00",
       "first_seen_at": "2026-12-04T06:23:34.295709+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.290491+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.733303+00:00",
       "freshness": {
         "iso": "2026-12-02T17:41:57+00:00",
         "hours": 36.69,
@@ -7366,11 +7517,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T22:46:06+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.392539+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.392539+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.912434+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.912434+00:00",
       "freshness": {
         "iso": "2026-12-04T22:46:06+00:00",
-        "hours": 15.07,
+        "hours": 22.81,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -7644,6 +7795,311 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_a55bc23833ebb032",
+      "event_id": "feed_a55bc23833ebb032",
+      "fingerprint": "a55bc23833ebb032",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "body": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 2,
+      "source_names": [
+        "Cointelegraph",
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
+        "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
+      ],
+      "declared_status": "reported",
+      "event_type": "geopolitics",
+      "event_label": "Géopolitique / guerre / sanctions",
+      "event_time": "2026-12-05T07:46:00+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.909762+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.909762+00:00",
+      "freshness": {
+        "iso": "2026-12-05T07:46:00+00:00",
+        "hours": 13.81,
+        "label": "Récente · moins de 48 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 86,
+        "level": "Élevé"
+      },
+      "impact": {
+        "score": 85,
+        "level": "Critique"
+      },
+      "direction": "impact global potentiel, sens à confirmer",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1",
+        "Marché global"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance renforcée",
+        "checks": "2 sources concordantes. Vérifier la source primaire et la réaction du marché.",
+        "tone": "warn"
+      },
+      "confirmations": 2,
+      "relevance_score": 12,
+      "matched_topics": [
+        "crypto",
+        "geopolitics"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Géopolitique / guerre / sanctions",
+      "article_ids": [
+        "feed_a55bc23833ebb032",
+        "feed_ad66a09c69ebcd02"
+      ],
+      "article_count": 2,
+      "cluster_reason": "headline_similarity",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 65,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_a55bc23833ebb032",
+        "feed_ad66a09c69ebcd02"
+      ],
+      "headline_original": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 2,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_4f56a9de28880359",
+      "event_id": "feed_4f56a9de28880359",
+      "fingerprint": "4f56a9de28880359",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "body": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 2,
+      "source_names": [
+        "CoinDesk",
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+        "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-05T14:28:51+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.742014+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.915014+00:00",
+      "freshness": {
+        "iso": "2026-12-05T14:28:51+00:00",
+        "hours": 7.1,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 76,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 58,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [],
+      "sectors": [
+        "Exchanges"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 2,
+      "relevance_score": 13,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [
+        "macro_liquidity"
+      ],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_4f56a9de28880359",
+        "feed_89fcd0b35de10dc3"
+      ],
+      "article_count": 2,
+      "cluster_reason": "headline_similarity",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 65,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 60,
+        "reasons": [
+          "crypto_market_anchor",
+          "driver_domain:macro_liquidity"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_4f56a9de28880359",
+        "feed_89fcd0b35de10dc3"
+      ],
+      "headline_original": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 2,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_761add8a7f429cd8",
       "event_id": "feed_761add8a7f429cd8",
       "fingerprint": "761add8a7f429cd8",
@@ -7667,11 +8123,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-05T01:33:03+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.461586+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.461586+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.751645+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.751645+00:00",
       "freshness": {
         "iso": "2026-12-05T01:33:03+00:00",
-        "hours": 12.28,
+        "hours": 20.03,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -7792,159 +8248,6 @@
       }
     },
     {
-      "id": "feed_a55bc23833ebb032",
-      "event_id": "feed_a55bc23833ebb032",
-      "fingerprint": "a55bc23833ebb032",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "body": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-      "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
-      "source_host": "cointelegraph.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 2,
-      "source_names": [
-        "Cointelegraph",
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
-        "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
-      ],
-      "declared_status": "reported",
-      "event_type": "geopolitics",
-      "event_label": "Géopolitique / guerre / sanctions",
-      "event_time": "2026-12-05T07:46:00+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.390606+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.464242+00:00",
-      "freshness": {
-        "iso": "2026-12-05T07:46:00+00:00",
-        "hours": 6.07,
-        "label": "Fraîche · moins de 12 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 76,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 85,
-        "level": "Critique"
-      },
-      "direction": "impact global potentiel, sens à confirmer",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1",
-        "Marché global"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance renforcée",
-        "checks": "2 sources concordantes. Vérifier la source primaire et la réaction du marché.",
-        "tone": "warn"
-      },
-      "confirmations": 2,
-      "relevance_score": 12,
-      "matched_topics": [
-        "crypto",
-        "geopolitics"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Géopolitique / guerre / sanctions",
-      "article_ids": [
-        "feed_a55bc23833ebb032",
-        "feed_ad66a09c69ebcd02"
-      ],
-      "article_count": 2,
-      "cluster_reason": "headline_similarity",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 64,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_a55bc23833ebb032",
-        "feed_ad66a09c69ebcd02"
-      ],
-      "headline_original": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 2,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      }
-    },
-    {
       "id": "feed_d8fe9b753e89ba9e",
       "event_id": "feed_d8fe9b753e89ba9e",
       "fingerprint": "d8fe9b753e89ba9e",
@@ -7968,11 +8271,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-04T20:06:06+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.237436+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.237436+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.653452+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.653452+00:00",
       "freshness": {
         "iso": "2026-12-04T20:06:06+00:00",
-        "hours": 17.73,
+        "hours": 25.48,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -8093,157 +8396,6 @@
         "direct_market_trade_approved": false,
         "read_only": true
       }
-    },
-    {
-      "id": "feed_932406d8dcc84d60",
-      "event_id": "feed_932406d8dcc84d60",
-      "fingerprint": "932406d8dcc84d60",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "body": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
-      ],
-      "declared_status": "reported",
-      "event_type": "macro",
-      "event_label": "Macroéconomie / banque centrale",
-      "event_time": "2026-11-28T19:06:11+00:00",
-      "first_seen_at": "2026-12-01T07:20:11.351093+00:00",
-      "last_seen_at": "2026-12-01T07:20:11.351093+00:00",
-      "freshness": {
-        "iso": "2026-11-28T19:06:11+00:00",
-        "hours": 60.23,
-        "label": "Cette semaine",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 87,
-        "level": "Critique"
-      },
-      "direction": "impact de marché large, sens à confirmer",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1",
-        "RWA",
-        "Marché global"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Alerte prioritaire · observation",
-        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
-        "tone": "danger"
-      },
-      "confirmations": 1,
-      "relevance_score": 13,
-      "matched_topics": [
-        "crypto",
-        "macro"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Macroéconomie / banque centrale",
-      "article_ids": [
-        "feed_932406d8dcc84d60"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 63,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_932406d8dcc84d60"
-      ],
-      "headline_original": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_8994254425e2334d",
@@ -8546,154 +8698,6 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_89fcd0b35de10dc3",
-      "event_id": "feed_89fcd0b35de10dc3",
-      "fingerprint": "89fcd0b35de10dc3",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "body": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
-      "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
-      "source_host": "cointelegraph.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Cointelegraph"
-      ],
-      "source_urls": [
-        "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-04T21:48:33+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.395591+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.395591+00:00",
-      "freshness": {
-        "iso": "2026-12-04T21:48:33+00:00",
-        "hours": 16.03,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 54,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 58,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [],
-      "sectors": [
-        "Exchanges"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 13,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [
-        "macro_liquidity"
-      ],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_89fcd0b35de10dc3"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 63,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 60,
-        "reasons": [
-          "crypto_market_anchor",
-          "driver_domain:macro_liquidity"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_89fcd0b35de10dc3"
-      ],
-      "headline_original": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      }
-    },
-    {
       "id": "feed_dfe3f720200487ab",
       "event_id": "feed_dfe3f720200487ab",
       "fingerprint": "dfe3f720200487ab",
@@ -8867,11 +8871,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-04T20:39:45+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.399590+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.399590+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.920342+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.920342+00:00",
       "freshness": {
         "iso": "2026-12-04T20:39:45+00:00",
-        "hours": 17.17,
+        "hours": 24.92,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -9015,11 +9019,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-04T13:01:00+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.412792+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.412792+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.939623+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.939623+00:00",
       "freshness": {
         "iso": "2026-12-04T13:01:00+00:00",
-        "hours": 24.82,
+        "hours": 32.56,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -9164,11 +9168,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-01T14:35:05+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.693112+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.693112+00:00",
+      "first_seen_at": "2026-12-05T21:34:54.172289+00:00",
+      "last_seen_at": "2026-12-05T21:34:54.172289+00:00",
       "freshness": {
         "iso": "2026-12-01T14:35:05+00:00",
-        "hours": 95.25,
+        "hours": 103.0,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9606,11 +9610,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-01T04:49:00+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.690575+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.690575+00:00",
+      "first_seen_at": "2026-12-05T21:34:54.167060+00:00",
+      "last_seen_at": "2026-12-05T21:34:54.167060+00:00",
       "freshness": {
         "iso": "2026-12-01T04:49:00+00:00",
-        "hours": 105.02,
+        "hours": 112.77,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9750,11 +9754,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-11-29T23:14:00+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.688550+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.688550+00:00",
+      "first_seen_at": "2026-12-05T21:34:54.161176+00:00",
+      "last_seen_at": "2026-12-05T21:34:54.161176+00:00",
       "freshness": {
         "iso": "2026-11-29T23:14:00+00:00",
-        "hours": 134.6,
+        "hours": 142.35,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -10040,11 +10044,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-04T17:18:57+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.405582+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.525092+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.927867+00:00",
+      "last_seen_at": "2026-12-05T21:34:54.011669+00:00",
       "freshness": {
         "iso": "2026-12-04T17:18:57+00:00",
-        "hours": 20.52,
+        "hours": 28.27,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -10190,11 +10194,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-04T04:52:59+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.422856+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.422856+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.953463+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.953463+00:00",
       "freshness": {
         "iso": "2026-12-04T04:52:59+00:00",
-        "hours": 32.95,
+        "hours": 40.7,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -10339,11 +10343,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-03T22:27:13+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.428222+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.428222+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.959022+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.959022+00:00",
       "freshness": {
         "iso": "2026-12-03T22:27:13+00:00",
-        "hours": 39.38,
+        "hours": 47.13,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -10488,12 +10492,12 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-03T18:06:57+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.439812+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.439812+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.973710+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.973710+00:00",
       "freshness": {
         "iso": "2026-12-03T18:06:57+00:00",
-        "hours": 43.72,
-        "label": "Récente · moins de 48 h",
+        "hours": 51.47,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -10745,154 +10749,6 @@
         "build": "news-truth-2026-10-31",
         "category": "GENERAL_NEWS_NO_EXECUTION",
         "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_dccf2539f9aed18e",
-      "event_id": "feed_dccf2539f9aed18e",
-      "fingerprint": "dccf2539f9aed18e",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "body": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
-      ],
-      "declared_status": "reported",
-      "event_type": "security",
-      "event_label": "Hack / exploit / sécurité",
-      "event_time": "2026-11-28T14:00:00+00:00",
-      "first_seen_at": "2026-11-30T16:16:05.260483+00:00",
-      "last_seen_at": "2026-11-30T16:16:05.260483+00:00",
-      "freshness": {
-        "iso": "2026-11-28T14:00:00+00:00",
-        "hours": 50.27,
-        "label": "Cette semaine",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 98,
-        "level": "Critique"
-      },
-      "direction": "pression négative potentielle",
-      "assets": [],
-      "sectors": [
-        "Exchanges",
-        "Cybersécurité"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Alerte prioritaire · observation",
-        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
-        "tone": "danger"
-      },
-      "confirmations": 1,
-      "relevance_score": 14,
-      "matched_topics": [
-        "crypto",
-        "security"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Hack / exploit / sécurité",
-      "article_ids": [
-        "feed_dccf2539f9aed18e"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 60,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 35,
-        "reasons": [
-          "crypto_market_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_dccf2539f9aed18e"
-      ],
-      "headline_original": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "REPORTED_SECURITY_INCIDENT",
-        "watch": "SECURITY_SOURCE_VERIFICATION",
         "money_role": "UNCLASSIFIED",
         "reported_usd_loss": null,
         "reported_usd_profit": null,
@@ -11366,11 +11222,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-04T13:32:32+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.475480+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.475480+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.771068+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.771068+00:00",
       "freshness": {
         "iso": "2026-12-04T13:32:32+00:00",
-        "hours": 24.29,
+        "hours": 32.04,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -11663,12 +11519,12 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-03T13:52:44+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.271604+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.271604+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.696447+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.696447+00:00",
       "freshness": {
         "iso": "2026-12-03T13:52:44+00:00",
-        "hours": 47.96,
-        "label": "Récente · moins de 48 h",
+        "hours": 55.7,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -11955,12 +11811,12 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-03T21:09:19+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.434057+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.434057+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.966267+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.966267+00:00",
       "freshness": {
         "iso": "2026-12-03T21:09:19+00:00",
-        "hours": 40.68,
-        "label": "Récente · moins de 48 h",
+        "hours": 48.43,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -12077,153 +11933,6 @@
         "direct_market_trade_approved": false,
         "read_only": true
       }
-    },
-    {
-      "id": "feed_34d22db1100cdd50",
-      "event_id": "feed_34d22db1100cdd50",
-      "fingerprint": "34d22db1100cdd50",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "body": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Decrypt"
-      ],
-      "source_urls": [
-        "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"
-      ],
-      "declared_status": "reported",
-      "event_type": "macro",
-      "event_label": "Macroéconomie / banque centrale",
-      "event_time": "2026-11-28T17:01:02+00:00",
-      "first_seen_at": "2026-12-02T05:02:41.258242+00:00",
-      "last_seen_at": "2026-12-02T05:02:41.258242+00:00",
-      "freshness": {
-        "iso": "2026-11-28T17:01:02+00:00",
-        "hours": 84.03,
-        "label": "Cette semaine",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 60,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 86,
-        "level": "Critique"
-      },
-      "direction": "impact de marché large, sens à confirmer",
-      "assets": [],
-      "sectors": [
-        "Marché global"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance renforcée",
-        "checks": "Comparer la réaction 24 h / 7 j, les confirmations et la mémoire Atlas.",
-        "tone": "warn"
-      },
-      "confirmations": 1,
-      "relevance_score": 13,
-      "matched_topics": [
-        "crypto",
-        "macro"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Macroéconomie / banque centrale",
-      "article_ids": [
-        "feed_34d22db1100cdd50"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 57,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 35,
-        "reasons": [
-          "crypto_market_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_34d22db1100cdd50"
-      ],
-      "headline_original": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_c43275d0ea4f76c5",
@@ -13125,11 +12834,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-04T00:37:19+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.424211+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.424211+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.955320+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.955320+00:00",
       "freshness": {
         "iso": "2026-12-04T00:37:19+00:00",
-        "hours": 37.21,
+        "hours": 44.96,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -14007,11 +13716,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T15:10:31+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.472853+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.472853+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.768492+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.768492+00:00",
       "freshness": {
         "iso": "2026-12-04T15:10:31+00:00",
-        "hours": 22.66,
+        "hours": 30.41,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -14156,12 +13865,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-03T20:36:28+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.258115+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.258115+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.680574+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.680574+00:00",
       "freshness": {
         "iso": "2026-12-03T20:36:28+00:00",
-        "hours": 41.23,
-        "label": "Récente · moins de 48 h",
+        "hours": 48.97,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -14458,11 +14167,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T13:17:47+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.249691+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.501287+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.669697+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.669697+00:00",
       "freshness": {
         "iso": "2026-12-04T13:17:47+00:00",
-        "hours": 24.54,
+        "hours": 32.29,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -14512,7 +14221,7 @@
         "feed_3ccfc5245d1a93d6"
       ],
       "article_count": 2,
-      "cluster_reason": "headline_similarity",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -14606,13 +14315,13 @@
       "declared_status": "reported",
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-04T22:28:34+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.393632+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.393632+00:00",
+      "event_time": "2026-12-05T14:31:00+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.902947+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.902947+00:00",
       "freshness": {
-        "iso": "2026-12-04T22:28:34+00:00",
-        "hours": 15.36,
-        "label": "Récente · moins de 48 h",
+        "iso": "2026-12-05T14:31:00+00:00",
+        "hours": 7.06,
+        "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
       "evidence": {
@@ -15918,6 +15627,150 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_fd929ac9c27466df",
+      "event_id": "feed_fd929ac9c27466df",
+      "fingerprint": "fd929ac9c27466df",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "body": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-05T17:56:00+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.737749+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.737749+00:00",
+      "freshness": {
+        "iso": "2026-12-05T17:56:00+00:00",
+        "hours": 3.65,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 55,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_fd929ac9c27466df"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 53,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_b3dd297719fb4624",
       "event_id": "feed_b3dd297719fb4624",
       "fingerprint": "b3dd297719fb4624",
@@ -15941,12 +15794,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-05T09:00:00+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.457743+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.457743+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.746355+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.746355+00:00",
       "freshness": {
         "iso": "2026-12-05T09:00:00+00:00",
-        "hours": 4.84,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 12.58,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -15992,7 +15845,7 @@
         "feed_b3dd297719fb4624"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -16013,6 +15866,9 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_b3dd297719fb4624"
+      ],
       "headline_original": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
@@ -16083,12 +15939,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-05T02:11:09+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.459840+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.459840+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.748912+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.748912+00:00",
       "freshness": {
         "iso": "2026-12-05T02:11:09+00:00",
-        "hours": 11.65,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 19.4,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -16230,11 +16086,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T16:40:07+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.470771+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.470771+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.764253+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.764253+00:00",
       "freshness": {
         "iso": "2026-12-04T16:40:07+00:00",
-        "hours": 21.17,
+        "hours": 28.91,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16379,11 +16235,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T11:55:07+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.481137+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.481137+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.779878+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.779878+00:00",
       "freshness": {
         "iso": "2026-12-04T11:55:07+00:00",
-        "hours": 25.92,
+        "hours": 33.66,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16527,11 +16383,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T11:20:46+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.483132+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.483132+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.782541+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.782541+00:00",
       "freshness": {
         "iso": "2026-12-04T11:20:46+00:00",
-        "hours": 26.49,
+        "hours": 34.24,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16674,11 +16530,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T11:01:10+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.485184+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.485184+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.790430+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.790430+00:00",
       "freshness": {
         "iso": "2026-12-04T11:01:10+00:00",
-        "hours": 26.82,
+        "hours": 34.56,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16822,11 +16678,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T11:00:12+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.487175+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.487175+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.793061+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.793061+00:00",
       "freshness": {
         "iso": "2026-12-04T11:00:12+00:00",
-        "hours": 26.83,
+        "hours": 34.58,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16971,11 +16827,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T06:48:07+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.492722+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.492722+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.803937+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.803937+00:00",
       "freshness": {
         "iso": "2026-12-04T06:48:07+00:00",
-        "hours": 31.03,
+        "hours": 38.78,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -17118,11 +16974,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T06:05:43+00:00",
-      "first_seen_at": "2026-12-05T13:50:08.494809+00:00",
-      "last_seen_at": "2026-12-05T13:50:08.494809+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.806717+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.806717+00:00",
       "freshness": {
         "iso": "2026-12-04T06:05:43+00:00",
-        "hours": 31.74,
+        "hours": 39.49,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -17386,7 +17242,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_eebf7034e6c8734b",
@@ -17533,7 +17390,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_90fd98a1c80f503c",
@@ -18127,14 +17985,155 @@
         "read_only": true
       },
       "semantic_refresh_build": "40.6.418"
+    },
+    {
+      "id": "feed_4704e06fce49f93b",
+      "event_id": "feed_4704e06fce49f93b",
+      "fingerprint": "4704e06fce49f93b",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "body": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier"
+      ],
+      "declared_status": "reported",
+      "event_type": "network",
+      "event_label": "Upgrade / mainnet / réseau",
+      "event_time": "2026-12-03T21:58:24+00:00",
+      "first_seen_at": "2026-12-05T21:34:53.963824+00:00",
+      "last_seen_at": "2026-12-05T21:34:53.963824+00:00",
+      "freshness": {
+        "iso": "2026-12-03T21:58:24+00:00",
+        "hours": 47.61,
+        "label": "Récente · moins de 48 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 68,
+        "level": "Fort"
+      },
+      "direction": "catalyseur technique potentiel",
+      "assets": [],
+      "sectors": [],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 11,
+      "matched_topics": [
+        "crypto",
+        "market_structure"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Upgrade / mainnet / réseau",
+      "article_ids": [
+        "feed_4704e06fce49f93b"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 52,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 35,
+        "reasons": [
+          "crypto_market_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
     }
   ],
   "event_core": {
     "build": "40.6.418",
     "schema": "atlas_news_event_core_v1",
     "unique_events": 120,
-    "articles": 133,
-    "clustered_articles": 13,
+    "articles": 134,
+    "clustered_articles": 14,
     "contract": "one real event = one operator story; articles = confirmations"
   },
   "translation_fr": {
@@ -18180,8 +18179,8 @@
     "build": "news-truth-2026-10-31",
     "events_scanned": 120,
     "category_counts": {
-      "GENERAL_NEWS_NO_EXECUTION": 112,
-      "REPORTED_SECURITY_INCIDENT": 8
+      "GENERAL_NEWS_NO_EXECUTION": 113,
+      "REPORTED_SECURITY_INCIDENT": 7
     },
     "generated_from_canonical_news_only": true,
     "second_collector": false,
