@@ -1451,6 +1451,34 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-05",
+      "date_utc": "2026-12-05",
+      "first_seen_at_utc": "2026-12-05T08:13:06.617Z",
+      "source_times_utc": [
+        "2026-12-05T07:40:25.776Z",
+        "2026-12-05T07:40:24.861Z"
+      ],
+      "universe_eligible": 355,
+      "policy_matches": 2,
+      "selected": [
+        {
+          "coin_id": "algorand",
+          "symbol": "ALGO",
+          "source_at_utc": "2026-12-05T07:40:25.776Z",
+          "rank": 64,
+          "price_usd": 0.1075287941329325
+        },
+        {
+          "coin_id": "ape-and-pepe",
+          "symbol": "APEPE",
+          "source_at_utc": "2026-12-05T07:40:25.776Z",
+          "rank": 110,
+          "price_usd": 0.0000015201428897973815
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -3202,6 +3230,20 @@
       "file": "observations/2026-12-04T135644734Z--2026-12-04.json",
       "sha256": "ab98a77765964ed73780835251b60f45a4f0aa326beb644c14eb9949f85a4945",
       "recorded_at_utc": "2026-12-04T13:56:44.734Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
+    },
+    {
+      "cohort_id": "2026-12-04",
+      "file": "observations/2026-12-05T081306617Z--2026-12-04.json",
+      "sha256": "c02b31211fa86ec115a99452ecb7ba9ba2c9e748c186bc2c572ed0dc61c374b2",
+      "recorded_at_utc": "2026-12-05T08:13:06.617Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-05",
+      "file": "observations/2026-12-05T081306617Z--2026-12-05.json",
+      "sha256": "6b0eaa4c4c2fc543a7135030428588420a2ee6273017c5e739058d132b9388f0",
+      "recorded_at_utc": "2026-12-05T08:13:06.617Z",
       "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
