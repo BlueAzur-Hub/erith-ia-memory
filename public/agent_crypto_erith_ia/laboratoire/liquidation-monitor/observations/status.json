@@ -9,7 +9,7 @@
     "Never aggregate this feed as all-market total or compare directly with OKX Spot volume"
   ],
   "observation_only": true,
-  "observed_events_this_run": 73,
+  "observed_events_this_run": 295,
   "orders_enabled": false,
   "real_orders": 0,
   "schema": "seven.crypto.public-liquidation-witness.v1",
@@ -20,50 +20,50 @@
   ],
   "this_run": [
     {
-      "coverage_ratio_within_run": 0.9987,
+      "coverage_ratio_within_run": 0.9988,
       "errors": [],
-      "finished_at_utc": "2026-12-04T19:17:19.924Z",
-      "observed_connection_ms": 359652,
+      "finished_at_utc": "2026-12-05T01:58:35.774Z",
+      "observed_connection_ms": 359684,
       "provider": "bybit",
       "reconnects": 0,
-      "recorded_events": 20,
+      "recorded_events": 167,
       "rejected_details": 0,
       "source_completeness": "bybit_per_instrument_reported_all",
-      "started_at_utc": "2026-12-04T19:11:19.787Z",
+      "started_at_utc": "2026-12-05T01:52:35.672Z",
       "status": "OBSERVED_PARTIAL_EXCHANGE_FEED",
-      "window_ms": 360137
+      "window_ms": 360102
     },
     {
-      "coverage_ratio_within_run": 0.9987,
+      "coverage_ratio_within_run": 0.9992,
       "errors": [],
-      "finished_at_utc": "2026-12-04T19:17:23.814Z",
-      "observed_connection_ms": 363537,
+      "finished_at_utc": "2026-12-05T01:58:39.739Z",
+      "observed_connection_ms": 363701,
       "provider": "binance",
       "reconnects": 0,
-      "recorded_events": 33,
+      "recorded_events": 54,
       "rejected_details": 0,
       "source_completeness": "underreported_by_provider",
-      "started_at_utc": "2026-12-04T19:11:19.809Z",
+      "started_at_utc": "2026-12-05T01:52:35.733Z",
       "status": "OBSERVED_PARTIAL_EXCHANGE_FEED",
-      "window_ms": 364005
+      "window_ms": 364006
     },
     {
-      "coverage_ratio_within_run": 0.9987,
+      "coverage_ratio_within_run": 0.999,
       "errors": [
         "BAD_DETAIL:OKX_INVALID_NUMERIC_OR_TIMESTAMP",
         "BAD_RECORD:ValueError"
       ],
-      "finished_at_utc": "2026-12-04T19:17:19.958Z",
-      "observed_connection_ms": 359665,
+      "finished_at_utc": "2026-12-05T01:58:35.837Z",
+      "observed_connection_ms": 359753,
       "provider": "okx",
       "reconnects": 0,
-      "recorded_events": 20,
-      "rejected_details": 8,
+      "recorded_events": 74,
+      "rejected_details": 1,
       "source_completeness": "underreported_by_provider",
-      "started_at_utc": "2026-12-04T19:11:19.809Z",
+      "started_at_utc": "2026-12-05T01:52:35.733Z",
       "status": "OBSERVED_PARTIAL_EXCHANGE_FEED",
-      "window_ms": 360149
+      "window_ms": 360104
     }
   ],
-  "updated_at_utc": "2026-12-04T19:17:23.816Z"
+  "updated_at_utc": "2026-12-05T01:58:39.744Z"
 }
