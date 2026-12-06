@@ -1,6 +1,6 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-12-06T17:01:53Z",
+  "source_qualification_at_utc": "2026-12-06T22:01:25Z",
   "source_observation_date_utc": "2026-12-06",
   "forward_archive_dates_utc": [
     "2026-10-16",
@@ -67,28 +67,28 @@
   "note": "Recherche, pas classement d'achat. Prix/volume agrégés en USD, Spot en USDT; données datées. Identité de contrat non certifiée. Pas de rendement inventé.",
   "candidates": [
     {
-      "coin_id": "arbitrum",
-      "symbol": "ARB",
-      "name": "Arbitrum",
+      "coin_id": "arcium",
+      "symbol": "ARX",
+      "name": "Arcium",
       "group": "primary_research",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 72,
-      "change24h_pct_at_snapshot": 22.95788,
-      "change7d_pct_at_snapshot": 4.9029,
-      "volume24h_aggregate_usd": 154432043,
+      "rank_at_snapshot": 432,
+      "change24h_pct_at_snapshot": 33.50447,
+      "change7d_pct_at_snapshot": 10.0667,
+      "volume24h_aggregate_usd": 11664053,
       "spot": {
-        "venue": "Binance",
-        "pair": "ARBUSDT",
+        "venue": "Bitget",
+        "pair": "ARXUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 8.88494,
-        "roundtrip_cost_pct_assumed": 0.34658
+        "spread_bps_at_snapshot": 10.48073,
+        "roundtrip_cost_pct_assumed": 0.33213
       },
-      "detections_archived": 3,
-      "j1_observed": 2,
-      "j7_observed": 1,
+      "detections_archived": 5,
+      "j1_observed": 3,
+      "j7_observed": 4,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
-        "book_time_unverified"
+        "extreme_24h_move"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -107,8 +107,8 @@
         "venue": "Bitget",
         "pair": "BSVUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.34484,
-        "roundtrip_cost_pct_assumed": 0.33787
+        "spread_bps_at_snapshot": 7.25953,
+        "roundtrip_cost_pct_assumed": 0.27232
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -133,35 +133,8 @@
         "venue": "Binance",
         "pair": "ESPUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 2.13083,
-        "roundtrip_cost_pct_assumed": 0.26529
-      },
-      "detections_archived": 1,
-      "j1_observed": 0,
-      "j7_observed": 0,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "gala",
-      "symbol": "GALA",
-      "name": "GALA",
-      "group": "primary_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 320,
-      "change24h_pct_at_snapshot": 18.32018,
-      "change7d_pct_at_snapshot": -8.9616,
-      "volume24h_aggregate_usd": 15680358,
-      "spot": {
-        "venue": "Binance",
-        "pair": "GALAUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 15.89825,
-        "roundtrip_cost_pct_assumed": 0.35844
+        "spread_bps_at_snapshot": 3.08912,
+        "roundtrip_cost_pct_assumed": 0.24006
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -187,8 +160,8 @@
         "venue": "Binance",
         "pair": "JUPUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 9.20387,
-        "roundtrip_cost_pct_assumed": 0.29171
+        "spread_bps_at_snapshot": 9.46522,
+        "roundtrip_cost_pct_assumed": 0.29432
       },
       "detections_archived": 4,
       "j1_observed": 3,
@@ -214,8 +187,8 @@
         "venue": "Bitget",
         "pair": "KASUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 11.67997,
-        "roundtrip_cost_pct_assumed": 0.3257
+        "spread_bps_at_snapshot": 7.72499,
+        "roundtrip_cost_pct_assumed": 0.32087
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -240,8 +213,8 @@
         "venue": "Binance",
         "pair": "METUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 12.96176,
-        "roundtrip_cost_pct_assumed": 0.32917
+        "spread_bps_at_snapshot": 13.0039,
+        "roundtrip_cost_pct_assumed": 0.32959
       },
       "detections_archived": 4,
       "j1_observed": 3,
@@ -267,8 +240,8 @@
         "venue": "OKX",
         "pair": "PONS-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 6.44053,
-        "roundtrip_cost_pct_assumed": 0.29413
+        "spread_bps_at_snapshot": 5.36394,
+        "roundtrip_cost_pct_assumed": 0.31835
       },
       "detections_archived": 8,
       "j1_observed": 6,
@@ -294,8 +267,8 @@
         "venue": "Binance",
         "pair": "RAYUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 3.21208,
-        "roundtrip_cost_pct_assumed": 0.23936
+        "spread_bps_at_snapshot": 5.65771,
+        "roundtrip_cost_pct_assumed": 0.26445
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -303,6 +276,32 @@
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "skyai",
+      "symbol": "SKYAI",
+      "name": "SkyAI",
+      "group": "primary_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 585,
+      "change24h_pct_at_snapshot": 22.36036,
+      "change7d_pct_at_snapshot": -23.7549,
+      "volume24h_aggregate_usd": 4281631,
+      "spot": {
+        "venue": "Bitget",
+        "pair": "SKYAIUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 10.27221,
+        "roundtrip_cost_pct_assumed": 0.30238
+      },
+      "detections_archived": 6,
+      "j1_observed": 4,
+      "j7_observed": 4,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -321,8 +320,8 @@
         "venue": "Binance",
         "pair": "STRKUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 4.57561,
-        "roundtrip_cost_pct_assumed": 0.26159
+        "spread_bps_at_snapshot": 1.64894,
+        "roundtrip_cost_pct_assumed": 0.23029
       },
       "detections_archived": 3,
       "j1_observed": 1,
@@ -336,28 +335,28 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "arcium",
-      "symbol": "ARX",
-      "name": "Arcium",
+      "coin_id": "arbitrum",
+      "symbol": "ARB",
+      "name": "Arbitrum",
       "group": "additional_spot_research",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 432,
-      "change24h_pct_at_snapshot": 33.50447,
-      "change7d_pct_at_snapshot": 10.0667,
-      "volume24h_aggregate_usd": 11664053,
+      "rank_at_snapshot": 72,
+      "change24h_pct_at_snapshot": 22.95788,
+      "change7d_pct_at_snapshot": 4.9029,
+      "volume24h_aggregate_usd": 154432043,
       "spot": {
-        "venue": "Bitget",
-        "pair": "ARXUSDT",
+        "venue": "Binance",
+        "pair": "ARBUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 15.08539,
-        "roundtrip_cost_pct_assumed": 0.37474
+        "spread_bps_at_snapshot": 9.15332,
+        "roundtrip_cost_pct_assumed": 0.36401
       },
-      "detections_archived": 5,
-      "j1_observed": 3,
-      "j7_observed": 4,
+      "detections_archived": 3,
+      "j1_observed": 2,
+      "j7_observed": 1,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
-        "extreme_24h_move"
+        "book_time_unverified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -376,8 +375,8 @@
         "venue": "Binance",
         "pair": "XECUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 38.31418,
-        "roundtrip_cost_pct_assumed": 0.58154
+        "spread_bps_at_snapshot": 39.44773,
+        "roundtrip_cost_pct_assumed": 0.69869
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -385,6 +384,34 @@
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "extreme_24h_move",
+        "high_hypothetical_cost",
+        "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "gala",
+      "symbol": "GALA",
+      "name": "GALA",
+      "group": "additional_spot_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 320,
+      "change24h_pct_at_snapshot": 18.32018,
+      "change7d_pct_at_snapshot": -8.9616,
+      "volume24h_aggregate_usd": 15680358,
+      "spot": {
+        "venue": "Binance",
+        "pair": "GALAUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 8.24063,
+        "roundtrip_cost_pct_assumed": 0.35999
+      },
+      "detections_archived": 1,
+      "j1_observed": 0,
+      "j7_observed": 0,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
         "book_time_unverified"
       ],
       "identity_certified": false,
@@ -404,8 +431,8 @@
         "venue": "Binance",
         "pair": "PEPEUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 27.97203,
-        "roundtrip_cost_pct_assumed": 0.47867
+        "spread_bps_at_snapshot": 28.6944,
+        "roundtrip_cost_pct_assumed": 0.48586
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -413,32 +440,6 @@
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "skyai",
-      "symbol": "SKYAI",
-      "name": "SkyAI",
-      "group": "additional_spot_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 585,
-      "change24h_pct_at_snapshot": 22.36036,
-      "change7d_pct_at_snapshot": -23.7549,
-      "volume24h_aggregate_usd": 4281631,
-      "spot": {
-        "venue": "Bitget",
-        "pair": "SKYAIUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 18.4604,
-        "roundtrip_cost_pct_assumed": 0.38397
-      },
-      "detections_archived": 6,
-      "j1_observed": 4,
-      "j7_observed": 4,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -457,8 +458,8 @@
         "venue": "OKX",
         "pair": "ZETA-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 27.66252,
-        "roundtrip_cost_pct_assumed": 0.4824
+        "spread_bps_at_snapshot": 15.32097,
+        "roundtrip_cost_pct_assumed": 0.45973
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -484,8 +485,8 @@
         "venue": "Binance",
         "pair": "ZKUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 16.43385,
-        "roundtrip_cost_pct_assumed": 0.36378
+        "spread_bps_at_snapshot": 33.38898,
+        "roundtrip_cost_pct_assumed": 0.53257
       },
       "detections_archived": 2,
       "j1_observed": 1,
