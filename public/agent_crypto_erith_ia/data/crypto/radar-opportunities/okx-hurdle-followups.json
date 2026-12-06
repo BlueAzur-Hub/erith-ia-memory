@@ -565,6 +565,15 @@
       "cost_evaluable": 4,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-06|2026-12-06T17:01:53Z",
+      "qualified_at_utc": "2026-12-06T17:01:53Z",
+      "candidates": 20,
+      "okx_pairs": 10,
+      "cost_evaluable": 3,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -3764,6 +3773,25 @@
       "entry_investment_usdt": "99.9999502992",
       "net_sellable_qty": "638.696",
       "break_even_bid_rise_pct": 0.7959,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "zetachain|2026-12-06",
+      "coin_id": "zetachain",
+      "symbol": "ZETA",
+      "pair": "ZETA-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-06T17:02:13Z",
+      "entry_bid_usdt": "0.03249",
+      "entry_ask_usdt": "0.03258",
+      "entry_investment_usdt": "99.99999256356",
+      "net_sellable_qty": "3060.177",
+      "break_even_bid_rise_pct": 0.8808,
       "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
       "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
       "contract_identity_proven": false,
