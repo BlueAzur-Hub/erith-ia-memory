@@ -1,7 +1,7 @@
 {
   "schema": "atlas_news_sentinel_world_to_market_v1",
   "version": "V1.1-alpha.26.47.6",
-  "generated_at": "2026-12-07T01:30:15.081444+00:00",
+  "generated_at": "2026-12-07T10:33:41.549691+00:00",
   "status": "ok",
   "observation_only": true,
   "archive_only": true,
@@ -11,23 +11,23 @@
   "causal_claim": false,
   "message": "Flux mondial et crypto filtré par pertinence marché. Aucun conseil financier, aucun ordre automatique.",
   "summary": {
-    "events_24h": 6,
-    "operator_eligible_24h": 6,
+    "events_24h": 11,
+    "operator_eligible_24h": 11,
     "context_only_24h": 0,
-    "critical_24h": 0,
+    "critical_24h": 2,
     "strong_24h": 1,
     "sources_ok": 16,
     "sources_total": 16,
     "sources_failed": 0,
-    "lead_event_id": "feed_a67779377e8dc5e2",
+    "lead_event_id": "feed_6a8f6598aabd3607",
     "decision": "Surveillance renforcée",
     "driver_coverage": {
       "macro_liquidity": {
-        "events_72h": 7,
+        "events_72h": 8,
         "distinct_sources": 5
       },
       "institutional_flows": {
-        "events_72h": 1,
+        "events_72h": 2,
         "distinct_sources": 1
       },
       "regulation": {
@@ -45,8 +45,8 @@
       "build": "40.6.418",
       "schema": "atlas_news_event_core_v1",
       "unique_events": 120,
-      "articles": 135,
-      "clustered_articles": 15,
+      "articles": 134,
+      "clustered_articles": 14,
       "contract": "one real event = one operator story; articles = confirmations"
     }
   },
@@ -57,9 +57,9 @@
       "group": "finance",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "fetched_count": 50,
+      "fetched_count": 48,
       "qualified_count": 4,
-      "latency_ms": 497,
+      "latency_ms": 64,
       "error": null
     },
     {
@@ -68,9 +68,9 @@
       "group": "world",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "fetched_count": 37,
-      "qualified_count": 2,
-      "latency_ms": 501,
+      "fetched_count": 34,
+      "qualified_count": 1,
+      "latency_ms": 45,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "fetched_count": 10,
       "qualified_count": 10,
-      "latency_ms": 93,
+      "latency_ms": 112,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "fetched_count": 30,
       "qualified_count": 0,
-      "latency_ms": 276,
+      "latency_ms": 178,
       "error": null
     },
     {
@@ -102,8 +102,8 @@
       "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
       "status": "ok",
       "fetched_count": 25,
-      "qualified_count": 23,
-      "latency_ms": 295,
+      "qualified_count": 24,
+      "latency_ms": 183,
       "error": null
     },
     {
@@ -113,8 +113,8 @@
       "url": "https://cointelegraph.com/rss",
       "status": "ok",
       "fetched_count": 30,
-      "qualified_count": 26,
-      "latency_ms": 80,
+      "qualified_count": 25,
+      "latency_ms": 133,
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "status": "ok",
       "fetched_count": 37,
       "qualified_count": 32,
-      "latency_ms": 46,
+      "latency_ms": 94,
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "status": "ok",
       "fetched_count": 15,
       "qualified_count": 6,
-      "latency_ms": 424,
+      "latency_ms": 356,
       "error": null
     },
     {
@@ -147,7 +147,7 @@
       "status": "ok",
       "fetched_count": 20,
       "qualified_count": 16,
-      "latency_ms": 93,
+      "latency_ms": 89,
       "error": null
     },
     {
@@ -157,8 +157,8 @@
       "url": "https://www.france24.com/fr/rss",
       "status": "ok",
       "fetched_count": 24,
-      "qualified_count": 2,
-      "latency_ms": 167,
+      "qualified_count": 1,
+      "latency_ms": 208,
       "error": null
     },
     {
@@ -169,7 +169,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 246,
+      "latency_ms": 215,
       "error": null
     },
     {
@@ -178,9 +178,9 @@
       "group": "finance",
       "url": "https://news.google.com/rss/search?q=bitcoin+ethereum+ETF+flux+entrants+sorties+institutionnels+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
       "status": "ok",
-      "fetched_count": 5,
-      "qualified_count": 4,
-      "latency_ms": 296,
+      "fetched_count": 4,
+      "qualified_count": 3,
+      "latency_ms": 244,
       "error": null
     },
     {
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched_count": 5,
       "qualified_count": 3,
-      "latency_ms": 263,
+      "latency_ms": 241,
       "error": null
     },
     {
@@ -199,10 +199,10 @@
       "name": "Google News FR · macro / liquidité",
       "group": "finance",
       "url": "https://news.google.com/rss/search?q=bitcoin+crypto+liquidit%C3%A9+taux+Fed+BCE+obligations+rendements+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
-      "status": "ok",
-      "fetched_count": 1,
-      "qualified_count": 1,
-      "latency_ms": 257,
+      "status": "empty",
+      "fetched_count": 0,
+      "qualified_count": 0,
+      "latency_ms": 215,
       "error": null
     },
     {
@@ -213,7 +213,7 @@
       "status": "ok",
       "fetched_count": 25,
       "qualified_count": 25,
-      "latency_ms": 134,
+      "latency_ms": 135,
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 127,
+      "latency_ms": 140,
       "error": null
     }
   ],
@@ -713,11 +713,11 @@
       "event_type": "treasury_liquidity",
       "event_label": "Trésor US / liquidité obligataire",
       "event_time": "2026-12-05T13:00:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.260632+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.260632+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.011495+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.011495+00:00",
       "freshness": {
         "iso": "2026-12-05T13:00:00+00:00",
-        "hours": 36.5,
+        "hours": 45.56,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -865,11 +865,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-04T20:15:03+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.067728+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.067728+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.922241+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.922241+00:00",
       "freshness": {
         "iso": "2026-12-04T20:15:03+00:00",
-        "hours": 53.25,
+        "hours": 62.31,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1301,15 +1301,15 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_bf3e46d73aab9851",
-      "event_id": "feed_bf3e46d73aab9851",
-      "fingerprint": "bf3e46d73aab9851",
+      "id": "feed_6a8f6598aabd3607",
+      "event_id": "feed_6a8f6598aabd3607",
+      "fingerprint": "6a8f6598aabd3607",
       "version": "V1.1-alpha.26.47.6",
       "origin": "github_news_collector",
-      "headline": "Bitcoin ETFs near $6B in outflows before November’s final session",
-      "body": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+      "headline": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "body": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
       "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
+      "source_url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
       "source_host": "cointelegraph.com",
       "source_group": "crypto",
       "source_class": "Média crypto spécialisé",
@@ -1318,18 +1318,18 @@
         "Cointelegraph"
       ],
       "source_urls": [
-        "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session"
+        "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears"
       ],
       "declared_status": "reported",
-      "event_type": "etf_flow",
-      "event_label": "ETF / flux institutionnels",
-      "event_time": "2026-11-30T09:09:56+00:00",
-      "first_seen_at": "2026-12-01T07:20:11.282962+00:00",
-      "last_seen_at": "2026-12-01T07:20:11.282962+00:00",
+      "event_type": "etf",
+      "event_label": "ETF / institutionnels",
+      "event_time": "2026-12-07T08:40:22+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.891388+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.891388+00:00",
       "freshness": {
-        "iso": "2026-11-30T09:09:56+00:00",
-        "hours": 22.17,
-        "label": "Récente · moins de 48 h",
+        "iso": "2026-12-07T08:40:22+00:00",
+        "hours": 1.89,
+        "label": "Immédiate · moins de 2 h",
         "inferred": false
       },
       "evidence": {
@@ -1337,15 +1337,16 @@
         "level": "Moyen"
       },
       "impact": {
-        "score": 91,
+        "score": 89,
         "level": "Critique"
       },
-      "direction": "flux de demande/offre à qualifier ; causalité non présumée",
+      "direction": "catalyseur potentiel, sens à confirmer",
       "assets": [
         "BTC"
       ],
       "sectors": [
-        "Layer 1"
+        "Layer 1",
+        "IA"
       ],
       "manipulation": {
         "score": 30,
@@ -1361,7 +1362,7 @@
         "tone": "neutral"
       },
       "confirmations": 1,
-      "relevance_score": 15,
+      "relevance_score": 19,
       "matched_topics": [
         "money_flow",
         "crypto",
@@ -1376,12 +1377,12 @@
       "event_core_build": "40.6.418",
       "event_core_schema": "atlas_news_event_core_v1",
       "taxonomy_build": "40.6.421",
-      "canonical_topic": "ETF / flux institutionnels",
+      "canonical_topic": "ETF / institutionnels",
       "article_ids": [
-        "feed_bf3e46d73aab9851"
+        "feed_6a8f6598aabd3607"
       ],
       "article_count": 1,
-      "cluster_reason": "same_url",
+      "cluster_reason": "single_article",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -1405,10 +1406,7 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_bf3e46d73aab9851"
-      ],
-      "headline_original": "Bitcoin ETFs near $6B in outflows before November’s final session",
+      "headline_original": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
       "translation_contract_schema": "atlas_news_native_fr_v1",
@@ -1423,7 +1421,7 @@
         "source_not_native_french"
       ],
       "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Bitcoin ETFs near $6B in outflows before November’s final session",
+      "display_headline": "[EN] Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
       "display_language": "en",
       "headline_fr_display": null,
       "headline_fr_display_status": "not_native_fr",
@@ -1452,8 +1450,7 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
+      }
     },
     {
       "id": "feed_ed78e765680d4d03",
@@ -1479,11 +1476,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-02T21:16:04+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.025298+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.025298+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.886903+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.886903+00:00",
       "freshness": {
         "iso": "2026-12-02T21:16:04+00:00",
-        "hours": 100.24,
+        "hours": 109.29,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2093,11 +2090,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-01T09:24:23+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.456614+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.456614+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.161558+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.161558+00:00",
       "freshness": {
         "iso": "2026-12-01T09:24:23+00:00",
-        "hours": 136.1,
+        "hours": 145.16,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2546,11 +2543,11 @@
       "event_type": "bankruptcy",
       "event_label": "Faillite / liquidité / retraits",
       "event_time": "2026-12-04T22:06:02+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.933314+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.276206+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.839026+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.019900+00:00",
       "freshness": {
         "iso": "2026-12-04T22:06:02+00:00",
-        "hours": 51.4,
+        "hours": 60.46,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -3007,11 +3004,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-05T16:10:48+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.254947+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.254947+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.009207+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.009207+00:00",
       "freshness": {
         "iso": "2026-12-05T16:10:48+00:00",
-        "hours": 33.32,
+        "hours": 42.38,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -3114,6 +3111,149 @@
       "headline_fr_quality_reasons": [
         "source_not_native_french"
       ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_fb798c1d31d1a7c8",
+      "event_id": "feed_fb798c1d31d1a7c8",
+      "fingerprint": "fb798c1d31d1a7c8",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "body": "Your look at what's coming in the week starting Dec. 7.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead"
+      ],
+      "declared_status": "reported",
+      "event_type": "macro",
+      "event_label": "Macroéconomie / banque centrale",
+      "event_time": "2026-12-07T09:53:15+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.996867+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.996867+00:00",
+      "freshness": {
+        "iso": "2026-12-07T09:53:15+00:00",
+        "hours": 0.67,
+        "label": "Immédiate · moins de 2 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 86,
+        "level": "Critique"
+      },
+      "direction": "impact de marché large, sens à confirmer",
+      "assets": [],
+      "sectors": [
+        "Marché global"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Alerte prioritaire · observation",
+        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
+        "tone": "danger"
+      },
+      "confirmations": 1,
+      "relevance_score": 13,
+      "matched_topics": [
+        "crypto",
+        "macro"
+      ],
+      "driver_domains": [
+        "macro_liquidity"
+      ],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Macroéconomie / banque centrale",
+      "article_ids": [
+        "feed_fb798c1d31d1a7c8"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 82,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 80,
+        "reasons": [
+          "crypto_market_anchor",
+          "driver_domain:macro_liquidity",
+          "market_mechanism"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "language_original": "fr",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "translation_engine": "native-fr-source",
+      "translation_quality_score": 100,
+      "translation_quality_flags": [],
+      "translation_status": "ORIGINAL_FR",
+      "display_headline": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "display_language": "fr",
+      "headline_fr_display": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "headline_fr_display_status": "native_fr",
+      "headline_fr_status": "original_fr",
+      "headline_fr_engine": "native-fr-source",
+      "headline_fr_quality_score": 100,
+      "headline_fr_quality_status": "native",
+      "headline_fr_quality_reasons": [],
       "news_intelligence": {
         "schema": "atlas_news_source_aware_article_triage_v1",
         "build": "news-truth-2026-10-31",
@@ -3616,11 +3756,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-04T23:59:34+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.269994+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.269994+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.016486+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.016486+00:00",
       "freshness": {
         "iso": "2026-12-04T23:59:34+00:00",
-        "hours": 49.51,
+        "hours": 58.57,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4369,11 +4509,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T12:27:35+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.962141+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.962141+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.852605+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.852605+00:00",
       "freshness": {
         "iso": "2026-12-04T12:27:35+00:00",
-        "hours": 61.04,
+        "hours": 70.1,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4674,11 +4814,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-04T13:55:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.179059+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.179059+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.967028+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.967028+00:00",
       "freshness": {
         "iso": "2026-12-04T13:55:00+00:00",
-        "hours": 59.59,
+        "hours": 68.64,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4824,11 +4964,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-04T11:47:02+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.180955+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.180955+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.968100+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.968100+00:00",
       "freshness": {
         "iso": "2026-12-04T11:47:02+00:00",
-        "hours": 61.72,
+        "hours": 70.78,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4973,11 +5113,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-02T18:15:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.182818+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.182818+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.969225+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.969225+00:00",
       "freshness": {
         "iso": "2026-12-02T18:15:00+00:00",
-        "hours": 103.25,
+        "hours": 112.31,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -5122,11 +5262,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-01T21:00:52+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.184813+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.184813+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.970232+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.970232+00:00",
       "freshness": {
         "iso": "2026-12-01T21:00:52+00:00",
-        "hours": 124.49,
+        "hours": 133.55,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6321,11 +6461,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-05T14:28:51+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.258993+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.258993+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.010610+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.010610+00:00",
       "freshness": {
         "iso": "2026-12-05T14:28:51+00:00",
-        "hours": 35.02,
+        "hours": 44.08,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -6766,12 +6906,12 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-05T07:46:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.055763+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.271849+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.910836+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.017568+00:00",
       "freshness": {
         "iso": "2026-12-05T07:46:00+00:00",
-        "hours": 41.74,
-        "label": "Récente · moins de 48 h",
+        "hours": 50.79,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -7065,11 +7205,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T22:46:06+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.058286+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.058286+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.912339+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.912339+00:00",
       "freshness": {
         "iso": "2026-12-04T22:46:06+00:00",
-        "hours": 50.74,
+        "hours": 59.79,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -7528,12 +7668,12 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-05T01:33:03+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.268237+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.268237+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.015607+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.015607+00:00",
       "freshness": {
         "iso": "2026-12-05T01:33:03+00:00",
-        "hours": 47.95,
-        "label": "Récente · moins de 48 h",
+        "hours": 57.01,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -7676,11 +7816,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-04T20:06:06+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.937145+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.937145+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.841117+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.841117+00:00",
       "freshness": {
         "iso": "2026-12-04T20:06:06+00:00",
-        "hours": 53.4,
+        "hours": 62.46,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -8126,11 +8266,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-04T20:39:45+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.066391+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.066391+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.921002+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.921002+00:00",
       "freshness": {
         "iso": "2026-12-04T20:39:45+00:00",
-        "hours": 52.84,
+        "hours": 61.9,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -8274,11 +8414,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-04T13:01:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.086556+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.086556+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.936100+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.936100+00:00",
       "freshness": {
         "iso": "2026-12-04T13:01:00+00:00",
-        "hours": 60.49,
+        "hours": 69.54,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -8423,11 +8563,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-01T14:35:05+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.459210+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.459210+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.162567+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.162567+00:00",
       "freshness": {
         "iso": "2026-12-01T14:35:05+00:00",
-        "hours": 130.92,
+        "hours": 139.98,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -8838,7 +8978,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_feea2be0cc4cda1a",
@@ -8864,11 +9005,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-01T04:49:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.461855+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.461855+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.163554+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.163554+00:00",
       "freshness": {
         "iso": "2026-12-01T04:49:00+00:00",
-        "hours": 140.69,
+        "hours": 149.74,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9011,11 +9152,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-04T17:18:57+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.073971+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.376550+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.927597+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.927597+00:00",
       "freshness": {
         "iso": "2026-12-04T17:18:57+00:00",
-        "hours": 56.19,
+        "hours": 65.25,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9284,7 +9425,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_345eade63ab7eff9",
@@ -10191,11 +10333,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-04T13:32:32+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.286303+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.286303+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.025304+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.025304+00:00",
       "freshness": {
         "iso": "2026-12-04T13:32:32+00:00",
-        "hours": 59.96,
+        "hours": 69.02,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -10339,12 +10481,12 @@
       "event_type": "network",
       "event_label": "Upgrade / mainnet / réseau",
       "event_time": "2026-12-06T16:01:03+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.911619+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.911619+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.830023+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.830023+00:00",
       "freshness": {
         "iso": "2026-12-06T16:01:03+00:00",
-        "hours": 9.49,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 18.54,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -10636,11 +10778,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-03T13:52:44+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.000500+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.000500+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.871247+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.871247+00:00",
       "freshness": {
         "iso": "2026-12-03T13:52:44+00:00",
-        "hours": 83.63,
+        "hours": 92.68,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -12073,7 +12215,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_bea2f206e0a91e8d",
@@ -12338,154 +12481,6 @@
       ],
       "translation_status": "FALLBACK_ORIGINAL",
       "display_headline": "[EN] Trump-backed World Liberty faces OCC review over USD1 depeg",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_eeda535881e071c3",
-      "event_id": "feed_eeda535881e071c3",
-      "fingerprint": "eeda535881e071c3",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-      "body": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Decrypt"
-      ],
-      "source_urls": [
-        "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge"
-      ],
-      "declared_status": "reported",
-      "event_type": "geopolitics",
-      "event_label": "Géopolitique / guerre / sanctions",
-      "event_time": "2026-11-30T10:29:56+00:00",
-      "first_seen_at": "2026-12-02T05:02:41.252097+00:00",
-      "last_seen_at": "2026-12-02T05:02:41.252097+00:00",
-      "freshness": {
-        "iso": "2026-11-30T10:29:56+00:00",
-        "hours": 42.55,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 60,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 84,
-        "level": "Fort"
-      },
-      "direction": "impact global potentiel, sens à confirmer",
-      "assets": [],
-      "sectors": [
-        "Exchanges",
-        "Marché global"
-      ],
-      "manipulation": {
-        "score": 54,
-        "level": "Modéré"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance renforcée",
-        "checks": "Comparer la réaction 24 h / 7 j, les confirmations et la mémoire Atlas.",
-        "tone": "warn"
-      },
-      "confirmations": 1,
-      "relevance_score": 12,
-      "matched_topics": [
-        "crypto",
-        "geopolitics"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Géopolitique / guerre / sanctions",
-      "article_ids": [
-        "feed_eeda535881e071c3"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 56,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 35,
-        "reasons": [
-          "crypto_market_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_eeda535881e071c3"
-      ],
-      "headline_original": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
       "display_language": "en",
       "headline_fr_display": null,
       "headline_fr_display_status": "not_native_fr",
@@ -12811,6 +12806,149 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_bec87c9fbbdae784",
+      "event_id": "feed_bec87c9fbbdae784",
+      "fingerprint": "bec87c9fbbdae784",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "XRP Ledger tests quantum-safe security without restarting its network",
+      "body": "The XRP Ledger Foundation successfully tested new quantum-resistant signatures across its experimental network, changing security keys without interrupting payments. The technology is still being evaluated before any upgrade to the live blockchain.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-07T05:02:08+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.001331+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.001331+00:00",
+      "freshness": {
+        "iso": "2026-12-07T05:02:08+00:00",
+        "hours": 5.53,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 59,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "XRP"
+      ],
+      "sectors": [],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 11,
+      "matched_topics": [
+        "crypto",
+        "market_structure"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_bec87c9fbbdae784"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 56,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "XRP Ledger tests quantum-safe security without restarting its network",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] XRP Ledger tests quantum-safe security without restarting its network",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_4d550fce49cdc725",
       "event_id": "feed_4d550fce49cdc725",
       "fingerprint": "4d550fce49cdc725",
@@ -12834,11 +12972,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T15:10:31+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.283724+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.283724+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.023897+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.023897+00:00",
       "freshness": {
         "iso": "2026-12-04T15:10:31+00:00",
-        "hours": 58.33,
+        "hours": 67.39,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -12983,11 +13121,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-03T20:36:28+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.972648+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.972648+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.857567+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.857567+00:00",
       "freshness": {
         "iso": "2026-12-03T20:36:28+00:00",
-        "hours": 76.9,
+        "hours": 85.95,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -13108,158 +13246,6 @@
       }
     },
     {
-      "id": "feed_5fa9f5c834b0379b",
-      "event_id": "feed_5fa9f5c834b0379b",
-      "fingerprint": "5fa9f5c834b0379b",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
-      "body": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-11-30T05:13:26+00:00",
-      "first_seen_at": "2026-12-01T07:20:11.342855+00:00",
-      "last_seen_at": "2026-12-01T07:20:11.342855+00:00",
-      "freshness": {
-        "iso": "2026-11-30T05:13:26+00:00",
-        "hours": 26.11,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 59,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "XRP"
-      ],
-      "sectors": [
-        "DeFi",
-        "Stablecoins"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 11,
-      "matched_topics": [
-        "crypto",
-        "market_structure"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_5fa9f5c834b0379b",
-        "feed_77d3611dcd9a82f5"
-      ],
-      "article_count": 2,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 56,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_5fa9f5c834b0379b",
-        "feed_77d3611dcd9a82f5"
-      ],
-      "headline_original": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
       "id": "feed_0ee025479a8d3a21",
       "event_id": "feed_0ee025479a8d3a21",
       "fingerprint": "0ee025479a8d3a21",
@@ -13285,11 +13271,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T13:17:47+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.959309+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.959309+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.851042+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.851042+00:00",
       "freshness": {
         "iso": "2026-12-04T13:17:47+00:00",
-        "hours": 60.21,
+        "hours": 69.26,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -13434,12 +13420,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-06T14:20:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.039582+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.039582+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.900441+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.900441+00:00",
       "freshness": {
         "iso": "2026-12-06T14:20:00+00:00",
-        "hours": 11.17,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 20.23,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -14745,6 +14731,297 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_ee79c6c4cf1b1bde",
+      "event_id": "feed_ee79c6c4cf1b1bde",
+      "fingerprint": "ee79c6c4cf1b1bde",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "body": "Bitcoin rebounds after last week’s 22% plunge, as AI companies clarify encryption fears and the market shows signs of being oversold.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-07T05:27:16+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.998285+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.998285+00:00",
+      "freshness": {
+        "iso": "2026-12-07T05:27:16+00:00",
+        "hours": 5.11,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 55,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1",
+        "IA"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_ee79c6c4cf1b1bde"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 53,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_3cada1672574771c",
+      "event_id": "feed_3cada1672574771c",
+      "fingerprint": "3cada1672574771c",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "body": "The exchange nearly emptied an $11.7 billion cold wallet on Sunday. River moved another 32,231 BTC a day earlier, while Binance and OKX have each pledged at least $10 million toward quantum defenses.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-07T04:39:32+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.003640+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.003640+00:00",
+      "freshness": {
+        "iso": "2026-12-07T04:39:32+00:00",
+        "hours": 5.9,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 55,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Exchanges",
+        "Layer 1",
+        "IA"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_3cada1672574771c"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 53,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_4e01707960e131ff",
       "event_id": "feed_4e01707960e131ff",
       "fingerprint": "4e01707960e131ff",
@@ -14768,12 +15045,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-06T16:31:23+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.250400+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.250400+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.006812+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.006812+00:00",
       "freshness": {
         "iso": "2026-12-06T16:31:23+00:00",
-        "hours": 8.98,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 18.04,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -14915,11 +15192,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-05T17:56:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.253196+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.253196+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.008262+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.008262+00:00",
       "freshness": {
         "iso": "2026-12-05T17:56:00+00:00",
-        "hours": 31.57,
+        "hours": 40.63,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -15064,12 +15341,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-05T09:00:00+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.263164+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.263164+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.012905+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.012905+00:00",
       "freshness": {
         "iso": "2026-12-05T09:00:00+00:00",
-        "hours": 40.5,
-        "label": "Récente · moins de 48 h",
+        "hours": 49.56,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -15209,12 +15486,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-05T02:11:09+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.265910+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.265910+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.014329+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.014329+00:00",
       "freshness": {
         "iso": "2026-12-05T02:11:09+00:00",
-        "hours": 47.32,
-        "label": "Récente · moins de 48 h",
+        "hours": 56.38,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -15356,11 +15633,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-04T16:40:07+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.280849+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.280849+00:00",
+      "first_seen_at": "2026-12-07T10:33:41.022367+00:00",
+      "last_seen_at": "2026-12-07T10:33:41.022367+00:00",
       "freshness": {
         "iso": "2026-12-04T16:40:07+00:00",
-        "hours": 56.84,
+        "hours": 65.89,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15627,7 +15904,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_e3cbfa78da28096d",
@@ -15774,7 +16052,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_1c9890de93cd2c8e",
@@ -15922,7 +16201,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_cffc240747f7fe98",
@@ -16071,7 +16351,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_f7007eb5906e42a0",
@@ -17404,6 +17685,150 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_bab10d2c44b357ab",
+      "event_id": "feed_bab10d2c44b357ab",
+      "fingerprint": "bab10d2c44b357ab",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "BN254 explained: What Ethereum’s warning means for crypto",
+      "body": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-07T06:00:11+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.893672+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.893672+00:00",
+      "freshness": {
+        "iso": "2026-12-07T06:00:11+00:00",
+        "hours": 4.56,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 55,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "ETH"
+      ],
+      "sectors": [
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_bab10d2c44b357ab"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 52,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "BN254 explained: What Ethereum’s warning means for crypto",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] BN254 explained: What Ethereum’s warning means for crypto",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_7cc4d0e4c87180e1",
       "event_id": "feed_7cc4d0e4c87180e1",
       "fingerprint": "7cc4d0e4c87180e1",
@@ -17427,12 +17852,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-06T23:49:31+00:00",
-      "first_seen_at": "2026-12-07T01:30:14.030671+00:00",
-      "last_seen_at": "2026-12-07T01:30:14.030671+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.896739+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.896739+00:00",
       "freshness": {
         "iso": "2026-12-06T23:49:31+00:00",
-        "hours": 1.68,
-        "label": "Immédiate · moins de 2 h",
+        "hours": 10.74,
+        "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
       "evidence": {
@@ -17480,7 +17905,7 @@
         "feed_7cc4d0e4c87180e1"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -17501,6 +17926,9 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_7cc4d0e4c87180e1"
+      ],
       "headline_original": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
@@ -17571,12 +17999,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-06T15:18:20+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.914806+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.914806+00:00",
+      "first_seen_at": "2026-12-07T10:33:40.831565+00:00",
+      "last_seen_at": "2026-12-07T10:33:40.831565+00:00",
       "freshness": {
         "iso": "2026-12-06T15:18:20+00:00",
-        "hours": 10.2,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 19.26,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -17693,451 +18121,14 @@
         "direct_market_trade_approved": false,
         "read_only": true
       }
-    },
-    {
-      "id": "feed_2d3f4908c23e89bf",
-      "event_id": "feed_2d3f4908c23e89bf",
-      "fingerprint": "2d3f4908c23e89bf",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "body": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Decrypt"
-      ],
-      "source_urls": [
-        "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-06T11:37:58+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.920865+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.920865+00:00",
-      "freshness": {
-        "iso": "2026-12-06T11:37:58+00:00",
-        "hours": 13.87,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 60,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1",
-        "IA"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_2d3f4908c23e89bf"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 52,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_2d3f4908c23e89bf"
-      ],
-      "headline_original": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      }
-    },
-    {
-      "id": "feed_502fa606f6c0d721",
-      "event_id": "feed_502fa606f6c0d721",
-      "fingerprint": "502fa606f6c0d721",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "body": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Decrypt"
-      ],
-      "source_urls": [
-        "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-05T17:01:02+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.924124+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.924124+00:00",
-      "freshness": {
-        "iso": "2026-12-05T17:01:02+00:00",
-        "hours": 32.49,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 60,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "XRP"
-      ],
-      "sectors": [],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_502fa606f6c0d721"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 52,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_502fa606f6c0d721"
-      ],
-      "headline_original": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      }
-    },
-    {
-      "id": "feed_407fd5e7c5b34fab",
-      "event_id": "feed_407fd5e7c5b34fab",
-      "fingerprint": "407fd5e7c5b34fab",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "body": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Decrypt"
-      ],
-      "source_urls": [
-        "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-05T14:01:04+00:00",
-      "first_seen_at": "2026-12-07T01:30:13.929731+00:00",
-      "last_seen_at": "2026-12-07T01:30:13.929731+00:00",
-      "freshness": {
-        "iso": "2026-12-05T14:01:04+00:00",
-        "hours": 35.49,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 60,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_407fd5e7c5b34fab"
-      ],
-      "article_count": 1,
-      "cluster_reason": "single_article",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 52,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "headline_original": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      }
     }
   ],
   "event_core": {
     "build": "40.6.418",
     "schema": "atlas_news_event_core_v1",
     "unique_events": 120,
-    "articles": 135,
-    "clustered_articles": 15,
+    "articles": 134,
+    "clustered_articles": 14,
     "contract": "one real event = one operator story; articles = confirmations"
   },
   "translation_fr": {
@@ -18150,8 +18141,8 @@
     "secret_required": false,
     "paid_service": false,
     "total_events": 120,
-    "accepted_french": 6,
-    "archive_english": 114,
+    "accepted_french": 7,
+    "archive_english": 113,
     "display_coverage": 120,
     "operator_lane_rule": "native French only; English preserved as archive evidence"
   },
@@ -18165,8 +18156,8 @@
     "secret_required": false,
     "paid_service": false,
     "total_events": 120,
-    "accepted_french": 6,
-    "archive_english": 114,
+    "accepted_french": 7,
+    "archive_english": 113,
     "display_coverage": 120,
     "operator_lane_rule": "native French only; English preserved as archive evidence"
   },
