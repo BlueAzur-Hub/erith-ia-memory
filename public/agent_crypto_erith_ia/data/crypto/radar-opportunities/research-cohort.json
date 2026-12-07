@@ -1,6 +1,6 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-12-07T02:01:04Z",
+  "source_qualification_at_utc": "2026-12-07T21:48:03Z",
   "source_observation_date_utc": "2026-12-07",
   "forward_archive_dates_utc": [
     "2026-10-16",
@@ -55,9 +55,9 @@
     "2026-12-07"
   ],
   "count": 20,
-  "spot_documented": 13,
-  "additional_spot": 3,
-  "unpaired": 7,
+  "spot_documented": 12,
+  "additional_spot": 2,
+  "unpaired": 8,
   "reference": {
     "coin_id": "bitcoin",
     "role": "benchmark",
@@ -81,8 +81,8 @@
         "venue": "Bitget",
         "pair": "BEAMUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 28.97711,
-        "roundtrip_cost_pct_assumed": 0.48867
+        "spread_bps_at_snapshot": 20.41114,
+        "roundtrip_cost_pct_assumed": 0.4034
       },
       "detections_archived": 10,
       "j1_observed": 9,
@@ -107,8 +107,8 @@
         "venue": "Bitget",
         "pair": "BSVUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.39372,
-        "roundtrip_cost_pct_assumed": 0.28415
+        "spread_bps_at_snapshot": 7.31261,
+        "roundtrip_cost_pct_assumed": 0.27285
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -133,8 +133,8 @@
         "venue": "Binance",
         "pair": "XECUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 19.94018,
-        "roundtrip_cost_pct_assumed": 0.3987
+        "spread_bps_at_snapshot": 21.03049,
+        "roundtrip_cost_pct_assumed": 0.40956
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -160,8 +160,8 @@
         "venue": "Binance",
         "pair": "ESPUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 5.7565,
-        "roundtrip_cost_pct_assumed": 0.26786
+        "spread_bps_at_snapshot": 2.71924,
+        "roundtrip_cost_pct_assumed": 0.2325
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -187,8 +187,8 @@
         "venue": "Bitget",
         "pair": "ICNTUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.84562,
-        "roundtrip_cost_pct_assumed": 0.35467
+        "spread_bps_at_snapshot": 11.32717,
+        "roundtrip_cost_pct_assumed": 0.35384
       },
       "detections_archived": 15,
       "j1_observed": 13,
@@ -214,8 +214,8 @@
         "venue": "Bitget",
         "pair": "KASUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.73096,
-        "roundtrip_cost_pct_assumed": 0.30699
+        "spread_bps_at_snapshot": 7.55572,
+        "roundtrip_cost_pct_assumed": 0.30743
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -240,39 +240,12 @@
         "venue": "Binance",
         "pair": "METUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 12.70648,
-        "roundtrip_cost_pct_assumed": 0.32663
+        "spread_bps_at_snapshot": 12.29256,
+        "roundtrip_cost_pct_assumed": 0.3225
       },
       "detections_archived": 5,
       "j1_observed": 4,
       "j7_observed": 1,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "pepe",
-      "symbol": "PEPE",
-      "name": "Pepe",
-      "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 49,
-      "change24h_pct_at_snapshot": 15.85615,
-      "change7d_pct_at_snapshot": 1.7502,
-      "volume24h_aggregate_usd": 705228561,
-      "spot": {
-        "venue": "Binance",
-        "pair": "PEPEUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 27.97203,
-        "roundtrip_cost_pct_assumed": 0.47867
-      },
-      "detections_archived": 4,
-      "j1_observed": 3,
-      "j7_observed": 2,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
@@ -294,8 +267,8 @@
         "venue": "Binance",
         "pair": "RAYUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.2607,
-        "roundtrip_cost_pct_assumed": 0.28755
+        "spread_bps_at_snapshot": 7.61196,
+        "roundtrip_cost_pct_assumed": 0.30794
       },
       "detections_archived": 4,
       "j1_observed": 3,
@@ -321,8 +294,8 @@
         "venue": "Bitget",
         "pair": "SKYAIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.82648,
-        "roundtrip_cost_pct_assumed": 0.33779
+        "spread_bps_at_snapshot": 13.30672,
+        "roundtrip_cost_pct_assumed": 0.34535
       },
       "detections_archived": 7,
       "j1_observed": 5,
@@ -330,6 +303,32 @@
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "extreme_24h_move"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "tagger",
+      "symbol": "TAG",
+      "name": "TAGGER",
+      "group": "primary_research",
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 320,
+      "change24h_pct_at_snapshot": 14.82929,
+      "change7d_pct_at_snapshot": 6.0668,
+      "volume24h_aggregate_usd": 5590145,
+      "spot": {
+        "venue": "Bitget",
+        "pair": "TAGUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 13.74548,
+        "roundtrip_cost_pct_assumed": 0.41986
+      },
+      "detections_archived": 9,
+      "j1_observed": 8,
+      "j7_observed": 7,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -348,8 +347,8 @@
         "venue": "Binance",
         "pair": "JASMYUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 33.50084,
-        "roundtrip_cost_pct_assumed": 0.53368
+        "spread_bps_at_snapshot": 36.16637,
+        "roundtrip_cost_pct_assumed": 0.56019
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -362,53 +361,28 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "tagger",
-      "symbol": "TAG",
-      "name": "TAGGER",
+      "coin_id": "pepe",
+      "symbol": "PEPE",
+      "name": "Pepe",
       "group": "additional_spot_research",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 320,
-      "change24h_pct_at_snapshot": 14.82929,
-      "change7d_pct_at_snapshot": 6.0668,
-      "volume24h_aggregate_usd": 5590145,
+      "rank_at_snapshot": 49,
+      "change24h_pct_at_snapshot": 15.85615,
+      "change7d_pct_at_snapshot": 1.7502,
+      "volume24h_aggregate_usd": 705228561,
       "spot": {
-        "venue": "Bitget",
-        "pair": "TAGUSDT",
+        "venue": "Binance",
+        "pair": "PEPEUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 18.12704,
-        "roundtrip_cost_pct_assumed": 0.51877
+        "spread_bps_at_snapshot": 27.43484,
+        "roundtrip_cost_pct_assumed": 0.47332
       },
-      "detections_archived": 9,
-      "j1_observed": 8,
-      "j7_observed": 7,
+      "detections_archived": 4,
+      "j1_observed": 3,
+      "j7_observed": 2,
       "risks_and_missing_evidence": [
-        "token_contract_not_verified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "zetachain",
-      "symbol": "ZETA",
-      "name": "ZetaChain",
-      "group": "additional_spot_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 336,
-      "change24h_pct_at_snapshot": 16.06165,
-      "change7d_pct_at_snapshot": 14.1098,
-      "volume24h_aggregate_usd": 6578269,
-      "spot": {
-        "venue": "OKX",
-        "pair": "ZETA-USDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 14.42793,
-        "roundtrip_cost_pct_assumed": 0.49867
-      },
-      "detections_archived": 2,
-      "j1_observed": 1,
-      "j7_observed": 0,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified"
+        "token_contract_not_verified",
+        "book_time_unverified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -427,6 +401,26 @@
       "detections_archived": 4,
       "j1_observed": 3,
       "j7_observed": 3,
+      "risks_and_missing_evidence": [
+        "ambiguous_symbol_no_spot_attribution"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "zetachain",
+      "symbol": "ZETA",
+      "name": "ZetaChain",
+      "group": "spot_evidence_incomplete",
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 336,
+      "change24h_pct_at_snapshot": 16.06165,
+      "change7d_pct_at_snapshot": 14.1098,
+      "volume24h_aggregate_usd": 6578269,
+      "spot": null,
+      "detections_archived": 2,
+      "j1_observed": 1,
+      "j7_observed": 0,
       "risks_and_missing_evidence": [
         "ambiguous_symbol_no_spot_attribution"
       ],

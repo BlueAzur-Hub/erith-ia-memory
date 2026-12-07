@@ -592,6 +592,15 @@
       "cost_evaluable": 2,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-07|2026-12-07T21:48:03Z",
+      "qualified_at_utc": "2026-12-07T21:48:03Z",
+      "candidates": 20,
+      "okx_pairs": 4,
+      "cost_evaluable": 3,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -3792,7 +3801,23 @@
       "contract_identity_proven": false,
       "orders_enabled": false,
       "executed_order": false,
-      "followups": []
+      "followups": [
+        {
+          "observed_at_utc": "2026-12-07T21:48:12Z",
+          "observed_bid_usdt": "1.1821",
+          "observed_bid_change_pct": -7.3298,
+          "status": "QUOTE_BELOW_HYPOTHETICAL_HURDLE",
+          "real_orders": 0,
+          "orders_enabled": false,
+          "execution_proven": false,
+          "liquidity_at_other_levels_unknown": true,
+          "hypothetical_pnl_usdt": "-7.9927113311494",
+          "hypothetical_pnl_pct": -7.9927,
+          "bid_depth_proven_for_hypothetical_size": true,
+          "window": "24h",
+          "elapsed_hours": 29.25
+        }
+      ]
     },
     {
       "id": "meteora|2026-12-06",
@@ -3811,7 +3836,23 @@
       "contract_identity_proven": false,
       "orders_enabled": false,
       "executed_order": false,
-      "followups": []
+      "followups": [
+        {
+          "observed_at_utc": "2026-12-07T21:48:12Z",
+          "observed_bid_usdt": "0.1626",
+          "observed_bid_change_pct": 4.3645,
+          "status": "QUOTE_ABOVE_HYPOTHETICAL_HURDLE",
+          "real_orders": 0,
+          "orders_enabled": false,
+          "execution_proven": false,
+          "liquidity_at_other_levels_unknown": true,
+          "hypothetical_pnl_usdt": "3.540463392",
+          "hypothetical_pnl_pct": 3.5405,
+          "bid_depth_proven_for_hypothetical_size": true,
+          "window": "24h",
+          "elapsed_hours": 29.25
+        }
+      ]
     },
     {
       "id": "zetachain|2026-12-06",
@@ -3868,7 +3909,23 @@
       "contract_identity_proven": false,
       "orders_enabled": false,
       "executed_order": false,
-      "followups": []
+      "followups": [
+        {
+          "observed_at_utc": "2026-12-07T21:48:12Z",
+          "observed_bid_usdt": "0.0000036433",
+          "observed_bid_change_pct": 4.3028,
+          "status": "QUOTE_ABOVE_HYPOTHETICAL_HURDLE",
+          "real_orders": 0,
+          "orders_enabled": false,
+          "execution_proven": false,
+          "liquidity_at_other_levels_unknown": true,
+          "hypothetical_pnl_usdt": "3.628199682955",
+          "hypothetical_pnl_pct": 3.6282,
+          "bid_depth_proven_for_hypothetical_size": true,
+          "window": "24h",
+          "elapsed_hours": 23.78
+        }
+      ]
     },
     {
       "id": "gala|2026-12-06",
@@ -3920,6 +3977,25 @@
       "entry_investment_usdt": "99.9999799584",
       "net_sellable_qty": "631.415",
       "break_even_bid_rise_pct": 0.7938,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "pepe|2026-12-07",
+      "coin_id": "pepe",
+      "symbol": "PEPE",
+      "pair": "PEPE-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-07T21:48:12Z",
+      "entry_bid_usdt": "0.0000036433",
+      "entry_ask_usdt": "0.0000036434",
+      "entry_investment_usdt": "99.9999997984008",
+      "net_sellable_qty": "27364713.0",
+      "break_even_bid_rise_pct": 0.6049,
       "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
       "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
       "contract_identity_proven": false,
