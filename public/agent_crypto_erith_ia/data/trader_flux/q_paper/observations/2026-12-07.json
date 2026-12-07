@@ -1,0 +1,38 @@
+{
+  "schema": "erith.quack-ai.spot-paper.observations.v1",
+  "date_utc": "2026-12-07",
+  "coin_id": "quack-ai",
+  "observations": [
+    {
+      "at_utc": "2026-12-07T00:42:22Z",
+      "coin_id": "quack-ai",
+      "symbol": "Q",
+      "venue": "Bitget",
+      "market": "QUSDT",
+      "instrument_type": "SPOT",
+      "quote": "USDT",
+      "identity_status": "SYMBOL_SPOT_CONFIRMED_CONTRACT_EXTERNAL",
+      "candles": {
+        "last_closed_hour_utc": "2026-12-06T23:00:00Z",
+        "close_usdt": 0.0223378,
+        "change_close_20h_pct": 6.91268,
+        "last_hour_volume_q": 252762.9,
+        "last_hour_quote_volume_usdt": 5637.57063515,
+        "median_prior_20h_volume_q": 146467.45,
+        "last_21_bars_contiguous": true
+      },
+      "book": {
+        "best_bid_usdt": 0.0222303,
+        "best_ask_usdt": 0.0222736,
+        "spread_bps": 19.45897,
+        "book_timestamp_utc": "2026-12-07T00:42:23Z",
+        "book_age_seconds": 0,
+        "bid_top20_notional_usdt": 1589.4595,
+        "ask_top20_notional_usdt": 1367.4678
+      },
+      "source": "Bitget v3 public Spot",
+      "paper_only": true,
+      "executed_order": false
+    }
+  ]
+}
