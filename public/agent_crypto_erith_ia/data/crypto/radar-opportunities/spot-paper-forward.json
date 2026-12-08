@@ -224,16 +224,7 @@
       "symbol": "BLESS",
       "tick_lot_verified": false,
       "venue": "Bitget"
-    }
-  ],
-  "execution_proven": false,
-  "fee_side_fraction_assumed": "0.001",
-  "last_observation_at_utc": "2026-12-07T21:48:12Z",
-  "max_shadow_positions": 4,
-  "minimum_holding_hours": 48,
-  "orders_enabled": false,
-  "paper_fills": 0,
-  "positions": [
+    },
     {
       "coin_id": "quack-ai",
       "contract_address": "0xc07e1300dc138601fa6b0b59f8d0fa477e690589",
@@ -241,7 +232,12 @@
       "entry_quote_at_utc": "2026-10-19T21:38:48Z",
       "entry_spread_bps": "11.61872",
       "executed_order": false,
+      "exit_bid_usdt": "0.0245809",
+      "exit_quote_at_utc": "2026-12-08T06:54:02Z",
       "fee_and_slippage_assumed": true,
+      "hypothetical_exit_after_cost_usdt": "18.64211784",
+      "hypothetical_percent": "-81.357882",
+      "hypothetical_pnl_usdt": "-81.35788216",
       "hypothetical_quantity": "759.918343042978",
       "maximum_book_level_size_unverified": true,
       "notional_usdt": "100",
@@ -249,11 +245,20 @@
       "platform": "binance-smart-chain",
       "quote": "USDT",
       "realized_profit_usdt": null,
-      "status": "HYPOTHETICAL_NO_FILL",
+      "status": "HYPOTHETICAL_CLOSED_NO_FILL",
       "symbol": "Q",
       "tick_lot_verified": false,
       "venue": "Bitget"
-    },
+    }
+  ],
+  "execution_proven": false,
+  "fee_side_fraction_assumed": "0.001",
+  "last_observation_at_utc": "2026-12-08T06:54:05Z",
+  "max_shadow_positions": 4,
+  "minimum_holding_hours": 48,
+  "orders_enabled": false,
+  "paper_fills": 0,
+  "positions": [
     {
       "coin_id": "evaa-protocol",
       "contract_address": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
@@ -313,6 +318,26 @@
       "symbol": "O",
       "tick_lot_verified": false,
       "venue": "Bitget"
+    },
+    {
+      "coin_id": "chainopera-ai",
+      "contract_address": "0x0a8d6c86e1bce73fe4d0bd531e1a567306836ea5",
+      "entry_ask_usdt": "0.1567",
+      "entry_quote_at_utc": "2026-12-08T06:54:04Z",
+      "entry_spread_bps": "12.77139",
+      "executed_order": false,
+      "fee_and_slippage_assumed": true,
+      "hypothetical_quantity": "636.885768985322",
+      "maximum_book_level_size_unverified": true,
+      "notional_usdt": "100",
+      "pair": "COAIUSDT",
+      "platform": "binance-smart-chain",
+      "quote": "USDT",
+      "realized_profit_usdt": null,
+      "status": "HYPOTHETICAL_NO_FILL",
+      "symbol": "COAI",
+      "tick_lot_verified": false,
+      "venue": "Bitget"
     }
   ],
   "real_orders": 0,
@@ -322,6 +347,7 @@
     "beam-2",
     "bedrock-token",
     "bless-2",
+    "chainopera-ai",
     "dgrid-ai",
     "evaa-protocol",
     "impossible-cloud-network-token",

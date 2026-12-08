@@ -100,13 +100,13 @@
         }
       },
       "later_descriptive_validation": {
-        "signals_total": 73,
+        "signals_total": 72,
         "followups_observed": 59,
-        "followups_missing": 14,
-        "distinct_signal_days": 37,
+        "followups_missing": 13,
+        "distinct_signal_days": 36,
         "distinct_assets": 22,
-        "mean_observed_gross_change_pct": -0.49184,
-        "median_observed_gross_change_pct": -8.22465,
+        "mean_observed_gross_change_pct": -0.59308,
+        "median_observed_gross_change_pct": -8.57963,
         "observed_positive": 12,
         "observed_non_positive": 47,
         "cost_sensitivity_descriptive_only": {
@@ -114,21 +114,21 @@
             "roundtrip_friction_pct_assumption": 0.8,
             "above_friction_on_observed": 9,
             "below_or_equal_friction_on_observed": 50,
-            "mean_observed_gross_minus_assumed_friction_pct": -1.29184,
+            "mean_observed_gross_minus_assumed_friction_pct": -1.39308,
             "is_executable_okx_return": false
           },
           "1.2": {
             "roundtrip_friction_pct_assumption": 1.2,
             "above_friction_on_observed": 9,
             "below_or_equal_friction_on_observed": 50,
-            "mean_observed_gross_minus_assumed_friction_pct": -1.69184,
+            "mean_observed_gross_minus_assumed_friction_pct": -1.79308,
             "is_executable_okx_return": false
           },
           "1.6": {
             "roundtrip_friction_pct_assumption": 1.6,
             "above_friction_on_observed": 9,
             "below_or_equal_friction_on_observed": 50,
-            "mean_observed_gross_minus_assumed_friction_pct": -2.09184,
+            "mean_observed_gross_minus_assumed_friction_pct": -2.19308,
             "is_executable_okx_return": false
           }
         }
@@ -186,12 +186,13 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "horizon": "J+1 dated CoinGecko USD observations",
     "quote": "USD",
     "notional": null,
-    "days_available": 50,
+    "days_available": 51,
     "historical_holdout": false,
     "needs_prospective_observations": true,
     "fixed_existing_groups_not_tuned_here": [
@@ -201,18 +202,18 @@
     "reference_no_trade_change_pct": 0,
     "buckets": {
       "momentum_24h_7d": {
-        "signals_total": 561,
-        "followups_observed": 514,
+        "signals_total": 573,
+        "followups_observed": 526,
         "followups_missing": 47,
-        "distinct_signal_days": 50,
+        "distinct_signal_days": 51,
         "distinct_assets": 245,
-        "mean_observed_gross_change_pct": -2.23086,
-        "median_observed_gross_change_pct": -3.26468,
-        "observed_positive": 179,
-        "observed_non_positive": 335,
+        "mean_observed_gross_change_pct": -1.95303,
+        "median_observed_gross_change_pct": -3.09847,
+        "observed_positive": 188,
+        "observed_non_positive": 338,
         "status_counts": {
           "NO_MATCHING_VERIFIED_PRICE": 13,
-          "OBSERVED_DAILY_SNAPSHOT": 514,
+          "OBSERVED_DAILY_SNAPSHOT": 526,
           "MISSING_DATED_SNAPSHOT": 22,
           "AWAITING_FUTURE_DAY": 12
         },
@@ -220,18 +221,18 @@
         "okx_spot_identity_proven": false
       },
       "rebound_24h_only": {
-        "signals_total": 440,
-        "followups_observed": 395,
+        "signals_total": 452,
+        "followups_observed": 407,
         "followups_missing": 45,
-        "distinct_signal_days": 50,
-        "distinct_assets": 246,
-        "mean_observed_gross_change_pct": -0.0455,
+        "distinct_signal_days": 51,
+        "distinct_assets": 253,
+        "mean_observed_gross_change_pct": 0.03092,
         "median_observed_gross_change_pct": -0.88612,
-        "observed_positive": 171,
-        "observed_non_positive": 224,
+        "observed_positive": 176,
+        "observed_non_positive": 231,
         "status_counts": {
           "NO_MATCHING_VERIFIED_PRICE": 12,
-          "OBSERVED_DAILY_SNAPSHOT": 395,
+          "OBSERVED_DAILY_SNAPSHOT": 407,
           "MISSING_DATED_SNAPSHOT": 21,
           "AWAITING_FUTURE_DAY": 12
         },
@@ -240,19 +241,19 @@
       }
     },
     "excluded_other_groups": {
-      "seven_capital_scout": 41
+      "seven_capital_scout": 44
     }
   },
   "okx_context": {
-    "qualification_at_utc": "2026-12-07T21:48:03Z",
+    "qualification_at_utc": "2026-12-08T06:53:53Z",
     "radar_total": 20,
-    "okx_pairs_observed": 4,
-    "okx_native_spot_rules": 4,
-    "okx_public_books": 3,
+    "okx_pairs_observed": 8,
+    "okx_native_spot_rules": 8,
+    "okx_public_books": 8,
     "okx_native_daily_vault_overlap": 0,
     "okx_hurdle_journal_published": true,
-    "paper_cost_studies": 76,
-    "future_bid_followups": 133,
+    "paper_cost_studies": 77,
+    "future_bid_followups": 140,
     "quote": "USDT",
     "contract_identity_proven": false,
     "no_executable_returns_derived_from_usd": true

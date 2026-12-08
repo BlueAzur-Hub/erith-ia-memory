@@ -601,6 +601,15 @@
       "cost_evaluable": 3,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-08|2026-12-08T06:53:53Z",
+      "qualified_at_utc": "2026-12-08T06:53:53Z",
+      "candidates": 20,
+      "okx_pairs": 8,
+      "cost_evaluable": 1,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -4106,6 +4115,25 @@
       "entry_investment_usdt": "99.9999997984008",
       "net_sellable_qty": "27364713.0",
       "break_even_bid_rise_pct": 0.6049,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "grass|2026-12-08",
+      "coin_id": "grass",
+      "symbol": "GRASS",
+      "pair": "GRASS-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-08T06:54:05Z",
+      "entry_bid_usdt": "0.2837",
+      "entry_ask_usdt": "0.2843",
+      "entry_investment_usdt": "99.997424658",
+      "net_sellable_qty": "350.67",
+      "break_even_bid_rise_pct": 0.8174,
       "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
       "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
       "contract_identity_proven": false,
