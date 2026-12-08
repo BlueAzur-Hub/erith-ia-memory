@@ -100,35 +100,35 @@
         }
       },
       "later_descriptive_validation": {
-        "signals_total": 72,
-        "followups_observed": 59,
-        "followups_missing": 13,
-        "distinct_signal_days": 36,
+        "signals_total": 71,
+        "followups_observed": 63,
+        "followups_missing": 8,
+        "distinct_signal_days": 35,
         "distinct_assets": 22,
-        "mean_observed_gross_change_pct": -0.59308,
-        "median_observed_gross_change_pct": -8.57963,
-        "observed_positive": 12,
-        "observed_non_positive": 47,
+        "mean_observed_gross_change_pct": -1.93383,
+        "median_observed_gross_change_pct": -9.14809,
+        "observed_positive": 11,
+        "observed_non_positive": 52,
         "cost_sensitivity_descriptive_only": {
           "0.8": {
             "roundtrip_friction_pct_assumption": 0.8,
-            "above_friction_on_observed": 9,
-            "below_or_equal_friction_on_observed": 50,
-            "mean_observed_gross_minus_assumed_friction_pct": -1.39308,
+            "above_friction_on_observed": 8,
+            "below_or_equal_friction_on_observed": 55,
+            "mean_observed_gross_minus_assumed_friction_pct": -2.73383,
             "is_executable_okx_return": false
           },
           "1.2": {
             "roundtrip_friction_pct_assumption": 1.2,
-            "above_friction_on_observed": 9,
-            "below_or_equal_friction_on_observed": 50,
-            "mean_observed_gross_minus_assumed_friction_pct": -1.79308,
+            "above_friction_on_observed": 8,
+            "below_or_equal_friction_on_observed": 55,
+            "mean_observed_gross_minus_assumed_friction_pct": -3.13383,
             "is_executable_okx_return": false
           },
           "1.6": {
             "roundtrip_friction_pct_assumption": 1.6,
-            "above_friction_on_observed": 9,
-            "below_or_equal_friction_on_observed": 50,
-            "mean_observed_gross_minus_assumed_friction_pct": -2.19308,
+            "above_friction_on_observed": 8,
+            "below_or_equal_friction_on_observed": 55,
+            "mean_observed_gross_minus_assumed_friction_pct": -3.53383,
             "is_executable_okx_return": false
           }
         }
@@ -245,15 +245,15 @@
     }
   },
   "okx_context": {
-    "qualification_at_utc": "2026-12-08T06:53:53Z",
+    "qualification_at_utc": "2026-12-08T19:42:51Z",
     "radar_total": 20,
     "okx_pairs_observed": 8,
     "okx_native_spot_rules": 8,
     "okx_public_books": 8,
     "okx_native_daily_vault_overlap": 0,
     "okx_hurdle_journal_published": true,
-    "paper_cost_studies": 77,
-    "future_bid_followups": 140,
+    "paper_cost_studies": 78,
+    "future_bid_followups": 141,
     "quote": "USDT",
     "contract_identity_proven": false,
     "no_executable_returns_derived_from_usd": true

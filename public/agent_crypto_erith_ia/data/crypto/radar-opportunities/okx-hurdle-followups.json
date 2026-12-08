@@ -610,6 +610,15 @@
       "cost_evaluable": 1,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-08|2026-12-08T19:42:51Z",
+      "qualified_at_utc": "2026-12-08T19:42:51Z",
+      "candidates": 20,
+      "okx_pairs": 8,
+      "cost_evaluable": 1,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -3927,6 +3936,19 @@
           "bid_depth_proven_for_hypothetical_size": true,
           "window": "24h",
           "elapsed_hours": 33.9
+        },
+        {
+          "observed_at_utc": "2026-12-08T19:43:07Z",
+          "observed_bid_usdt": "0.13873",
+          "observed_bid_change_pct": 326.9929,
+          "status": "INSUFFICIENT_BEST_BID_DEPTH",
+          "real_orders": 0,
+          "orders_enabled": false,
+          "execution_proven": false,
+          "liquidity_at_other_levels_unknown": true,
+          "hypothetical_pnl_usdt": null,
+          "window": "48h",
+          "elapsed_hours": 50.68
         }
       ]
     },
@@ -4134,6 +4156,25 @@
       "entry_investment_usdt": "99.997424658",
       "net_sellable_qty": "350.67",
       "break_even_bid_rise_pct": 0.8174,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "kaito|2026-12-08",
+      "coin_id": "kaito",
+      "symbol": "KAITO",
+      "pair": "KAITO-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-08T19:43:07Z",
+      "entry_bid_usdt": "0.1211",
+      "entry_ask_usdt": "0.1213",
+      "entry_investment_usdt": "99.9999034056",
+      "net_sellable_qty": "821.933",
+      "break_even_bid_rise_pct": 0.7683,
       "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
       "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
       "contract_identity_proven": false,

@@ -1,6 +1,6 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-12-08T06:53:53Z",
+  "source_qualification_at_utc": "2026-12-08T19:42:51Z",
   "source_observation_date_utc": "2026-12-08",
   "forward_archive_dates_utc": [
     "2026-10-16",
@@ -82,8 +82,8 @@
         "venue": "Bitget",
         "pair": "BLESSUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 17.2522,
-        "roundtrip_cost_pct_assumed": 0.37193
+        "spread_bps_at_snapshot": 10.14208,
+        "roundtrip_cost_pct_assumed": 0.30107
       },
       "detections_archived": 7,
       "j1_observed": 6,
@@ -109,8 +109,8 @@
         "venue": "Bitget",
         "pair": "COAIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 12.77139,
-        "roundtrip_cost_pct_assumed": 0.32728
+        "spread_bps_at_snapshot": 19.18772,
+        "roundtrip_cost_pct_assumed": 0.39121
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -135,8 +135,8 @@
         "venue": "OKX",
         "pair": "GRASS-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 14.07955,
-        "roundtrip_cost_pct_assumed": 0.34032
+        "spread_bps_at_snapshot": 14.23488,
+        "roundtrip_cost_pct_assumed": 0.34186
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -161,8 +161,8 @@
         "venue": "Binance",
         "pair": "INITUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 8.72289,
-        "roundtrip_cost_pct_assumed": 0.34039
+        "spread_bps_at_snapshot": 9.88073,
+        "roundtrip_cost_pct_assumed": 0.30179
       },
       "detections_archived": 8,
       "j1_observed": 7,
@@ -188,8 +188,8 @@
         "venue": "Binance",
         "pair": "KAITOUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.94597,
-        "roundtrip_cost_pct_assumed": 0.27917
+        "spread_bps_at_snapshot": 8.26105,
+        "roundtrip_cost_pct_assumed": 0.28231
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -215,8 +215,8 @@
         "venue": "Binance",
         "pair": "XPLUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 3.8088,
-        "roundtrip_cost_pct_assumed": 0.2379
+        "spread_bps_at_snapshot": 4.07249,
+        "roundtrip_cost_pct_assumed": 0.24054
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -242,14 +242,41 @@
         "venue": "OKX",
         "pair": "PONS-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 6.2076,
-        "roundtrip_cost_pct_assumed": 0.30017
+        "spread_bps_at_snapshot": 4.5527,
+        "roundtrip_cost_pct_assumed": 0.28377
       },
       "detections_archived": 9,
       "j1_observed": 7,
       "j7_observed": 7,
       "risks_and_missing_evidence": [
         "token_contract_not_verified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "skyai",
+      "symbol": "SKYAI",
+      "name": "SkyAI",
+      "group": "primary_research",
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 432,
+      "change24h_pct_at_snapshot": 37.96058,
+      "change7d_pct_at_snapshot": 14.3662,
+      "volume24h_aggregate_usd": 17299391,
+      "spot": {
+        "venue": "Bitget",
+        "pair": "SKYAIUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 18.6096,
+        "roundtrip_cost_pct_assumed": 0.38545
+      },
+      "detections_archived": 8,
+      "j1_observed": 6,
+      "j7_observed": 4,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "extreme_24h_move"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -268,8 +295,8 @@
         "venue": "Binance",
         "pair": "SYRUPUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 14.13428,
-        "roundtrip_cost_pct_assumed": 0.34086
+        "spread_bps_at_snapshot": 13.8217,
+        "roundtrip_cost_pct_assumed": 0.33775
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -282,52 +309,25 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "zetachain",
-      "symbol": "ZETA",
-      "name": "ZetaChain",
+      "coin_id": "wink",
+      "symbol": "WIN",
+      "name": "WINkLink",
       "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 231,
-      "change24h_pct_at_snapshot": 49.86492,
-      "change7d_pct_at_snapshot": 91.5079,
-      "volume24h_aggregate_usd": 72482203,
-      "spot": {
-        "venue": "OKX",
-        "pair": "ZETA-USDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 13.09929,
-        "roundtrip_cost_pct_assumed": 0.33055
-      },
-      "detections_archived": 3,
-      "j1_observed": 2,
-      "j7_observed": 0,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "extreme_24h_move"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "zksync",
-      "symbol": "ZK",
-      "name": "ZKsync",
-      "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 268,
-      "change24h_pct_at_snapshot": 14.56719,
-      "change7d_pct_at_snapshot": 10.1858,
-      "volume24h_aggregate_usd": 15003749,
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 405,
+      "change24h_pct_at_snapshot": 17.42661,
+      "change7d_pct_at_snapshot": -10.5078,
+      "volume24h_aggregate_usd": 32501910,
       "spot": {
         "venue": "Binance",
-        "pair": "ZKUSDT",
+        "pair": "WINUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 14.21464,
-        "roundtrip_cost_pct_assumed": 0.34166
+        "spread_bps_at_snapshot": 3.79651,
+        "roundtrip_cost_pct_assumed": 0.27036
       },
-      "detections_archived": 3,
-      "j1_observed": 2,
-      "j7_observed": 0,
+      "detections_archived": 5,
+      "j1_observed": 4,
+      "j7_observed": 4,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
@@ -349,8 +349,8 @@
         "venue": "Binance",
         "pair": "APEUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 21.20891,
-        "roundtrip_cost_pct_assumed": 0.41134
+        "spread_bps_at_snapshot": 24.72188,
+        "roundtrip_cost_pct_assumed": 0.44632
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -376,8 +376,8 @@
         "venue": "Binance",
         "pair": "EDUUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 32.73322,
-        "roundtrip_cost_pct_assumed": 0.52604
+        "spread_bps_at_snapshot": 32.52033,
+        "roundtrip_cost_pct_assumed": 0.52393
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -403,38 +403,39 @@
         "venue": "Bitget",
         "pair": "QUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 8.8241,
-        "roundtrip_cost_pct_assumed": 0.46609
+        "spread_bps_at_snapshot": 21.50262,
+        "roundtrip_cost_pct_assumed": 0.62097
       },
       "detections_archived": 7,
       "j1_observed": 6,
       "j7_observed": 6,
       "risks_and_missing_evidence": [
-        "token_contract_not_verified"
+        "token_contract_not_verified",
+        "high_hypothetical_cost"
       ],
       "identity_certified": false,
       "trade_authorized": false
     },
     {
-      "coin_id": "skyai",
-      "symbol": "SKYAI",
-      "name": "SkyAI",
+      "coin_id": "zetachain",
+      "symbol": "ZETA",
+      "name": "ZetaChain",
       "group": "additional_spot_research",
       "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 432,
-      "change24h_pct_at_snapshot": 37.96058,
-      "change7d_pct_at_snapshot": 14.3662,
-      "volume24h_aggregate_usd": 17299391,
+      "rank_at_snapshot": 231,
+      "change24h_pct_at_snapshot": 49.86492,
+      "change7d_pct_at_snapshot": 91.5079,
+      "volume24h_aggregate_usd": 72482203,
       "spot": {
-        "venue": "Bitget",
-        "pair": "SKYAIUSDT",
+        "venue": "OKX",
+        "pair": "ZETA-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 18.55533,
-        "roundtrip_cost_pct_assumed": 0.38491
+        "spread_bps_at_snapshot": 13.11571,
+        "roundtrip_cost_pct_assumed": 0.51424
       },
-      "detections_archived": 8,
-      "j1_observed": 6,
-      "j7_observed": 4,
+      "detections_archived": 3,
+      "j1_observed": 2,
+      "j7_observed": 0,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "extreme_24h_move"
@@ -443,25 +444,25 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "wink",
-      "symbol": "WIN",
-      "name": "WINkLink",
+      "coin_id": "zksync",
+      "symbol": "ZK",
+      "name": "ZKsync",
       "group": "additional_spot_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 405,
-      "change24h_pct_at_snapshot": 17.42661,
-      "change7d_pct_at_snapshot": -10.5078,
-      "volume24h_aggregate_usd": 32501910,
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 268,
+      "change24h_pct_at_snapshot": 14.56719,
+      "change7d_pct_at_snapshot": 10.1858,
+      "volume24h_aggregate_usd": 15003749,
       "spot": {
         "venue": "Binance",
-        "pair": "WINUSDT",
+        "pair": "ZKUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 12.91156,
-        "roundtrip_cost_pct_assumed": 0.49258
+        "spread_bps_at_snapshot": 15.54002,
+        "roundtrip_cost_pct_assumed": 0.47706
       },
-      "detections_archived": 5,
-      "j1_observed": 4,
-      "j7_observed": 4,
+      "detections_archived": 3,
+      "j1_observed": 2,
+      "j7_observed": 0,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
