@@ -1,6 +1,6 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-12-08T19:42:51Z",
+  "source_qualification_at_utc": "2026-12-08T20:19:42Z",
   "source_observation_date_utc": "2026-12-08",
   "forward_archive_dates_utc": [
     "2026-10-16",
@@ -69,6 +69,33 @@
   "note": "Recherche, pas classement d'achat. Prix/volume agrégés en USD, Spot en USDT; données datées. Identité de contrat non certifiée. Pas de rendement inventé.",
   "candidates": [
     {
+      "coin_id": "apecoin",
+      "symbol": "APE",
+      "name": "ApeCoin",
+      "group": "primary_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 428,
+      "change24h_pct_at_snapshot": 8.19834,
+      "change7d_pct_at_snapshot": -45.2831,
+      "volume24h_aggregate_usd": 16302844,
+      "spot": {
+        "venue": "Binance",
+        "pair": "APEUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 25.03129,
+        "roundtrip_cost_pct_assumed": 0.4494
+      },
+      "detections_archived": 1,
+      "j1_observed": 0,
+      "j7_observed": 0,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
       "coin_id": "bless-2",
       "symbol": "BLESS",
       "name": "Bless",
@@ -82,8 +109,8 @@
         "venue": "Bitget",
         "pair": "BLESSUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 10.14208,
-        "roundtrip_cost_pct_assumed": 0.30107
+        "spread_bps_at_snapshot": 12.26607,
+        "roundtrip_cost_pct_assumed": 0.32224
       },
       "detections_archived": 7,
       "j1_observed": 6,
@@ -109,8 +136,8 @@
         "venue": "Bitget",
         "pair": "COAIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 19.18772,
-        "roundtrip_cost_pct_assumed": 0.39121
+        "spread_bps_at_snapshot": 25.54278,
+        "roundtrip_cost_pct_assumed": 0.45449
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -135,8 +162,8 @@
         "venue": "OKX",
         "pair": "GRASS-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 14.23488,
-        "roundtrip_cost_pct_assumed": 0.34186
+        "spread_bps_at_snapshot": 10.58388,
+        "roundtrip_cost_pct_assumed": 0.30547
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -161,8 +188,8 @@
         "venue": "Binance",
         "pair": "INITUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 9.88073,
-        "roundtrip_cost_pct_assumed": 0.30179
+        "spread_bps_at_snapshot": 9.94813,
+        "roundtrip_cost_pct_assumed": 0.35174
       },
       "detections_archived": 8,
       "j1_observed": 7,
@@ -188,8 +215,8 @@
         "venue": "Binance",
         "pair": "KAITOUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 8.26105,
-        "roundtrip_cost_pct_assumed": 0.28231
+        "spread_bps_at_snapshot": 16.5426,
+        "roundtrip_cost_pct_assumed": 0.36486
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -215,8 +242,8 @@
         "venue": "Binance",
         "pair": "XPLUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 4.07249,
-        "roundtrip_cost_pct_assumed": 0.24054
+        "spread_bps_at_snapshot": 4.09584,
+        "roundtrip_cost_pct_assumed": 0.24269
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -242,8 +269,8 @@
         "venue": "OKX",
         "pair": "PONS-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 4.5527,
-        "roundtrip_cost_pct_assumed": 0.28377
+        "spread_bps_at_snapshot": 6.44597,
+        "roundtrip_cost_pct_assumed": 0.30627
       },
       "detections_archived": 9,
       "j1_observed": 7,
@@ -268,8 +295,8 @@
         "venue": "Bitget",
         "pair": "SKYAIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 18.6096,
-        "roundtrip_cost_pct_assumed": 0.38545
+        "spread_bps_at_snapshot": 10.71237,
+        "roundtrip_cost_pct_assumed": 0.30675
       },
       "detections_archived": 8,
       "j1_observed": 6,
@@ -295,66 +322,12 @@
         "venue": "Binance",
         "pair": "SYRUPUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.8217,
-        "roundtrip_cost_pct_assumed": 0.33775
+        "spread_bps_at_snapshot": 27.58621,
+        "roundtrip_cost_pct_assumed": 0.47483
       },
       "detections_archived": 3,
       "j1_observed": 2,
       "j7_observed": 2,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "wink",
-      "symbol": "WIN",
-      "name": "WINkLink",
-      "group": "primary_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 405,
-      "change24h_pct_at_snapshot": 17.42661,
-      "change7d_pct_at_snapshot": -10.5078,
-      "volume24h_aggregate_usd": 32501910,
-      "spot": {
-        "venue": "Binance",
-        "pair": "WINUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 3.79651,
-        "roundtrip_cost_pct_assumed": 0.27036
-      },
-      "detections_archived": 5,
-      "j1_observed": 4,
-      "j7_observed": 4,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "apecoin",
-      "symbol": "APE",
-      "name": "ApeCoin",
-      "group": "additional_spot_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 428,
-      "change24h_pct_at_snapshot": 8.19834,
-      "change7d_pct_at_snapshot": -45.2831,
-      "volume24h_aggregate_usd": 16302844,
-      "spot": {
-        "venue": "Binance",
-        "pair": "APEUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 24.72188,
-        "roundtrip_cost_pct_assumed": 0.44632
-      },
-      "detections_archived": 1,
-      "j1_observed": 0,
-      "j7_observed": 0,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
@@ -403,15 +376,41 @@
         "venue": "Bitget",
         "pair": "QUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 21.50262,
-        "roundtrip_cost_pct_assumed": 0.62097
+        "spread_bps_at_snapshot": 15.76682,
+        "roundtrip_cost_pct_assumed": 0.59268
       },
       "detections_archived": 7,
       "j1_observed": 6,
       "j7_observed": 6,
       "risks_and_missing_evidence": [
+        "token_contract_not_verified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "wink",
+      "symbol": "WIN",
+      "name": "WINkLink",
+      "group": "additional_spot_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 405,
+      "change24h_pct_at_snapshot": 17.42661,
+      "change7d_pct_at_snapshot": -10.5078,
+      "volume24h_aggregate_usd": 32501910,
+      "spot": {
+        "venue": "Binance",
+        "pair": "WINUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 22.18525,
+        "roundtrip_cost_pct_assumed": 0.56819
+      },
+      "detections_archived": 5,
+      "j1_observed": 4,
+      "j7_observed": 4,
+      "risks_and_missing_evidence": [
         "token_contract_not_verified",
-        "high_hypothetical_cost"
+        "book_time_unverified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -430,15 +429,16 @@
         "venue": "OKX",
         "pair": "ZETA-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.11571,
-        "roundtrip_cost_pct_assumed": 0.51424
+        "spread_bps_at_snapshot": 19.78239,
+        "roundtrip_cost_pct_assumed": 0.61997
       },
       "detections_archived": 3,
       "j1_observed": 2,
       "j7_observed": 0,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
-        "extreme_24h_move"
+        "extreme_24h_move",
+        "high_hypothetical_cost"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -457,8 +457,8 @@
         "venue": "Binance",
         "pair": "ZKUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 15.54002,
-        "roundtrip_cost_pct_assumed": 0.47706
+        "spread_bps_at_snapshot": 30.81664,
+        "roundtrip_cost_pct_assumed": 0.50698
       },
       "detections_archived": 3,
       "j1_observed": 2,
