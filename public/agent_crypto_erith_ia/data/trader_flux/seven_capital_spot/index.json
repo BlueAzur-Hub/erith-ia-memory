@@ -1514,6 +1514,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-09",
+      "date_utc": "2026-12-09",
+      "first_seen_at_utc": "2026-12-09T18:13:17.122Z",
+      "source_times_utc": [
+        "2026-12-09T18:07:35.657Z",
+        "2026-12-09T18:05:59.189Z"
+      ],
+      "universe_eligible": 326,
+      "policy_matches": 4,
+      "selected": [
+        {
+          "coin_id": "bittorrent",
+          "symbol": "BTT",
+          "source_at_utc": "2026-12-09T18:07:35.657Z",
+          "rank": 111,
+          "price_usd": 3.3591974168174036e-7
+        },
+        {
+          "coin_id": "espresso",
+          "symbol": "ESP",
+          "source_at_utc": "2026-12-09T18:05:59.189Z",
+          "rank": 297,
+          "price_usd": 0.0926460817330218
+        },
+        {
+          "coin_id": "beam-2",
+          "symbol": "BEAM",
+          "source_at_utc": "2026-12-09T18:07:35.657Z",
+          "rank": 145,
+          "price_usd": 0.003552843927341881
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -3336,6 +3371,13 @@
       "sha256": "157bea43c0a27493de293e6e61408be7a55bf8713e227c6eacc009b878684c68",
       "recorded_at_utc": "2026-12-08T02:26:31.540Z",
       "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-09",
+      "file": "observations/2026-12-09T181317122Z--2026-12-09.json",
+      "sha256": "6c6ba507913a53b79d6010f7fd1f21db48e042d22c25b3bf5016e8eecb5945d8",
+      "recorded_at_utc": "2026-12-09T18:13:17.122Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
 }
