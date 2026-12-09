@@ -1,7 +1,7 @@
 {
   "schema": "erith.radar.top50-retrospective-review.v1",
   "record_kind": "retrospective_descriptive_check_not_paper_trades",
-  "latest_archive_day_utc": "2026-12-08",
+  "latest_archive_day_utc": "2026-12-09",
   "archive_days_scanned": 60,
   "selection_scope": "Top50 historical daily snapshots only; separate criteria from prospective Top1000",
   "selection_filters": {
@@ -15,40 +15,6 @@
   "trade_executions_recorded": false,
   "note": "Pure retrospective, with possible selection and survivorship bias. Only an exact future dated public snapshot with the same asset id is compared; missing is null, not zero.",
   "observations": [
-    {
-      "id": "near",
-      "symbol": "NEAR",
-      "rank": 20,
-      "observed_at": "2026-10-10T22:36:10.118Z",
-      "price_usd": 5.321720165886355,
-      "change24h_pct": 9.16248,
-      "change7d_pct": 12.583,
-      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
-      "future_7d_date": "2026-10-17",
-      "observed_followup_at": "2026-10-17T22:22:04.820Z",
-      "observed_followup_price_usd": 4.865136405097119,
-      "followup_change_pct": -8.58,
-      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
-      "source_path": "data/history/2026-10-10.jsonl",
-      "followup_source_path": "data/history/2026-10-17.jsonl"
-    },
-    {
-      "id": "cardano",
-      "symbol": "ADA",
-      "rank": 17,
-      "observed_at": "2026-10-10T22:36:10.118Z",
-      "price_usd": 0.2517496246245364,
-      "change24h_pct": 4.43035,
-      "change7d_pct": 3.0432,
-      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
-      "future_7d_date": "2026-10-17",
-      "observed_followup_at": "2026-10-17T22:22:04.820Z",
-      "observed_followup_price_usd": 0.21846825324010397,
-      "followup_change_pct": -13.22,
-      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
-      "source_path": "data/history/2026-10-10.jsonl",
-      "followup_source_path": "data/history/2026-10-17.jsonl"
-    },
     {
       "id": "ethena",
       "symbol": "ENA",
