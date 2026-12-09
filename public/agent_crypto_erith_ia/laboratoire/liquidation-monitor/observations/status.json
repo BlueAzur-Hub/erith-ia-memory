@@ -20,49 +20,50 @@
   ],
   "this_run": [
     {
-      "coverage_ratio_within_run": 0.9983,
+      "coverage_ratio_within_run": 0.9985,
       "errors": [],
-      "finished_at_utc": "2026-12-08T20:41:59.766Z",
-      "observed_connection_ms": 359556,
+      "finished_at_utc": "2026-12-09T05:14:47.258Z",
+      "observed_connection_ms": 359567,
       "provider": "bybit",
       "reconnects": 0,
       "recorded_events": 0,
       "rejected_details": 0,
       "source_completeness": "bybit_per_instrument_reported_all",
-      "started_at_utc": "2026-12-08T20:35:59.606Z",
+      "started_at_utc": "2026-12-09T05:08:47.146Z",
       "status": "OBSERVED_PARTIAL_EXCHANGE_FEED",
-      "window_ms": 360160
+      "window_ms": 360112
     },
     {
-      "coverage_ratio_within_run": 0.9986,
+      "coverage_ratio_within_run": 0.9989,
       "errors": [],
-      "finished_at_utc": "2026-12-08T20:42:03.628Z",
-      "observed_connection_ms": 363491,
+      "finished_at_utc": "2026-12-09T05:14:51.197Z",
+      "observed_connection_ms": 363594,
       "provider": "binance",
       "reconnects": 0,
       "recorded_events": 0,
       "rejected_details": 0,
       "source_completeness": "underreported_by_provider",
-      "started_at_utc": "2026-12-08T20:35:59.624Z",
+      "started_at_utc": "2026-12-09T05:08:47.193Z",
       "status": "OBSERVED_PARTIAL_EXCHANGE_FEED",
       "window_ms": 364004
     },
     {
-      "coverage_ratio_within_run": 0.9981,
+      "coverage_ratio_within_run": 0.9988,
       "errors": [
+        "BAD_DETAIL:OKX_INVALID_NUMERIC_OR_TIMESTAMP",
         "BAD_RECORD:ValueError"
       ],
-      "finished_at_utc": "2026-12-08T20:41:59.816Z",
-      "observed_connection_ms": 359495,
+      "finished_at_utc": "2026-12-09T05:14:47.311Z",
+      "observed_connection_ms": 359697,
       "provider": "okx",
       "reconnects": 0,
       "recorded_events": 0,
-      "rejected_details": 0,
+      "rejected_details": 19,
       "source_completeness": "underreported_by_provider",
-      "started_at_utc": "2026-12-08T20:35:59.624Z",
+      "started_at_utc": "2026-12-09T05:08:47.193Z",
       "status": "OBSERVED_PARTIAL_EXCHANGE_FEED",
-      "window_ms": 360192
+      "window_ms": 360118
     }
   ],
-  "updated_at_utc": "2026-12-08T20:42:03.629Z"
+  "updated_at_utc": "2026-12-09T05:14:51.198Z"
 }
