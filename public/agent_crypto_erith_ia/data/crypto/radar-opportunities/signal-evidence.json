@@ -100,35 +100,35 @@
         }
       },
       "later_descriptive_validation": {
-        "signals_total": 72,
-        "followups_observed": 62,
+        "signals_total": 70,
+        "followups_observed": 60,
         "followups_missing": 10,
-        "distinct_signal_days": 36,
-        "distinct_assets": 22,
-        "mean_observed_gross_change_pct": -1.86086,
+        "distinct_signal_days": 35,
+        "distinct_assets": 21,
+        "mean_observed_gross_change_pct": -1.55956,
         "median_observed_gross_change_pct": -9.39512,
         "observed_positive": 11,
-        "observed_non_positive": 51,
+        "observed_non_positive": 49,
         "cost_sensitivity_descriptive_only": {
           "0.8": {
             "roundtrip_friction_pct_assumption": 0.8,
             "above_friction_on_observed": 8,
-            "below_or_equal_friction_on_observed": 54,
-            "mean_observed_gross_minus_assumed_friction_pct": -2.66086,
+            "below_or_equal_friction_on_observed": 52,
+            "mean_observed_gross_minus_assumed_friction_pct": -2.35956,
             "is_executable_okx_return": false
           },
           "1.2": {
             "roundtrip_friction_pct_assumption": 1.2,
             "above_friction_on_observed": 8,
-            "below_or_equal_friction_on_observed": 54,
-            "mean_observed_gross_minus_assumed_friction_pct": -3.06086,
+            "below_or_equal_friction_on_observed": 52,
+            "mean_observed_gross_minus_assumed_friction_pct": -2.75956,
             "is_executable_okx_return": false
           },
           "1.6": {
             "roundtrip_friction_pct_assumption": 1.6,
             "above_friction_on_observed": 8,
-            "below_or_equal_friction_on_observed": 54,
-            "mean_observed_gross_minus_assumed_friction_pct": -3.46086,
+            "below_or_equal_friction_on_observed": 52,
+            "mean_observed_gross_minus_assumed_friction_pct": -3.15956,
             "is_executable_okx_return": false
           }
         }
@@ -246,15 +246,15 @@
     }
   },
   "okx_context": {
-    "qualification_at_utc": "2026-12-09T05:00:30Z",
+    "qualification_at_utc": "2026-12-09T22:42:47Z",
     "radar_total": 20,
     "okx_pairs_observed": 6,
     "okx_native_spot_rules": 6,
     "okx_public_books": 6,
     "okx_native_daily_vault_overlap": 0,
     "okx_hurdle_journal_published": true,
-    "paper_cost_studies": 79,
-    "future_bid_followups": 149,
+    "paper_cost_studies": 82,
+    "future_bid_followups": 152,
     "quote": "USDT",
     "contract_identity_proven": false,
     "no_executable_returns_derived_from_usd": true
