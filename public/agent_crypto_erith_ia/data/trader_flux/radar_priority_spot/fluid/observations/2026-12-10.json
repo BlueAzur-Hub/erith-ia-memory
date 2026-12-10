@@ -1,0 +1,39 @@
+{
+  "schema": "erith.radar.priority-spot-paper.observations.v1",
+  "date_utc": "2026-12-10",
+  "coin_id": "instadapp",
+  "observations": [
+    {
+      "at_utc": "2026-12-10T08:58:07Z",
+      "coin_id": "instadapp",
+      "symbol": "FLUID",
+      "venue": "OKX",
+      "market": "FLUID-USDT",
+      "instrument_type": "SPOT",
+      "quote": "USDT",
+      "identity_status": "EXCHANGE_SPOT_SYMBOL_ONLY_CONTRACT_NOT_VERIFIED",
+      "candles": {
+        "last_closed_hour_utc": "2026-12-10T07:00:00Z",
+        "close_usdt": 1.0549,
+        "change_close_20h_pct": -1.32822,
+        "last_hour_volume_base": 825.239,
+        "last_hour_quote_volume_usdt": 878.6293331,
+        "median_prior_20h_volume_base": 304.54,
+        "last_21_bars_contiguous": true
+      },
+      "book": {
+        "best_bid_usdt": 1.0391,
+        "best_ask_usdt": 1.0409,
+        "spread_bps": 17.30769,
+        "book_timestamp_utc": "2026-12-10T08:58:07Z",
+        "book_age_seconds": 0,
+        "bid_top20_notional_usdt": 33041.6601,
+        "ask_top20_notional_usdt": 33888.9701
+      },
+      "source": "OKX public Spot",
+      "paper_only": true,
+      "orders_enabled": false,
+      "executed_order": false
+    }
+  ]
+}
