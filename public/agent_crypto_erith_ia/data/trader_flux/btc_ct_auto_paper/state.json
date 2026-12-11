@@ -15,28 +15,6 @@
   "events": [
     {
       "asset": "BTC",
-      "at": "2026-11-13T18:00:00Z",
-      "executed_order": false,
-      "instrument": "BTCUSDT",
-      "paper": true,
-      "quote": "USDT",
-      "reason": "Data gap: no reconstructed order or entry",
-      "type": "GAP_PAUSE",
-      "venue": "Binance Spot"
-    },
-    {
-      "asset": "CT",
-      "at": "2026-11-13T18:00:00Z",
-      "executed_order": false,
-      "instrument": "CT-USDT",
-      "paper": true,
-      "quote": "USDT",
-      "reason": "Data gap: no reconstructed order or entry",
-      "type": "GAP_PAUSE",
-      "venue": "OKX Spot"
-    },
-    {
-      "asset": "BTC",
       "at": "2026-11-13T23:00:00Z",
       "executed_order": false,
       "instrument": "BTCUSDT",
@@ -1655,6 +1633,28 @@
     {
       "asset": "CT",
       "at": "2026-12-11T03:00:00Z",
+      "executed_order": false,
+      "instrument": "CT-USDT",
+      "paper": true,
+      "quote": "USDT",
+      "reason": "Data gap: no reconstructed order or entry",
+      "type": "GAP_PAUSE",
+      "venue": "OKX Spot"
+    },
+    {
+      "asset": "BTC",
+      "at": "2026-12-11T21:00:00Z",
+      "executed_order": false,
+      "instrument": "BTCUSDT",
+      "paper": true,
+      "quote": "USDT",
+      "reason": "Data gap: no reconstructed order or entry",
+      "type": "GAP_PAUSE",
+      "venue": "Binance Spot"
+    },
+    {
+      "asset": "CT",
+      "at": "2026-12-11T21:00:00Z",
       "executed_order": false,
       "instrument": "CT-USDT",
       "paper": true,
@@ -1669,26 +1669,26 @@
       "closed": 0,
       "decision": "PAUSE",
       "error": null,
-      "last_hour": 1796958000000,
-      "last_price_usdt": 46755.6,
+      "last_hour": 1797022800000,
+      "last_price_usdt": 46523.07,
       "open": null,
       "pending": null,
       "pnl_usdt": 0.0,
       "reason": "Data gap: no reconstructed order or entry",
-      "source_time": "2026-12-11T03:00:00Z",
+      "source_time": "2026-12-11T21:00:00Z",
       "wins": 0
     },
     "CT": {
       "closed": 0,
       "decision": "PAUSE",
       "error": null,
-      "last_hour": 1796958000000,
-      "last_price_usdt": 0.13872,
+      "last_hour": 1797022800000,
+      "last_price_usdt": 0.14164,
       "open": null,
       "pending": null,
       "pnl_usdt": 0.0,
       "reason": "Data gap: no reconstructed order or entry",
-      "source_time": "2026-12-11T03:00:00Z",
+      "source_time": "2026-12-11T21:00:00Z",
       "wins": 0
     }
   },
