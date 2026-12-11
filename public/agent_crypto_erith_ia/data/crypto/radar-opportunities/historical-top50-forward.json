@@ -1,7 +1,7 @@
 {
   "schema": "erith.radar.top50-retrospective-review.v1",
   "record_kind": "retrospective_descriptive_check_not_paper_trades",
-  "latest_archive_day_utc": "2026-12-10",
+  "latest_archive_day_utc": "2026-12-11",
   "archive_days_scanned": 60,
   "selection_scope": "Top50 historical daily snapshots only; separate criteria from prospective Top1000",
   "selection_filters": {
@@ -1113,12 +1113,12 @@
       "change7d_pct": 150.78,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-11",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-11T07:38:53.716Z",
+      "observed_followup_price_usd": 3.7787040703082098,
+      "followup_change_pct": 32.41,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-04.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-11.jsonl"
     },
     {
       "id": "rain",
@@ -1186,6 +1186,23 @@
       "followup_change_pct": null,
       "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
       "source_path": "data/history/2026-12-10.jsonl",
+      "followup_source_path": null
+    },
+    {
+      "id": "bitway",
+      "symbol": "BTW",
+      "rank": 28,
+      "observed_at": "2026-12-11T07:38:53.716Z",
+      "price_usd": 3.7787040703082098,
+      "change24h_pct": 57.91128,
+      "change7d_pct": 62.3831,
+      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
+      "future_7d_date": "2026-12-18",
+      "observed_followup_at": null,
+      "observed_followup_price_usd": null,
+      "followup_change_pct": null,
+      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "source_path": "data/history/2026-12-11.jsonl",
       "followup_source_path": null
     }
   ]
