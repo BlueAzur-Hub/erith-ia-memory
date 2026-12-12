@@ -1549,6 +1549,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-12",
+      "date_utc": "2026-12-12",
+      "first_seen_at_utc": "2026-12-12T01:45:37.567Z",
+      "source_times_utc": [
+        "2026-12-12T01:34:17.588Z",
+        "2026-12-12T01:34:26.384Z"
+      ],
+      "universe_eligible": 324,
+      "policy_matches": 18,
+      "selected": [
+        {
+          "coin_id": "unibase",
+          "symbol": "UB",
+          "source_at_utc": "2026-12-12T01:34:17.588Z",
+          "rank": 129,
+          "price_usd": 0.09388206882633957
+        },
+        {
+          "coin_id": "sentient",
+          "symbol": "SENT",
+          "source_at_utc": "2026-12-12T01:34:17.588Z",
+          "rank": 151,
+          "price_usd": 0.025518736521629375
+        },
+        {
+          "coin_id": "soon-2",
+          "symbol": "SOON",
+          "source_at_utc": "2026-12-12T01:34:17.588Z",
+          "rank": 166,
+          "price_usd": 0.24013681848853397
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -3377,6 +3412,20 @@
       "file": "observations/2026-12-09T181317122Z--2026-12-09.json",
       "sha256": "6c6ba507913a53b79d6010f7fd1f21db48e042d22c25b3bf5016e8eecb5945d8",
       "recorded_at_utc": "2026-12-09T18:13:17.122Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
+    },
+    {
+      "cohort_id": "2026-12-09",
+      "file": "observations/2026-12-12T014537567Z--2026-12-09.json",
+      "sha256": "8cca4d0ad59a130cc4fb98209c1d28f48b1bfa142397cfaa375fb57bbf94ee16",
+      "recorded_at_utc": "2026-12-12T01:45:37.567Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-12",
+      "file": "observations/2026-12-12T014537567Z--2026-12-12.json",
+      "sha256": "70ff1bc47f36e6819ea44b4d0c32fac4bb26106f6676a52a0efd79e14ca8cb0f",
+      "recorded_at_utc": "2026-12-12T01:45:37.567Z",
       "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
