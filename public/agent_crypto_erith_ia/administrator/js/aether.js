@@ -168,8 +168,18 @@ function aetherNewsCanonicalEvent(event){
   const aetherVeilleNumber=value=>{const n=Number(value);return Number.isFinite(n)?n:0;};
   function aetherVeilleTimestamp(event){
     try{if(typeof newsFeedEventTimestamp==="function")return Number(newsFeedEventTimestamp(event)||0);}catch(_){}
-    const parsed=Date.parse(event?.event_time||event?.published_at||event?.updated_at||event?.last_seen_at||"");
+    const parsed=Date.parse(event?.event_time||event?.published_at||event?.updated_at||"");
     return Number.isFinite(parsed)?parsed:0;
+  }
+  function aetherVeilleAgeLabel(event){
+    const ts=aetherVeilleTimestamp(event);
+    if(!ts)return "Date source inconnue";
+    const hours=Math.max(0,(Date.now()-ts)/3600000);
+    if(hours<2)return "Immédiate · moins de 2 h";
+    if(hours<12)return "Fraîche · moins de 12 h";
+    if(hours<48)return "Récente · moins de 48 h";
+    if(hours<168)return "Cette semaine";
+    return "Ancienne · plus de 7 jours";
   }
   function aetherVeilleFreshnessWeight(event){
     const ts=aetherVeilleTimestamp(event);if(!ts)return 0;
@@ -770,7 +780,7 @@ function aetherNewsCanonicalEvent(event){
     const event=events[aetherVeilleState.index],impactLevel=String(event?.impact?.level||"Impact").toUpperCase(),impact=Math.round(aetherVeilleNumber(event?.impact?.score));
     const scope=aetherVeilleScope(event),evidence=Math.round(aetherVeilleNumber(event?.evidence?.score));
     const source=String(event?.source_name||event?.source_host||event?.source_class||"").replace(/^www\./,"").trim();
-    const freshness=String(event?.freshness?.label||"").trim();
+    const freshness=aetherVeilleAgeLabel(event);
     const headline=aetherNewsOperatorDisplay(event,"Actualité à qualifier");
     const family=aetherVeilleFamily(event);
     const familyLabel=aetherNewsFamilyShortFr(event);
