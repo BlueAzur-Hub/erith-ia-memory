@@ -6,8 +6,8 @@
   "provider_name": "Gold API + Yahoo Finance Futures + BCE",
   "bridge_required": false,
   "public_page_mode": "github_actions_archive_reader",
-  "last_attempt_at": "2026-12-13T13:20:52.259Z",
-  "last_success_at": "2026-12-13T13:20:52.259Z",
+  "last_attempt_at": "2026-12-14T06:24:28.582Z",
+  "last_success_at": "2026-12-14T06:24:28.582Z",
   "last_error": null,
   "assets_expected": 5,
   "assets_received": 5,
@@ -50,8 +50,8 @@
     "preserved": false,
     "file": "history/public_1y.json",
     "snapshots": 261,
-    "oldest_at": "2025-11-28T14:30:00.000Z",
-    "newest_at": "2026-12-11T05:00:00.000Z",
+    "oldest_at": "2025-12-01T05:00:00.000Z",
+    "newest_at": "2026-12-14T05:00:00.000Z",
     "series_points": {
       "gold": 261,
       "silver": 261,
@@ -67,14 +67,14 @@
     "file": "history/intraday_24h.json",
     "assets": 5,
     "series_points": {
-      "gold": 205,
-      "silver": 205,
-      "platinum": 205,
-      "palladium": 204,
-      "copper": 205
+      "gold": 67,
+      "silver": 67,
+      "platinum": 67,
+      "palladium": 50,
+      "copper": 67
     },
-    "oldest_at": "2026-12-11T05:00:00.000Z",
-    "newest_at": "2026-12-11T21:59:59.000Z",
+    "oldest_at": "2026-12-13T23:10:00.000Z",
+    "newest_at": "2026-12-14T06:14:36.000Z",
     "interval": "5m",
     "window_hours": 24,
     "source_id": "yahoo_finance"
@@ -84,9 +84,9 @@
     "complete_24h": true,
     "file": "history/spot_48h.json",
     "snapshots": 3,
-    "oldest_at": "2026-12-12T05:50:27.953Z",
-    "newest_at": "2026-12-13T13:20:52.259Z",
-    "span_hours": 31.506752,
+    "oldest_at": "2026-12-13T00:02:10.182Z",
+    "newest_at": "2026-12-14T06:24:28.582Z",
+    "span_hours": 30.371778,
     "retention_hours": 48,
     "minimum_complete_hours": 20,
     "source_id": "gold_api"
@@ -116,6 +116,6 @@
     "history_never_fabricated": true,
     "intraday_futures_and_current_spot_separated": true
   },
-  "updated_at": "2026-12-13T13:20:52.259Z",
+  "updated_at": "2026-12-14T06:24:28.582Z",
   "collector": "tools/collect_public_metals.py"
 }
