@@ -23380,13 +23380,27 @@ function newsDetectSectors(text) {
 
 function newsFreshness(eventTimeRaw) {
   const raw = String(eventTimeRaw || "").trim();
-  const date = raw ? new Date(raw) : new Date();
-  const valid = Number.isFinite(date.getTime());
-  const eventDate = valid ? date : new Date();
-  const ageMs = Math.max(0, Date.now() - eventDate.getTime());
+  const parsed = raw ? Date.parse(raw) : NaN;
+  if (!Number.isFinite(parsed)) {
+    return {
+      iso: null,
+      hours: null,
+      label: "Date source inconnue",
+      inferred: true,
+      source_time_valid: false
+    };
+  }
+  const eventDate = new Date(parsed);
+  const ageMs = Math.max(0, Date.now() - parsed);
   const hours = ageMs / 3600000;
-  const label = !raw ? "Heure d’analyse utilisée" : hours < 2 ? "Immédiate · moins de 2 h" : hours < 12 ? "Fraîche · moins de 12 h" : hours < 48 ? "Récente · moins de 48 h" : hours < 168 ? "Cette semaine" : "Ancienne · plus de 7 jours";
-  return { iso: eventDate.toISOString(), hours, label, inferred: !raw };
+  const label = hours < 2 ? "Immédiate · moins de 2 h" : hours < 12 ? "Fraîche · moins de 12 h" : hours < 48 ? "Récente · moins de 48 h" : hours < 168 ? "Cette semaine" : "Ancienne · plus de 7 jours";
+  return {
+    iso: eventDate.toISOString(),
+    hours,
+    label,
+    inferred: false,
+    source_time_valid: true
+  };
 }
 
 function newsImpact(event, text, assets, source) {
@@ -23421,17 +23435,28 @@ function newsAlreadyPriced(assets, freshness, impact) {
   const move24 = Number(coin.change24h);
   const move7 = Number(coin.change7d);
   if (!Number.isFinite(move24)) return { label: "24 h non disponible", detail: `${coin.symbol} · variation 24 h absente du snapshot courant.` };
-  if (freshness.hours < 2) return { label: "Publication récente", detail: `${coin.symbol} ${atlasDecisionPct(move24)} sur 24 h · ${freshness.label}.` };
-  if (freshness.hours <= 24 && Math.abs(move24) >= 2) return { label: "Mouvement 24 h marqué", detail: `${coin.symbol} ${atlasDecisionPct(move24)} sur 24 h · amplitude absolue ${Math.abs(move24).toFixed(2)} %.` };
-  if (freshness.hours > 24 && Number.isFinite(move7) && Math.abs(move7) >= 4) return { label: "Mouvement 7 j marqué", detail: `${coin.symbol} ${atlasDecisionPct(move7)} sur 7 j · amplitude absolue ${Math.abs(move7).toFixed(2)} %.` };
+  const freshnessHours = Number(freshness?.hours);
+  if (!Number.isFinite(freshnessHours)) {
+    return {
+      label: "Date source inconnue",
+      detail: `${coin.symbol} ${atlasDecisionPct(move24)} sur 24 h · publication non datée : réaction temporelle non qualifiée.`
+    };
+  }
+  if (freshnessHours < 2) return { label: "Publication récente", detail: `${coin.symbol} ${atlasDecisionPct(move24)} sur 24 h · ${freshness.label}.` };
+  if (freshnessHours <= 24 && Math.abs(move24) >= 2) return { label: "Mouvement 24 h marqué", detail: `${coin.symbol} ${atlasDecisionPct(move24)} sur 24 h · amplitude absolue ${Math.abs(move24).toFixed(2)} %.` };
+  if (freshnessHours > 24 && Number.isFinite(move7) && Math.abs(move7) >= 4) return { label: "Mouvement 7 j marqué", detail: `${coin.symbol} ${atlasDecisionPct(move7)} sur 7 j · amplitude absolue ${Math.abs(move7).toFixed(2)} %.` };
   return { label: "Mouvement observé", detail: `${coin.symbol} ${atlasDecisionPct(move24)} sur 24 h${Number.isFinite(move7)?` · ${atlasDecisionPct(move7)} sur 7 j`:""}.` };
 }
-
 function newsDecision(evidence, impact, manipulation, freshness) {
   let action = "Surveillance";
   let checks = "Comparer la source primaire, la date de publication et la réaction du marché.";
   let tone = "warn";
-  if (evidence.score < 45 || manipulation.score >= 70) {
+  const freshnessHours = Number(freshness?.hours);
+  if (!Number.isFinite(freshnessHours)) {
+    action = "Vérifier la date source";
+    checks = "Date de publication absente ou invalide : ne pas qualifier cette information comme récente.";
+    tone = "warn";
+  } else if (evidence.score < 45 || manipulation.score >= 70) {
     action = "Attendre une source primaire";
     checks = "Ne pas transmettre comme fait confirmé. Chercher un communiqué officiel ou deux sources concordantes.";
     tone = "danger";
@@ -23443,14 +23468,13 @@ function newsDecision(evidence, impact, manipulation, freshness) {
     action = "Surveillance renforcée";
     checks = "Comparer la réaction 24 h / 7 j, Risk Sentinel et la mémoire Atlas.";
     tone = "warn";
-  } else if (freshness.hours > 168) {
+  } else if (freshnessHours > 168) {
     action = "Archiver / contextualiser";
     checks = "Information ancienne : vérifier si le marché l’a déjà absorbée.";
     tone = "neutral";
   }
   return { action, checks, tone };
 }
-
 function readNewsEvents() {
   try {
     const value = JSON.parse(localStorage.getItem(NEWS_SENTINEL_STORAGE_KEY) || "[]");
@@ -23504,6 +23528,9 @@ function newsBuildAnalysis() {
     event_type: event.id,
     event_label: event.label,
     event_time: freshness.iso,
+    published_at: freshness.iso,
+    retrieved_at: now,
+    publication_time_status: freshness.source_time_valid ? "SOURCE_PROVIDED" : "UNKNOWN",
     first_seen_at: now,
     last_seen_at: now,
     freshness,
