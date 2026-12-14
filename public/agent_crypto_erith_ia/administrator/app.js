@@ -23435,7 +23435,7 @@ function newsAlreadyPriced(assets, freshness, impact) {
   const move24 = Number(coin.change24h);
   const move7 = Number(coin.change7d);
   if (!Number.isFinite(move24)) return { label: "24 h non disponible", detail: `${coin.symbol} · variation 24 h absente du snapshot courant.` };
-  const freshnessHours = Number(freshness?.hours);
+  const freshnessHours = freshness?.hours == null ? NaN : Number(freshness.hours);
   if (!Number.isFinite(freshnessHours)) {
     return {
       label: "Date source inconnue",
@@ -23451,7 +23451,7 @@ function newsDecision(evidence, impact, manipulation, freshness) {
   let action = "Surveillance";
   let checks = "Comparer la source primaire, la date de publication et la réaction du marché.";
   let tone = "warn";
-  const freshnessHours = Number(freshness?.hours);
+  const freshnessHours = freshness?.hours == null ? NaN : Number(freshness.hours);
   if (!Number.isFinite(freshnessHours)) {
     action = "Vérifier la date source";
     checks = "Date de publication absente ou invalide : ne pas qualifier cette information comme récente.";
