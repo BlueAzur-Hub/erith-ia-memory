@@ -1,6 +1,6 @@
 (()=>{
 "use strict";
-const BUILD="40.6.720";
+const BUILD="40.6.721";
 const frame=document.getElementById("traderInterfaceRuntime");
 const status=document.getElementById("traderBootstrapStatus");
 if(!frame)return;
@@ -70,7 +70,7 @@ function mount(){
   if(!doc.getElementById("traderOkxAccountScript")){
     const script=doc.createElement("script");
     script.id="traderOkxAccountScript";
-    script.src=new URL("../trader/trader-okx-account.js?feature=okx-position-fr-fix&v=40.6.720&rev=standalone-aether-20261130",doc.baseURI).href;
+    script.src=new URL("../trader/trader-okx-account.js?feature=okx-position-fr-fix&v=40.6.721&rev=standalone-aether-20261130",doc.baseURI).href;
     doc.head.appendChild(script);
   }
   if(!doc.getElementById("traderHistoricalPanelScript")){
