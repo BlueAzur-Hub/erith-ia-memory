@@ -673,6 +673,15 @@
       "cost_evaluable": 2,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-17|2026-12-17T15:02:45Z",
+      "qualified_at_utc": "2026-12-17T15:02:45Z",
+      "candidates": 20,
+      "okx_pairs": 8,
+      "cost_evaluable": 3,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -4781,6 +4790,25 @@
       "entry_investment_usdt": "99.997623054",
       "net_sellable_qty": "3624.0",
       "break_even_bid_rise_pct": 0.7873,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "conflux-token|2026-12-17",
+      "coin_id": "conflux-token",
+      "symbol": "CFX",
+      "pair": "CFX-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-17T15:03:01Z",
+      "entry_bid_usdt": "0.0324",
+      "entry_ask_usdt": "0.03244",
+      "entry_investment_usdt": "99.99999998533392",
+      "net_sellable_qty": "3073.384672",
+      "break_even_bid_rise_pct": 0.7263,
       "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
       "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
       "contract_identity_proven": false,
