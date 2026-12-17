@@ -1619,6 +1619,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-17",
+      "date_utc": "2026-12-17",
+      "first_seen_at_utc": "2026-12-17T06:20:31.983Z",
+      "source_times_utc": [
+        "2026-12-17T05:48:16.208Z",
+        "2026-12-17T06:00:37.373Z"
+      ],
+      "universe_eligible": 321,
+      "policy_matches": 20,
+      "selected": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "source_at_utc": "2026-12-17T05:48:16.208Z",
+          "rank": 51,
+          "price_usd": 0.10815134459725413
+        },
+        {
+          "coin_id": "numeraire",
+          "symbol": "NMR",
+          "source_at_utc": "2026-12-17T06:00:37.373Z",
+          "rank": 335,
+          "price_usd": 8.022644368094497
+        },
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "source_at_utc": "2026-12-17T05:48:16.208Z",
+          "rank": 67,
+          "price_usd": 0.0025375194655508386
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -3482,6 +3517,20 @@
       "file": "observations/2026-12-16T211909742Z--2026-12-16.json",
       "sha256": "99101432ca2572263784267b7930e513362f2b098af5849c0656065958d790d7",
       "recorded_at_utc": "2026-12-16T21:19:09.742Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
+    },
+    {
+      "cohort_id": "2026-12-16",
+      "file": "observations/2026-12-17T062031983Z--2026-12-16.json",
+      "sha256": "b682f94d9d6c7dda4817d190896bea102f23545980b0daab203dd5df810573e7",
+      "recorded_at_utc": "2026-12-17T06:20:31.983Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-17",
+      "file": "observations/2026-12-17T062031983Z--2026-12-17.json",
+      "sha256": "00ad2bbf36104a3c2369b6a6af3cbf257c89ed2e2ddd13592b5a1741aec8fdf5",
+      "recorded_at_utc": "2026-12-17T06:20:31.983Z",
       "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
