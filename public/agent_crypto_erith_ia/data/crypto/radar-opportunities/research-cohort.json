@@ -1,6 +1,6 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-12-17T19:13:00Z",
+  "source_qualification_at_utc": "2026-12-17T23:48:39Z",
   "source_observation_date_utc": "2026-12-17",
   "forward_archive_dates_utc": [
     "2026-10-16",
@@ -76,32 +76,6 @@
   "note": "Recherche, pas classement d'achat. Prix/volume agrégés en USD, Spot en USDT; données datées. Identité de contrat non certifiée. Pas de rendement inventé.",
   "candidates": [
     {
-      "coin_id": "collector-crypt",
-      "symbol": "CARDS",
-      "name": "Collector Crypt",
-      "group": "primary_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 186,
-      "change24h_pct_at_snapshot": 10.10216,
-      "change7d_pct_at_snapshot": 8.6602,
-      "volume24h_aggregate_usd": 4568441,
-      "spot": {
-        "venue": "OKX",
-        "pair": "CARDS-USDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 6.6291,
-        "roundtrip_cost_pct_assumed": 0.31411
-      },
-      "detections_archived": 6,
-      "j1_observed": 5,
-      "j7_observed": 5,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
       "coin_id": "conflux-token",
       "symbol": "CFX",
       "name": "Conflux",
@@ -115,8 +89,8 @@
         "venue": "Binance",
         "pair": "CFXUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 12.07729,
-        "roundtrip_cost_pct_assumed": 0.32036
+        "spread_bps_at_snapshot": 6.13497,
+        "roundtrip_cost_pct_assumed": 0.26111
       },
       "detections_archived": 4,
       "j1_observed": 2,
@@ -142,12 +116,39 @@
         "venue": "Binance",
         "pair": "FFUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 11.07542,
-        "roundtrip_cost_pct_assumed": 0.31037
+        "spread_bps_at_snapshot": 8.8476,
+        "roundtrip_cost_pct_assumed": 0.28816
       },
       "detections_archived": 3,
       "j1_observed": 0,
       "j7_observed": 1,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "genius-3",
+      "symbol": "GENIUS",
+      "name": "Genius",
+      "group": "primary_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 247,
+      "change24h_pct_at_snapshot": 6.5499,
+      "change7d_pct_at_snapshot": -8.0249,
+      "volume24h_aggregate_usd": 6412404,
+      "spot": {
+        "venue": "Binance",
+        "pair": "GENIUSUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 17.60873,
+        "roundtrip_cost_pct_assumed": 0.37548
+      },
+      "detections_archived": 1,
+      "j1_observed": 0,
+      "j7_observed": 0,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
@@ -169,8 +170,8 @@
         "venue": "Binance",
         "pair": "INITUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 5.0418,
-        "roundtrip_cost_pct_assumed": 0.25912
+        "spread_bps_at_snapshot": 2.90065,
+        "roundtrip_cost_pct_assumed": 0.24868
       },
       "detections_archived": 10,
       "j1_observed": 9,
@@ -196,8 +197,8 @@
         "venue": "Binance",
         "pair": "NBISBUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 3.87484,
-        "roundtrip_cost_pct_assumed": 0.23856
+        "spread_bps_at_snapshot": 2.03832,
+        "roundtrip_cost_pct_assumed": 0.22024
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -223,8 +224,8 @@
         "venue": "Bitget",
         "pair": "OUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 12.18582,
-        "roundtrip_cost_pct_assumed": 0.336
+        "spread_bps_at_snapshot": 9.37335,
+        "roundtrip_cost_pct_assumed": 0.29686
       },
       "detections_archived": 12,
       "j1_observed": 10,
@@ -249,8 +250,8 @@
         "venue": "Binance",
         "pair": "REDUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 12.70164,
-        "roundtrip_cost_pct_assumed": 0.33659
+        "spread_bps_at_snapshot": 9.05504,
+        "roundtrip_cost_pct_assumed": 0.34049
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -276,8 +277,8 @@
         "venue": "Binance",
         "pair": "SOXLBUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 2.27195,
-        "roundtrip_cost_pct_assumed": 0.22257
+        "spread_bps_at_snapshot": 2.42219,
+        "roundtrip_cost_pct_assumed": 0.22407
       },
       "detections_archived": 17,
       "j1_observed": 16,
@@ -303,8 +304,8 @@
         "venue": "Binance",
         "pair": "SENTUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 10.65152,
-        "roundtrip_cost_pct_assumed": 0.30993
+        "spread_bps_at_snapshot": 10.9549,
+        "roundtrip_cost_pct_assumed": 0.31343
       },
       "detections_archived": 8,
       "j1_observed": 6,
@@ -330,8 +331,8 @@
         "venue": "OKX",
         "pair": "VVV-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.63942,
-        "roundtrip_cost_pct_assumed": 0.27611
+        "spread_bps_at_snapshot": 3.82482,
+        "roundtrip_cost_pct_assumed": 0.25119
       },
       "detections_archived": 4,
       "j1_observed": 3,
@@ -343,28 +344,27 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "genius-3",
-      "symbol": "GENIUS",
-      "name": "Genius",
+      "coin_id": "collector-crypt",
+      "symbol": "CARDS",
+      "name": "Collector Crypt",
       "group": "additional_spot_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 247,
-      "change24h_pct_at_snapshot": 6.5499,
-      "change7d_pct_at_snapshot": -8.0249,
-      "volume24h_aggregate_usd": 6412404,
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 186,
+      "change24h_pct_at_snapshot": 10.10216,
+      "change7d_pct_at_snapshot": 8.6602,
+      "volume24h_aggregate_usd": 4568441,
       "spot": {
-        "venue": "Binance",
-        "pair": "GENIUSUSDT",
+        "venue": "OKX",
+        "pair": "CARDS-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.79786,
-        "roundtrip_cost_pct_assumed": 0.33751
+        "spread_bps_at_snapshot": 33.7952,
+        "roundtrip_cost_pct_assumed": 0.5478
       },
-      "detections_archived": 1,
-      "j1_observed": 0,
-      "j7_observed": 0,
+      "detections_archived": 6,
+      "j1_observed": 5,
+      "j7_observed": 5,
       "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
+        "token_contract_not_verified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -383,8 +383,8 @@
         "venue": "OKX",
         "pair": "FLUID-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 15.58275,
-        "roundtrip_cost_pct_assumed": 0.59383
+        "spread_bps_at_snapshot": 16.11298,
+        "roundtrip_cost_pct_assumed": 0.5557
       },
       "detections_archived": 4,
       "j1_observed": 3,
@@ -409,8 +409,8 @@
         "venue": "Binance",
         "pair": "ZROUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 29.28258,
-        "roundtrip_cost_pct_assumed": 0.49171
+        "spread_bps_at_snapshot": 30.76923,
+        "roundtrip_cost_pct_assumed": 0.50651
       },
       "detections_archived": 7,
       "j1_observed": 5,
@@ -436,8 +436,8 @@
         "venue": "Binance",
         "pair": "BARDUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 25.80645,
-        "roundtrip_cost_pct_assumed": 0.45712
+        "spread_bps_at_snapshot": 26.07562,
+        "roundtrip_cost_pct_assumed": 0.4598
       },
       "detections_archived": 6,
       "j1_observed": 4,
@@ -463,8 +463,8 @@
         "venue": "Binance",
         "pair": "PEPEUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 25.60819,
-        "roundtrip_cost_pct_assumed": 0.45514
+        "spread_bps_at_snapshot": 26.56042,
+        "roundtrip_cost_pct_assumed": 0.46462
       },
       "detections_archived": 5,
       "j1_observed": 4,
@@ -490,8 +490,8 @@
         "venue": "Binance",
         "pair": "VTHOUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 54.20054,
-        "roundtrip_cost_pct_assumed": 0.73936
+        "spread_bps_at_snapshot": 55.24862,
+        "roundtrip_cost_pct_assumed": 0.74976
       },
       "detections_archived": 2,
       "j1_observed": 1,
