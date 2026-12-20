@@ -1,8 +1,8 @@
 {
   "schema": "agent_crypto_metals_snapshot_v1",
   "version": "2.3.0",
-  "snapshot_id": "github-actions-public-metals-2026-12-20T20-00-47-051Z",
-  "saved_at": "2026-12-20T20:00:47.051Z",
+  "snapshot_id": "github-actions-public-metals-2026-12-20T23-30-01-568Z",
+  "saved_at": "2026-12-20T23:30:01.568Z",
   "source_mode": "github_actions_public_archive",
   "provider_id": "gold_api",
   "provider_name": "Gold API",
@@ -15,7 +15,8 @@
   ],
   "assets_count": 5,
   "quote_currencies": [
-    "USD"
+    "USD",
+    "EUR"
   ],
   "quotes": [
     {
@@ -31,20 +32,22 @@
       "unit": "troy_ounce",
       "unit_label_fr": "USD / once troy",
       "unit_basis": "market_symbol_convention",
-      "price": 3657.75,
+      "price": 3667.590088,
       "bid": null,
       "ask": null,
       "change": null,
       "change_percent": null,
-      "source_time": "2026-12-20T20:00:32.000Z",
-      "received_at": "2026-12-20T20:00:47.051Z",
+      "source_time": "2026-12-20T23:29:32.000Z",
+      "received_at": "2026-12-20T23:30:01.568Z",
       "data_state": "data_current",
       "delay_seconds": null,
       "licence_state": "public_terms",
       "provenance_note": "Cotation indicative publique Gold API XAU, unité qualifiée USD / once troy, collectée automatiquement sans clé fournisseur.",
-      "price_eur": null,
-      "fx_source_id": null,
-      "fx_source_date": null
+      "price_eur": 3426.373400597907,
+      "fx_source_id": "ecb",
+      "fx_source_name": "Banque centrale européenne",
+      "fx_source_date": "2026-12-18",
+      "fx_eur_per_usd": 0.9342301943198804
     },
     {
       "asset_id": "silver",
@@ -59,20 +62,22 @@
       "unit": "troy_ounce",
       "unit_label_fr": "USD / once troy",
       "unit_basis": "market_symbol_convention",
-      "price": 42.906502,
+      "price": 43.318501,
       "bid": null,
       "ask": null,
       "change": null,
       "change_percent": null,
-      "source_time": "2026-12-20T20:00:31.000Z",
-      "received_at": "2026-12-20T20:00:47.051Z",
+      "source_time": "2026-12-20T23:29:31.000Z",
+      "received_at": "2026-12-20T23:30:01.568Z",
       "data_state": "data_current",
       "delay_seconds": null,
       "licence_state": "public_terms",
       "provenance_note": "Cotation indicative publique Gold API XAG, unité qualifiée USD / once troy, collectée automatiquement sans clé fournisseur.",
-      "price_eur": null,
-      "fx_source_id": null,
-      "fx_source_date": null
+      "price_eur": 40.46945160687593,
+      "fx_source_id": "ecb",
+      "fx_source_name": "Banque centrale européenne",
+      "fx_source_date": "2026-12-18",
+      "fx_eur_per_usd": 0.9342301943198804
     },
     {
       "asset_id": "platinum",
@@ -87,20 +92,22 @@
       "unit": "troy_ounce",
       "unit_label_fr": "USD / once troy",
       "unit_basis": "market_symbol_convention",
-      "price": 1326.349976,
+      "price": 1338.780029,
       "bid": null,
       "ask": null,
       "change": null,
       "change_percent": null,
-      "source_time": "2026-12-20T20:00:35.000Z",
-      "received_at": "2026-12-20T20:00:47.051Z",
+      "source_time": "2026-12-20T23:29:35.000Z",
+      "received_at": "2026-12-20T23:30:01.568Z",
       "data_state": "data_current",
       "delay_seconds": null,
       "licence_state": "public_terms",
       "provenance_note": "Cotation indicative publique Gold API XPT, unité qualifiée USD / once troy, collectée automatiquement sans clé fournisseur.",
-      "price_eur": null,
-      "fx_source_id": null,
-      "fx_source_date": null
+      "price_eur": 1250.7287266442452,
+      "fx_source_id": "ecb",
+      "fx_source_name": "Banque centrale européenne",
+      "fx_source_date": "2026-12-18",
+      "fx_eur_per_usd": 0.9342301943198804
     },
     {
       "asset_id": "palladium",
@@ -115,20 +122,22 @@
       "unit": "troy_ounce",
       "unit_label_fr": "USD / once troy",
       "unit_basis": "market_symbol_convention",
-      "price": 924.5,
+      "price": 938.25,
       "bid": null,
       "ask": null,
       "change": null,
       "change_percent": null,
-      "source_time": "2026-12-20T20:00:34.000Z",
-      "received_at": "2026-12-20T20:00:47.051Z",
+      "source_time": "2026-12-20T23:29:34.000Z",
+      "received_at": "2026-12-20T23:30:01.568Z",
       "data_state": "data_current",
       "delay_seconds": null,
       "licence_state": "public_terms",
       "provenance_note": "Cotation indicative publique Gold API XPD, unité qualifiée USD / once troy, collectée automatiquement sans clé fournisseur.",
-      "price_eur": null,
-      "fx_source_id": null,
-      "fx_source_date": null
+      "price_eur": 876.5414798206278,
+      "fx_source_id": "ecb",
+      "fx_source_name": "Banque centrale européenne",
+      "fx_source_date": "2026-12-18",
+      "fx_eur_per_usd": 0.9342301943198804
     },
     {
       "asset_id": "copper",
@@ -148,15 +157,17 @@
       "ask": null,
       "change": null,
       "change_percent": null,
-      "source_time": "2026-12-20T20:00:34.000Z",
-      "received_at": "2026-12-20T20:00:47.051Z",
+      "source_time": "2026-12-20T23:29:34.000Z",
+      "received_at": "2026-12-20T23:30:01.568Z",
       "data_state": "data_current",
       "delay_seconds": null,
       "licence_state": "public_terms",
       "provenance_note": "Cotation indicative publique Gold API HG, unité qualifiée USD / livre, collectée automatiquement sans clé fournisseur.",
-      "price_eur": null,
-      "fx_source_id": null,
-      "fx_source_date": null
+      "price_eur": 4.994573056801196,
+      "fx_source_id": "ecb",
+      "fx_source_name": "Banque centrale européenne",
+      "fx_source_date": "2026-12-18",
+      "fx_eur_per_usd": 0.9342301943198804
     }
   ],
   "state": "ready",
@@ -174,5 +185,5 @@
     "secret_fields_forbidden": true,
     "spot_and_futures_series_separated": true
   },
-  "fingerprint": "sha256:ac73c84757533eca0b8fa243f020607677525b392f57ce8f272612f00b91e950"
+  "fingerprint": "sha256:66fc943a388e3c7d8be98ad8c7441e6bb6ad37c52c862252ad8e62d2f431d572"
 }
