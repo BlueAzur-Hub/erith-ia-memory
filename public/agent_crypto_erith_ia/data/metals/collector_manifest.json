@@ -1,9 +1,9 @@
 {
   "schema": "agent_crypto_public_metals_collection_manifest_v1",
   "version": "2.3.0",
-  "generated_at": "2026-12-20T14:29:44.579Z",
+  "generated_at": "2026-12-20T20:00:47.051Z",
   "build_target": "28.2.67",
-  "state": "ready",
+  "state": "partial",
   "assets": [
     "XAU",
     "XAG",
@@ -14,8 +14,10 @@
   "current_provider": "gold_api",
   "history_provider": "yahoo_finance",
   "fx_provider": "ecb",
-  "status": "ready",
-  "errors": [],
+  "status": "partial",
+  "errors": [
+    "BCE USD/EUR: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Max retries exceeded with url: /service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=10&format=csvdata (Caused by ResponseError('too many 503 error responses'))"
+  ],
   "files": {
     "latest": "data/metals/latest.json",
     "status": "data/metals/status.json",
@@ -48,5 +50,5 @@
     "spot_history_retention_hours": 48,
     "last_valid_data_preserved_on_failure": true
   },
-  "fingerprint": "sha256:e882852cfa1ed5723c8db6ec9b4242b4b13037657f4d11ad773acb8b88778224"
+  "fingerprint": "sha256:99cb582e5d57b977bda36128f9fdc63ad6bb567eb406ef2dc35970b46e153586"
 }

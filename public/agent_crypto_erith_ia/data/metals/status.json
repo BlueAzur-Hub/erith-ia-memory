@@ -1,14 +1,14 @@
 {
   "schema": "agent_crypto_metals_collector_status_v1",
   "version": "2.3.0",
-  "status": "ready",
+  "status": "partial",
   "provider_id": "public_metals_multi_source",
   "provider_name": "Gold API + Yahoo Finance Futures + BCE",
   "bridge_required": false,
   "public_page_mode": "github_actions_archive_reader",
-  "last_attempt_at": "2026-12-20T14:29:44.579Z",
-  "last_success_at": "2026-12-20T14:29:44.579Z",
-  "last_error": null,
+  "last_attempt_at": "2026-12-20T20:00:47.051Z",
+  "last_success_at": "2026-12-20T20:00:47.051Z",
+  "last_error": "BCE USD/EUR: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Max retries exceeded with url: /service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=10&format=csvdata (Caused by ResponseError('too many 503 error responses'))",
   "assets_expected": 5,
   "assets_received": 5,
   "current": {
@@ -42,7 +42,7 @@
       "id": "ecb",
       "role": "usd_eur_reference_rate",
       "authentication": "none",
-      "state": "ready"
+      "state": "unavailable"
     }
   ],
   "history": {
@@ -84,9 +84,9 @@
     "complete_24h": true,
     "file": "history/spot_48h.json",
     "snapshots": 8,
-    "oldest_at": "2026-12-18T15:00:10.435Z",
-    "newest_at": "2026-12-20T14:29:44.579Z",
-    "span_hours": 47.492818,
+    "oldest_at": "2026-12-18T20:30:31.707Z",
+    "newest_at": "2026-12-20T20:00:47.051Z",
+    "span_hours": 47.504262,
     "retention_hours": 48,
     "minimum_complete_hours": 20,
     "source_id": "gold_api"
@@ -116,6 +116,6 @@
     "history_never_fabricated": true,
     "intraday_futures_and_current_spot_separated": true
   },
-  "updated_at": "2026-12-20T14:29:44.579Z",
+  "updated_at": "2026-12-20T20:00:47.051Z",
   "collector": "tools/collect_public_metals.py"
 }
