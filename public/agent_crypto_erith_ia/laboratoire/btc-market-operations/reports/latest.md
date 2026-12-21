@@ -1,20 +1,20 @@
-# Seven Heaven — suivi public BTC : 2026-12-21T10:57:47Z
+# Seven Heaven — suivi public BTC : 2026-12-21T20:21:20Z
 
 **Statut : DEGRADED_OR_UNVERIFIED** — lecture seule, couverture partielle documentée, aucune exécution réelle.
 
-Fenêtre UTC : 2026-12-20T10:57:47Z au 2026-12-21T10:57:47Z.
+Fenêtre UTC : 2026-12-20T20:21:20Z au 2026-12-21T20:21:20Z.
 
 ## Santé et provenance
 
-- **OKX Spot BTC-USDC 1H** : 23 bougies clôturées dans cette fenêtre ; dernière bougie 2026-12-21T09:00:00Z ; source fraîche : OUI.
-- **Liquidations dérivées** : 207 messages observés dans les archives ; 15 fenêtres de connexion par fournisseur (les périodes sans connexion sont inconnues, **pas des liquidations nulles**).
-- **Actualités de l'Interface** : 0 événements BTC ; relevé source 2026-12-18T19:19:09.312683+00:00.
+- **OKX Spot BTC-USDC 1H** : 23 bougies clôturées dans cette fenêtre ; dernière bougie 2026-12-21T19:00:00Z ; source fraîche : OUI.
+- **Liquidations dérivées** : 199 messages observés dans les archives ; 12 fenêtres de connexion par fournisseur (les périodes sans connexion sont inconnues, **pas des liquidations nulles**).
+- **Actualités de l'Interface** : 10 événements BTC ; relevé source 2026-12-21T18:15:14.755303+00:00.
 
 | Source dérivés | Messages observés | Fenêtres de connexion |
 |---|---:|---:|
-| bybit | 122 | 5 |
-| binance | 57 | 5 |
-| okx | 28 | 5 |
+| bybit | 121 | 4 |
+| binance | 50 | 4 |
+| okx | 28 | 4 |
 
 ## Interprétation autorisée
 
@@ -26,23 +26,23 @@ Les montants OKX en contrats ne sont pas convertis en USDT sans multiplicateur v
 
 | UTC | Ouverture (USDC) | Clôture (USDC) | Volume Spot BTC | Messages de liquidations observés | Couverture |
 |---|---:|---:|---:|---:|---|
-| 2026-12-20T22:00:00Z | 46370.6 | 45952.6 | 41.17858973 | 189 | SAMPLED_WITH_GAPS |
-| 2026-12-20T23:00:00Z | 45949.9 | 46416.2 | 27.43983166 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-21T00:00:00Z | 46405.3 | 45960.1 | 17.40699733 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-21T01:00:00Z | 45965.7 | 46078.6 | 10.74881575 | 1 | SAMPLED_WITH_GAPS |
-| 2026-12-21T02:00:00Z | 46065.7 | 45607.4 | 28.57918287 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-21T03:00:00Z | 45612 | 45559.3 | 6.47089006 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-21T04:00:00Z | 45547.7 | 45633.6 | 9.50472894 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-21T05:00:00Z | 45654.7 | 45743.4 | 19.01478746 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-21T06:00:00Z | 45742.7 | 45847.3 | 23.8499124 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-21T07:00:00Z | 45831.2 | 45949.8 | 14.58970599 | 0 | SAMPLED_WITH_GAPS |
 | 2026-12-21T08:00:00Z | 45949.8 | 45272 | 63.14979617 | 9 | SAMPLED_WITH_GAPS |
 | 2026-12-21T09:00:00Z | 45289.1 | 45312.3 | 21.49016396 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-21T10:00:00Z | 45310.8 | 45097.6 | 38.32587918 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-21T11:00:00Z | 45092.1 | 45126.6 | 36.44979989 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-21T12:00:00Z | 45128.3 | 45018.6 | 10.98765629 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-21T13:00:00Z | 45039.5 | 45137.3 | 16.77479683 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-21T14:00:00Z | 45133.8 | 45022.7 | 173.50277591 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-21T15:00:00Z | 45032.9 | 45144.9 | 57.08937251 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-21T16:00:00Z | 45149 | 45200.3 | 55.38322814 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-21T17:00:00Z | 45203.1 | 44832.4 | 27.83625122 | 0 | SAMPLED_WITH_GAPS |
+| 2026-12-21T18:00:00Z | 44831.4 | 44798.4 | 18.74715742 | 0 | SAMPLED_WITH_GAPS |
+| 2026-12-21T19:00:00Z | 44795.5 | 44776.1 | 29.33653554 | 0 | NO_DOCUMENTED_OBSERVATION |
 
 ## Étude de stratégie — structure EMA 5/13/34 (observation, pas backtest)
 
-- Source : OKX Spot BTC-USDC 1H ; 71 bougies consécutives du 2026-12-18T11:00:00Z au 2026-12-21T09:00:00Z.
-- Dernière clôture : 45312.3 USDC/BTC ; EMA 5 : 45540.29 ; EMA 13 : 45813.7 ; EMA 34 : 46136.46 USDC.
+- Source : OKX Spot BTC-USDC 1H ; 71 bougies consécutives du 2026-12-18T21:00:00Z au 2026-12-21T19:00:00Z.
+- Dernière clôture : 44776.1 USDC/BTC ; EMA 5 : 44902.3 ; EMA 13 : 45148.05 ; EMA 34 : 45665.75 USDC.
 - Structure horaire observée : **ALIGNEMENT_BAISSIER_HORAIRE**.
 - **Stratégie Swing Trading NON validée** : cet échantillon horaire ne démontre ni rentabilité, ni règles de sortie, ni tenue sur plusieurs jours. Aucun conseil d'achat ou de vente.
 
