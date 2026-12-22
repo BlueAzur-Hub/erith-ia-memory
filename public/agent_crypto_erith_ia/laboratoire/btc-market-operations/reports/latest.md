@@ -1,20 +1,20 @@
-# Seven Heaven — suivi public BTC : 2026-12-22T17:01:09Z
+# Seven Heaven — suivi public BTC : 2026-12-22T22:14:46Z
 
 **Statut : OPERATIONAL_PARTIAL_COVERAGE** — lecture seule, couverture partielle documentée, aucune exécution réelle.
 
-Fenêtre UTC : 2026-12-21T17:01:09Z au 2026-12-22T17:01:09Z.
+Fenêtre UTC : 2026-12-21T22:14:46Z au 2026-12-22T22:14:46Z.
 
 ## Santé et provenance
 
-- **OKX Spot BTC-USDC 1H** : 23 bougies clôturées dans cette fenêtre ; dernière bougie 2026-12-22T16:00:00Z ; source fraîche : OUI.
-- **Liquidations dérivées** : 14 messages observés dans les archives ; 12 fenêtres de connexion par fournisseur (les périodes sans connexion sont inconnues, **pas des liquidations nulles**).
-- **Actualités de l'Interface** : 11 événements BTC ; relevé source 2026-12-22T16:13:54.157291+00:00.
+- **OKX Spot BTC-USDC 1H** : 23 bougies clôturées dans cette fenêtre ; dernière bougie 2026-12-22T21:00:00Z ; source fraîche : OUI.
+- **Liquidations dérivées** : 81 messages observés dans les archives ; 12 fenêtres de connexion par fournisseur (les périodes sans connexion sont inconnues, **pas des liquidations nulles**).
+- **Actualités de l'Interface** : 13 événements BTC ; relevé source 2026-12-22T21:42:45.303368+00:00.
 
 | Source dérivés | Messages observés | Fenêtres de connexion |
 |---|---:|---:|
-| bybit | 5 | 4 |
-| binance | 5 | 4 |
-| okx | 4 | 4 |
+| bybit | 36 | 4 |
+| binance | 25 | 4 |
+| okx | 20 | 4 |
 
 ## Interprétation autorisée
 
@@ -26,11 +26,6 @@ Les montants OKX en contrats ne sont pas convertis en USDT sans multiplicateur v
 
 | UTC | Ouverture (USDC) | Clôture (USDC) | Volume Spot BTC | Messages de liquidations observés | Couverture |
 |---|---:|---:|---:|---:|---|
-| 2026-12-22T05:00:00Z | 45581.2 | 44750.1 | 39.72934021 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-22T06:00:00Z | 44754.1 | 44816.6 | 16.9635534 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-22T07:00:00Z | 44815.4 | 44921.3 | 13.69159659 | 2 | SAMPLED_WITH_GAPS |
-| 2026-12-22T08:00:00Z | 44916.3 | 45493.7 | 83.99840337 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-22T09:00:00Z | 45500.9 | 45329.9 | 28.52560483 | 0 | NO_DOCUMENTED_OBSERVATION |
 | 2026-12-22T10:00:00Z | 45345 | 45571 | 36.36808042 | 0 | NO_DOCUMENTED_OBSERVATION |
 | 2026-12-22T11:00:00Z | 45569.3 | 45228.5 | 20.84456372 | 0 | NO_DOCUMENTED_OBSERVATION |
 | 2026-12-22T12:00:00Z | 45236.2 | 45191.6 | 28.05412173 | 0 | NO_DOCUMENTED_OBSERVATION |
@@ -38,12 +33,17 @@ Les montants OKX en contrats ne sont pas convertis en USDT sans multiplicateur v
 | 2026-12-22T14:00:00Z | 45113 | 45449.8 | 79.63009041 | 0 | NO_DOCUMENTED_OBSERVATION |
 | 2026-12-22T15:00:00Z | 45450.5 | 45527.9 | 20.34139143 | 11 | SAMPLED_WITH_GAPS |
 | 2026-12-22T16:00:00Z | 45529.7 | 45332 | 11.71132392 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-22T17:00:00Z | 45328.8 | 45008.6 | 36.85650721 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-22T18:00:00Z | 45023.3 | 45259.7 | 15.79345553 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-22T19:00:00Z | 45268 | 45412.9 | 16.01583185 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-22T20:00:00Z | 45410.5 | 47010.6 | 309.17592887 | 67 | SAMPLED_WITH_GAPS |
+| 2026-12-22T21:00:00Z | 47012.4 | 47992.4 | 441.26759831 | 0 | NO_DOCUMENTED_OBSERVATION |
 
 ## Étude de stratégie — structure EMA 5/13/34 (observation, pas backtest)
 
-- Source : OKX Spot BTC-USDC 1H ; 71 bougies consécutives du 2026-12-19T18:00:00Z au 2026-12-22T16:00:00Z.
-- Dernière clôture : 45332.0 USDC/BTC ; EMA 5 : 45358.46 ; EMA 13 : 45292.93 ; EMA 34 : 45378.37 USDC.
-- Structure horaire observée : **STRUCTURE_HORAIRE_MIXTE**.
+- Source : OKX Spot BTC-USDC 1H ; 71 bougies consécutives du 2026-12-19T23:00:00Z au 2026-12-22T21:00:00Z.
+- Dernière clôture : 47992.4 USDC/BTC ; EMA 5 : 46578.86 ; EMA 13 : 45876.57 ; EMA 34 : 45598.04 USDC.
+- Structure horaire observée : **ALIGNEMENT_HAUSSIER_HORAIRE**.
 - **Stratégie Swing Trading NON validée** : cet échantillon horaire ne démontre ni rentabilité, ni règles de sortie, ni tenue sur plusieurs jours. Aucun conseil d'achat ou de vente.
 
 ## Restrictions
