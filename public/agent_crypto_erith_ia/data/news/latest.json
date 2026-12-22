@@ -1,7 +1,7 @@
 {
   "schema": "atlas_news_sentinel_world_to_market_v1",
   "version": "V1.1-alpha.26.47.6",
-  "generated_at": "2026-12-22T08:00:07.505501+00:00",
+  "generated_at": "2026-12-22T16:13:54.157291+00:00",
   "status": "ok",
   "observation_only": true,
   "archive_only": true,
@@ -11,28 +11,28 @@
   "causal_claim": false,
   "message": "Flux mondial et crypto filtré par pertinence marché. Aucun conseil financier, aucun ordre automatique.",
   "summary": {
-    "events_24h": 22,
-    "operator_eligible_24h": 22,
+    "events_24h": 26,
+    "operator_eligible_24h": 26,
     "context_only_24h": 0,
-    "critical_24h": 12,
-    "strong_24h": 3,
+    "critical_24h": 16,
+    "strong_24h": 4,
     "sources_ok": 16,
     "sources_total": 16,
     "sources_failed": 0,
-    "lead_event_id": "feed_e30670a8adbad42a",
+    "lead_event_id": "feed_21b4266fa2d94660",
     "decision": "Surveillance renforcée",
     "driver_coverage": {
       "macro_liquidity": {
-        "events_72h": 5,
+        "events_72h": 6,
         "distinct_sources": 3
       },
       "institutional_flows": {
-        "events_72h": 3,
+        "events_72h": 4,
         "distinct_sources": 2
       },
       "regulation": {
-        "events_72h": 6,
-        "distinct_sources": 4
+        "events_72h": 8,
+        "distinct_sources": 5
       },
       "leverage": {
         "events_72h": 0,
@@ -45,8 +45,8 @@
       "build": "40.6.418",
       "schema": "atlas_news_event_core_v1",
       "unique_events": 120,
-      "articles": 129,
-      "clustered_articles": 9,
+      "articles": 127,
+      "clustered_articles": 7,
       "contract": "one real event = one operator story; articles = confirmations"
     }
   },
@@ -58,8 +58,8 @@
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
       "fetched_count": 50,
-      "qualified_count": 6,
-      "latency_ms": 186,
+      "qualified_count": 7,
+      "latency_ms": 261,
       "error": null
     },
     {
@@ -68,9 +68,9 @@
       "group": "world",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "fetched_count": 38,
+      "fetched_count": 28,
       "qualified_count": 1,
-      "latency_ms": 173,
+      "latency_ms": 239,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "fetched_count": 10,
       "qualified_count": 10,
-      "latency_ms": 127,
+      "latency_ms": 115,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "fetched_count": 30,
       "qualified_count": 2,
-      "latency_ms": 408,
+      "latency_ms": 949,
       "error": null
     },
     {
@@ -102,8 +102,8 @@
       "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
       "status": "ok",
       "fetched_count": 15,
-      "qualified_count": 14,
-      "latency_ms": 216,
+      "qualified_count": 15,
+      "latency_ms": 154,
       "error": null
     },
     {
@@ -113,8 +113,8 @@
       "url": "https://cointelegraph.com/rss",
       "status": "ok",
       "fetched_count": 30,
-      "qualified_count": 23,
-      "latency_ms": 135,
+      "qualified_count": 26,
+      "latency_ms": 106,
       "error": null
     },
     {
@@ -124,8 +124,8 @@
       "url": "https://decrypt.co/feed",
       "status": "ok",
       "fetched_count": 35,
-      "qualified_count": 28,
-      "latency_ms": 77,
+      "qualified_count": 30,
+      "latency_ms": 41,
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "status": "ok",
       "fetched_count": 15,
       "qualified_count": 6,
-      "latency_ms": 672,
+      "latency_ms": 316,
       "error": null
     },
     {
@@ -147,7 +147,7 @@
       "status": "ok",
       "fetched_count": 20,
       "qualified_count": 17,
-      "latency_ms": 136,
+      "latency_ms": 116,
       "error": null
     },
     {
@@ -157,8 +157,8 @@
       "url": "https://www.france24.com/fr/rss",
       "status": "ok",
       "fetched_count": 24,
-      "qualified_count": 4,
-      "latency_ms": 314,
+      "qualified_count": 0,
+      "latency_ms": 176,
       "error": null
     },
     {
@@ -169,7 +169,7 @@
       "status": "ok",
       "fetched_count": 1,
       "qualified_count": 1,
-      "latency_ms": 297,
+      "latency_ms": 202,
       "error": null
     },
     {
@@ -180,7 +180,7 @@
       "status": "ok",
       "fetched_count": 5,
       "qualified_count": 5,
-      "latency_ms": 376,
+      "latency_ms": 328,
       "error": null
     },
     {
@@ -191,7 +191,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 228,
+      "latency_ms": 238,
       "error": null
     },
     {
@@ -202,7 +202,7 @@
       "status": "ok",
       "fetched_count": 1,
       "qualified_count": 1,
-      "latency_ms": 265,
+      "latency_ms": 248,
       "error": null
     },
     {
@@ -213,7 +213,7 @@
       "status": "ok",
       "fetched_count": 25,
       "qualified_count": 25,
-      "latency_ms": 127,
+      "latency_ms": 134,
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 178,
+      "latency_ms": 98,
       "error": null
     }
   ],
@@ -411,11 +411,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-17T15:27:34+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.482210+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.482210+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.875132+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.875132+00:00",
       "freshness": {
         "iso": "2026-12-17T15:27:34+00:00",
-        "hours": 112.54,
+        "hours": 120.77,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -698,6 +698,157 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_21b4266fa2d94660",
+      "event_id": "feed_21b4266fa2d94660",
+      "fingerprint": "21b4266fa2d94660",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "body": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows"
+      ],
+      "declared_status": "reported",
+      "event_type": "etf_flow",
+      "event_label": "ETF / flux institutionnels",
+      "event_time": "2026-12-22T09:27:56+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.917136+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.917136+00:00",
+      "freshness": {
+        "iso": "2026-12-22T09:27:56+00:00",
+        "hours": 6.77,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 91,
+        "level": "Critique"
+      },
+      "direction": "flux de demande/offre à qualifier ; causalité non présumée",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 15,
+      "matched_topics": [
+        "money_flow",
+        "crypto",
+        "institutional"
+      ],
+      "driver_domains": [
+        "institutional_flows"
+      ],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "ETF / flux institutionnels",
+      "article_ids": [
+        "feed_21b4266fa2d94660"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 93,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 100,
+        "reasons": [
+          "asset_anchor",
+          "driver_domain:institutional_flows",
+          "market_topic:money_flow",
+          "market_mechanism"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_e30670a8adbad42a",
       "event_id": "feed_e30670a8adbad42a",
       "fingerprint": "e30670a8adbad42a",
@@ -721,11 +872,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-21T10:08:20+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.521336+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.521336+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.943800+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.943800+00:00",
       "freshness": {
         "iso": "2026-12-21T10:08:20+00:00",
-        "hours": 21.86,
+        "hours": 30.09,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -1340,11 +1491,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-20T20:00:56+00:00",
-      "first_seen_at": "2026-12-22T08:00:07.012476+00:00",
-      "last_seen_at": "2026-12-22T08:00:07.012476+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.365046+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.365046+00:00",
       "freshness": {
         "iso": "2026-12-20T20:00:56+00:00",
-        "hours": 35.99,
+        "hours": 44.22,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -1490,11 +1641,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-21T02:39:08+00:00",
-      "first_seen_at": "2026-12-22T08:00:07.011281+00:00",
-      "last_seen_at": "2026-12-22T08:00:07.011281+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.364189+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.364189+00:00",
       "freshness": {
         "iso": "2026-12-21T02:39:08+00:00",
-        "hours": 29.35,
+        "hours": 37.58,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -1639,11 +1790,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-18T12:20:56+00:00",
-      "first_seen_at": "2026-12-22T08:00:07.010118+00:00",
-      "last_seen_at": "2026-12-22T08:00:07.010118+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.363255+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.363255+00:00",
       "freshness": {
         "iso": "2026-12-18T12:20:56+00:00",
-        "hours": 91.65,
+        "hours": 99.88,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1944,11 +2095,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-21T17:42:56+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.509405+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.509405+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.934433+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.934433+00:00",
       "freshness": {
         "iso": "2026-12-21T17:42:56+00:00",
-        "hours": 14.29,
+        "hours": 22.52,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -2406,7 +2557,7 @@
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-18T12:20:20+00:00",
       "first_seen_at": "2026-12-18T19:19:08.956206+00:00",
-      "last_seen_at": "2026-12-22T08:00:07.008972+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.362443+00:00",
       "freshness": {
         "iso": "2026-12-18T12:20:20+00:00",
         "hours": 6.98,
@@ -3591,159 +3742,6 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_d8930f22b746daf5",
-      "event_id": "feed_d8930f22b746daf5",
-      "fingerprint": "d8930f22b746daf5",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-      "body": "U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary policy.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
-      ],
-      "declared_status": "reported",
-      "event_type": "macro",
-      "event_label": "Macroéconomie / banque centrale",
-      "event_time": "2026-12-15T10:46:49+00:00",
-      "first_seen_at": "2026-12-17T02:51:49.551112+00:00",
-      "last_seen_at": "2026-12-17T02:51:49.551112+00:00",
-      "freshness": {
-        "iso": "2026-12-15T10:46:49+00:00",
-        "hours": 40.08,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 87,
-        "level": "Critique"
-      },
-      "direction": "impact de marché large, sens à confirmer",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1",
-        "Marché global"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Alerte prioritaire · observation",
-        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
-        "tone": "danger"
-      },
-      "confirmations": 1,
-      "relevance_score": 13,
-      "matched_topics": [
-        "crypto",
-        "macro"
-      ],
-      "driver_domains": [
-        "macro_liquidity"
-      ],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Macroéconomie / banque centrale",
-      "article_ids": [
-        "feed_d8930f22b746daf5"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 77,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 70,
-        "reasons": [
-          "asset_anchor",
-          "driver_domain:macro_liquidity"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_d8930f22b746daf5"
-      ],
-      "headline_original": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
       "id": "feed_4e64404ddfdc4950",
       "event_id": "feed_4e64404ddfdc4950",
       "fingerprint": "4e64404ddfdc4950",
@@ -3767,11 +3765,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T19:01:03+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.437844+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.437844+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.842437+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.842437+00:00",
       "freshness": {
         "iso": "2026-12-21T19:01:03+00:00",
-        "hours": 12.98,
+        "hours": 21.21,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -3919,11 +3917,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T13:28:07+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.513745+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.513745+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.938664+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.938664+00:00",
       "freshness": {
         "iso": "2026-12-21T13:28:07+00:00",
-        "hours": 18.53,
+        "hours": 26.76,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -4199,55 +4197,52 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_03e3f7ec5bf3c5b8",
-      "event_id": "feed_03e3f7ec5bf3c5b8",
-      "fingerprint": "03e3f7ec5bf3c5b8",
+      "id": "feed_0d233b831791c054",
+      "event_id": "feed_0d233b831791c054",
+      "fingerprint": "0d233b831791c054",
       "version": "V1.1-alpha.26.47.6",
       "origin": "github_news_collector",
-      "headline": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-      "body": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
+      "headline": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
+      "body": "",
+      "source_name": "U.S. CFTC",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+      "source_host": "cftc.gov",
+      "source_group": "primary",
+      "source_class": "Source primaire / institutionnelle",
       "source_count": 1,
       "source_names": [
-        "Decrypt"
+        "U.S. CFTC"
       ],
       "source_urls": [
-        "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto"
+        "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
       ],
-      "declared_status": "reported",
-      "event_type": "macro",
-      "event_label": "Macroéconomie / banque centrale",
-      "event_time": "2026-12-15T10:40:27+00:00",
-      "first_seen_at": "2026-12-18T14:27:15.554755+00:00",
-      "last_seen_at": "2026-12-18T14:27:15.554755+00:00",
+      "declared_status": "confirmed",
+      "event_type": "regulation",
+      "event_label": "Régulation / justice",
+      "event_time": "2026-12-22T15:00:17+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.084629+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.084629+00:00",
       "freshness": {
-        "iso": "2026-12-15T10:40:27+00:00",
-        "hours": 75.78,
-        "label": "Cette semaine",
+        "iso": "2026-12-22T15:00:17+00:00",
+        "hours": 1.23,
+        "label": "Immédiate · moins de 2 h",
         "inferred": false
       },
       "evidence": {
-        "score": 60,
-        "level": "Moyen"
+        "score": 94,
+        "level": "Élevé"
       },
       "impact": {
-        "score": 87,
+        "score": 90,
         "level": "Critique"
       },
-      "direction": "impact de marché large, sens à confirmer",
-      "assets": [
-        "BTC"
-      ],
+      "direction": "orientation mixte selon la décision",
+      "assets": [],
       "sectors": [
-        "Layer 1",
-        "Marché global"
+        "Exchanges"
       ],
       "manipulation": {
-        "score": 30,
+        "score": 8,
         "level": "Faible"
       },
       "priced": {
@@ -4255,18 +4250,18 @@
         "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
       },
       "decision": {
-        "action": "Surveillance renforcée",
-        "checks": "Comparer la réaction 24 h / 7 j, les confirmations et la mémoire Atlas.",
-        "tone": "warn"
+        "action": "Alerte prioritaire · observation",
+        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
+        "tone": "danger"
       },
       "confirmations": 1,
       "relevance_score": 13,
       "matched_topics": [
         "crypto",
-        "macro"
+        "regulation"
       ],
       "driver_domains": [
-        "macro_liquidity"
+        "regulation"
       ],
       "driver_coverage_build": "40.4.291",
       "causal_claim": false,
@@ -4274,37 +4269,34 @@
       "event_core_build": "40.6.418",
       "event_core_schema": "atlas_news_event_core_v1",
       "taxonomy_build": "40.6.421",
-      "canonical_topic": "Macroéconomie / banque centrale",
+      "canonical_topic": "Régulation / justice",
       "article_ids": [
-        "feed_03e3f7ec5bf3c5b8"
+        "feed_0d233b831791c054"
       ],
       "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
+      "cluster_reason": "single_article",
+      "source_tier": 1,
+      "source_tier_label": "Source primaire / réglementaire",
       "market_reaction": {
         "score": null,
         "status": "not_measured",
         "causal_claim": false
       },
       "operator_relevance": {
-        "score": 76,
+        "score": 75,
         "status": "eligible",
         "eligible": true,
-        "market_anchor_score": 70,
+        "market_anchor_score": 60,
         "reasons": [
-          "asset_anchor",
-          "driver_domain:macro_liquidity"
+          "crypto_market_anchor",
+          "driver_domain:regulation"
         ]
       },
       "source_language": "en",
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_03e3f7ec5bf3c5b8"
-      ],
-      "headline_original": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+      "headline_original": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
       "translation_contract_schema": "atlas_news_native_fr_v1",
@@ -4319,7 +4311,7 @@
         "source_not_native_french"
       ],
       "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+      "display_headline": "[EN] CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
       "display_language": "en",
       "headline_fr_display": null,
       "headline_fr_display_status": "not_native_fr",
@@ -4348,8 +4340,7 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
+      }
     },
     {
       "id": "feed_8b3c85dbb7c32719",
@@ -4375,11 +4366,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-21T16:52:41+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.633799+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.633799+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.970657+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.970657+00:00",
       "freshness": {
         "iso": "2026-12-21T16:52:41+00:00",
-        "hours": 15.12,
+        "hours": 23.35,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -4501,6 +4492,157 @@
       }
     },
     {
+      "id": "feed_daaf99e619cf5aed",
+      "event_id": "feed_daaf99e619cf5aed",
+      "fingerprint": "daaf99e619cf5aed",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "body": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+      "source_name": "Decrypt",
+      "source_url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+      "source_host": "decrypt.co",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 2,
+      "source_names": [
+        "Decrypt",
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+        "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations"
+      ],
+      "declared_status": "reported",
+      "event_type": "regulation",
+      "event_label": "Régulation / justice",
+      "event_time": "2026-12-21T12:48:18+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.847955+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.942620+00:00",
+      "freshness": {
+        "iso": "2026-12-21T12:48:18+00:00",
+        "hours": 27.43,
+        "label": "Récente · moins de 48 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 95,
+        "level": "Élevé"
+      },
+      "impact": {
+        "score": 90,
+        "level": "Critique"
+      },
+      "direction": "orientation mixte selon la décision",
+      "assets": [],
+      "sectors": [],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance renforcée",
+        "checks": "2 sources concordantes. Vérifier la source primaire et la réaction du marché.",
+        "tone": "warn"
+      },
+      "confirmations": 2,
+      "relevance_score": 13,
+      "matched_topics": [
+        "crypto",
+        "regulation"
+      ],
+      "driver_domains": [
+        "regulation"
+      ],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Régulation / justice",
+      "article_ids": [
+        "feed_daaf99e619cf5aed",
+        "feed_000aae9c7c57f575"
+      ],
+      "article_count": 2,
+      "cluster_reason": "headline_similarity",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 75,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 60,
+        "reasons": [
+          "crypto_market_anchor",
+          "driver_domain:regulation"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_daaf99e619cf5aed",
+        "feed_000aae9c7c57f575"
+      ],
+      "headline_original": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 2,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_b68372310ae51e32",
       "event_id": "feed_b68372310ae51e32",
       "fingerprint": "b68372310ae51e32",
@@ -4524,11 +4666,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-18T21:12:39+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.635468+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.635468+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.971710+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.971710+00:00",
       "freshness": {
         "iso": "2026-12-18T21:12:39+00:00",
-        "hours": 82.79,
+        "hours": 91.02,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4673,11 +4815,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-18T13:50:00+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.637141+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.637141+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.972790+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.972790+00:00",
       "freshness": {
         "iso": "2026-12-18T13:50:00+00:00",
-        "hours": 90.17,
+        "hours": 98.4,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4822,11 +4964,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-16T14:30:24+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.638764+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.638764+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.973863+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.973863+00:00",
       "freshness": {
         "iso": "2026-12-16T14:30:24+00:00",
-        "hours": 137.5,
+        "hours": 145.72,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4941,157 +5083,6 @@
         "multi_story_requires_separation": false,
         "independent_primary_confirmation_in_feed": false,
         "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      }
-    },
-    {
-      "id": "feed_daaf99e619cf5aed",
-      "event_id": "feed_daaf99e619cf5aed",
-      "fingerprint": "daaf99e619cf5aed",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "body": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 2,
-      "source_names": [
-        "Decrypt",
-        "Cointelegraph"
-      ],
-      "source_urls": [
-        "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-        "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations"
-      ],
-      "declared_status": "reported",
-      "event_type": "regulation",
-      "event_label": "Régulation / justice",
-      "event_time": "2026-12-21T12:48:18+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.445373+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.519719+00:00",
-      "freshness": {
-        "iso": "2026-12-21T12:48:18+00:00",
-        "hours": 19.2,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 85,
-        "level": "Élevé"
-      },
-      "impact": {
-        "score": 90,
-        "level": "Critique"
-      },
-      "direction": "orientation mixte selon la décision",
-      "assets": [],
-      "sectors": [],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance renforcée",
-        "checks": "2 sources concordantes. Vérifier la source primaire et la réaction du marché.",
-        "tone": "warn"
-      },
-      "confirmations": 2,
-      "relevance_score": 13,
-      "matched_topics": [
-        "crypto",
-        "regulation"
-      ],
-      "driver_domains": [
-        "regulation"
-      ],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Régulation / justice",
-      "article_ids": [
-        "feed_daaf99e619cf5aed",
-        "feed_000aae9c7c57f575"
-      ],
-      "article_count": 2,
-      "cluster_reason": "headline_similarity",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 74,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 60,
-        "reasons": [
-          "crypto_market_anchor",
-          "driver_domain:regulation"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_daaf99e619cf5aed",
-        "feed_000aae9c7c57f575"
-      ],
-      "headline_original": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 2,
         "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
@@ -5245,7 +5236,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_63a906e70dd2c62b",
@@ -5399,6 +5391,150 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_db658006759ee151",
+      "event_id": "feed_db658006759ee151",
+      "fingerprint": "db658006759ee151",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "body": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+      "source_name": "Decrypt",
+      "source_url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+      "source_host": "decrypt.co",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Decrypt"
+      ],
+      "source_urls": [
+        "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules"
+      ],
+      "declared_status": "reported",
+      "event_type": "regulation",
+      "event_label": "Régulation / justice",
+      "event_time": "2026-12-22T12:56:57+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.839586+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.839586+00:00",
+      "freshness": {
+        "iso": "2026-12-22T12:56:57+00:00",
+        "hours": 3.28,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 60,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 90,
+        "level": "Critique"
+      },
+      "direction": "orientation mixte selon la décision",
+      "assets": [],
+      "sectors": [],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance renforcée",
+        "checks": "Comparer la réaction 24 h / 7 j, les confirmations et la mémoire Atlas.",
+        "tone": "warn"
+      },
+      "confirmations": 1,
+      "relevance_score": 13,
+      "matched_topics": [
+        "crypto",
+        "regulation"
+      ],
+      "driver_domains": [
+        "regulation"
+      ],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Régulation / justice",
+      "article_ids": [
+        "feed_db658006759ee151"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 72,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 60,
+        "reasons": [
+          "crypto_market_anchor",
+          "driver_domain:regulation"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_771a24c3fe5b4f9e",
       "event_id": "feed_771a24c3fe5b4f9e",
       "fingerprint": "771a24c3fe5b4f9e",
@@ -5422,12 +5558,12 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-21T20:34:32+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.683503+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.683503+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.961635+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.961635+00:00",
       "freshness": {
         "iso": "2026-12-21T20:34:32+00:00",
-        "hours": 11.43,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 19.66,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -5864,11 +6000,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-17T18:46:03+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.474031+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.474031+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.869238+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.869238+00:00",
       "freshness": {
         "iso": "2026-12-17T18:46:03+00:00",
-        "hours": 109.23,
+        "hours": 117.46,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6609,11 +6745,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-21T09:00:00+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.522687+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.522687+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.944736+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.944736+00:00",
       "freshness": {
         "iso": "2026-12-21T09:00:00+00:00",
-        "hours": 23.0,
+        "hours": 31.23,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -6885,302 +7021,6 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_11240b7a9373714a",
-      "event_id": "feed_11240b7a9373714a",
-      "fingerprint": "11240b7a9373714a",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-      "body": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
-      "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
-      "source_host": "cointelegraph.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Cointelegraph"
-      ],
-      "source_urls": [
-        "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts"
-      ],
-      "declared_status": "reported",
-      "event_type": "regulation",
-      "event_label": "Régulation / justice",
-      "event_time": "2026-12-15T11:30:00+00:00",
-      "first_seen_at": "2026-12-16T21:57:10.902929+00:00",
-      "last_seen_at": "2026-12-16T21:57:10.902929+00:00",
-      "freshness": {
-        "iso": "2026-12-15T11:30:00+00:00",
-        "hours": 34.45,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 54,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 90,
-        "level": "Critique"
-      },
-      "direction": "orientation mixte selon la décision",
-      "assets": [],
-      "sectors": [],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 13,
-      "matched_topics": [
-        "crypto",
-        "regulation"
-      ],
-      "driver_domains": [
-        "regulation"
-      ],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Régulation / justice",
-      "article_ids": [
-        "feed_11240b7a9373714a"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 71,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 60,
-        "reasons": [
-          "crypto_market_anchor",
-          "driver_domain:regulation"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_11240b7a9373714a"
-      ],
-      "headline_original": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_87b2f19136b056d8",
-      "event_id": "feed_87b2f19136b056d8",
-      "fingerprint": "87b2f19136b056d8",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "EU regulator urges crypto users to avoid unauthorized providers",
-      "body": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
-      "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
-      "source_host": "cointelegraph.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Cointelegraph"
-      ],
-      "source_urls": [
-        "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica"
-      ],
-      "declared_status": "reported",
-      "event_type": "regulation",
-      "event_label": "Régulation / justice",
-      "event_time": "2026-12-15T10:57:55+00:00",
-      "first_seen_at": "2026-12-16T21:57:10.904827+00:00",
-      "last_seen_at": "2026-12-16T21:57:10.904827+00:00",
-      "freshness": {
-        "iso": "2026-12-15T10:57:55+00:00",
-        "hours": 34.99,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 54,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 90,
-        "level": "Critique"
-      },
-      "direction": "orientation mixte selon la décision",
-      "assets": [],
-      "sectors": [],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 13,
-      "matched_topics": [
-        "crypto",
-        "regulation"
-      ],
-      "driver_domains": [
-        "regulation"
-      ],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Régulation / justice",
-      "article_ids": [
-        "feed_87b2f19136b056d8"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 71,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 60,
-        "reasons": [
-          "crypto_market_anchor",
-          "driver_domain:regulation"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_87b2f19136b056d8"
-      ],
-      "headline_original": "EU regulator urges crypto users to avoid unauthorized providers",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] EU regulator urges crypto users to avoid unauthorized providers",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
       "id": "feed_49162531a9328fcf",
       "event_id": "feed_49162531a9328fcf",
       "fingerprint": "49162531a9328fcf",
@@ -7204,11 +7044,11 @@
       "event_type": "tokenomics",
       "event_label": "Tokenomics / unlock / burn",
       "event_time": "2026-12-21T16:45:59+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.684975+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.684975+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.962703+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.962703+00:00",
       "freshness": {
         "iso": "2026-12-21T16:45:59+00:00",
-        "hours": 15.24,
+        "hours": 23.46,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -7357,11 +7197,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-18T17:52:03+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.457316+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.467920+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.856928+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.864715+00:00",
       "freshness": {
         "iso": "2026-12-18T17:52:03+00:00",
-        "hours": 86.13,
+        "hours": 94.36,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -7511,11 +7351,11 @@
       "event_type": "tokenomics",
       "event_label": "Tokenomics / unlock / burn",
       "event_time": "2026-12-21T14:28:41+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.440074+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.440074+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.844138+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.844138+00:00",
       "freshness": {
         "iso": "2026-12-21T14:28:41+00:00",
-        "hours": 17.52,
+        "hours": 25.75,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -7932,7 +7772,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_3565bfcbdbeab720",
@@ -8257,11 +8098,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-17T20:05:41+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.472730+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.472730+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.868253+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.868253+00:00",
       "freshness": {
         "iso": "2026-12-17T20:05:41+00:00",
-        "hours": 107.91,
+        "hours": 116.14,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -8535,6 +8376,155 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_e600c76c539b90e6",
+      "event_id": "feed_e600c76c539b90e6",
+      "fingerprint": "e600c76c539b90e6",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "body": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-22T11:40:44+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.912037+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.912037+00:00",
+      "freshness": {
+        "iso": "2026-12-22T11:40:44+00:00",
+        "hours": 4.55,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 56,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "BTC",
+        "USDT"
+      ],
+      "sectors": [
+        "Stablecoins",
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [
+        "macro_liquidity"
+      ],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_e600c76c539b90e6"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 66,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 70,
+        "reasons": [
+          "asset_anchor",
+          "driver_domain:macro_liquidity"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_0e9463369355b885",
       "event_id": "feed_0e9463369355b885",
       "fingerprint": "0e9463369355b885",
@@ -8686,40 +8676,42 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_81650f65008267c8",
-      "event_id": "feed_81650f65008267c8",
-      "fingerprint": "81650f65008267c8",
+      "id": "feed_4523be1b371f10f7",
+      "event_id": "feed_4523be1b371f10f7",
+      "fingerprint": "4523be1b371f10f7",
       "version": "V1.1-alpha.26.47.6",
       "origin": "github_news_collector",
-      "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "body": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
-      "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-      "source_host": "cointelegraph.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
+      "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "body": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "source_name": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "source_host": "bbc.co.uk",
+      "source_group": "finance",
+      "source_class": "Presse économique reconnue",
+      "source_count": 2,
       "source_names": [
+        "BBC Business",
         "Cointelegraph"
       ],
       "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
         "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach"
       ],
       "declared_status": "reported",
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
-      "event_time": "2026-12-22T00:25:54+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.498398+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.498398+00:00",
+      "event_time": "2026-12-22T10:12:07+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.057702+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.057702+00:00",
       "freshness": {
-        "iso": "2026-12-22T00:25:54+00:00",
-        "hours": 7.57,
+        "iso": "2026-12-22T10:12:07+00:00",
+        "hours": 6.03,
         "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
       "evidence": {
-        "score": 54,
-        "level": "Moyen"
+        "score": 86,
+        "level": "Élevé"
       },
       "impact": {
         "score": 99,
@@ -8730,11 +8722,11 @@
         "BTC"
       ],
       "sectors": [
-        "Layer 1",
-        "Cybersécurité"
+        "Cybersécurité",
+        "Layer 1"
       ],
       "manipulation": {
-        "score": 30,
+        "score": 16,
         "level": "Faible"
       },
       "priced": {
@@ -8742,14 +8734,13 @@
         "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
       },
       "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
+        "action": "Surveillance renforcée",
+        "checks": "2 sources concordantes. Vérifier la source primaire et la réaction du marché.",
+        "tone": "warn"
       },
-      "confirmations": 1,
-      "relevance_score": 14,
+      "confirmations": 2,
+      "relevance_score": 6,
       "matched_topics": [
-        "crypto",
         "security"
       ],
       "driver_domains": [],
@@ -8761,19 +8752,20 @@
       "taxonomy_build": "40.6.421",
       "canonical_topic": "Hack / exploit / sécurité",
       "article_ids": [
+        "feed_4523be1b371f10f7",
         "feed_81650f65008267c8"
       ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
+      "article_count": 2,
+      "cluster_reason": "incident_entity_anchor",
+      "source_tier": 3,
+      "source_tier_label": "Presse financière / mondiale",
       "market_reaction": {
         "score": null,
         "status": "not_measured",
         "causal_claim": false
       },
       "operator_relevance": {
-        "score": 65,
+        "score": 64,
         "status": "eligible",
         "eligible": true,
         "market_anchor_score": 45,
@@ -8786,9 +8778,10 @@
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
       "merged_event_ids": [
+        "feed_4523be1b371f10f7",
         "feed_81650f65008267c8"
       ],
-      "headline_original": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "headline_original": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
       "translation_contract_schema": "atlas_news_native_fr_v1",
@@ -8803,7 +8796,7 @@
         "source_not_native_french"
       ],
       "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "display_headline": "[EN] HMRC denies 'covering up' hack stealing 8.5 million people's data",
       "display_language": "en",
       "headline_fr_display": null,
       "headline_fr_display_status": "not_native_fr",
@@ -8819,6 +8812,152 @@
         "build": "news-truth-2026-10-31",
         "category": "REPORTED_SECURITY_INCIDENT",
         "watch": "SECURITY_SOURCE_VERIFICATION",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 2,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_6b1e201453616076",
+      "event_id": "feed_6b1e201453616076",
+      "fingerprint": "6b1e201453616076",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "body": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund"
+      ],
+      "declared_status": "reported",
+      "event_type": "etf",
+      "event_label": "ETF / institutionnels",
+      "event_time": "2026-12-22T12:23:21+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.950768+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.950768+00:00",
+      "freshness": {
+        "iso": "2026-12-22T12:23:21+00:00",
+        "hours": 3.84,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 89,
+        "level": "Critique"
+      },
+      "direction": "catalyseur potentiel, sens à confirmer",
+      "assets": [
+        "ETH"
+      ],
+      "sectors": [
+        "Stablecoins",
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Alerte prioritaire · observation",
+        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
+        "tone": "danger"
+      },
+      "confirmations": 1,
+      "relevance_score": 12,
+      "matched_topics": [
+        "crypto",
+        "institutional"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "ETF / institutionnels",
+      "article_ids": [
+        "feed_6b1e201453616076"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 64,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
         "money_role": "UNCLASSIFIED",
         "reported_usd_loss": null,
         "reported_usd_profit": null,
@@ -8833,162 +8972,6 @@
         "direct_market_trade_approved": false,
         "read_only": true
       }
-    },
-    {
-      "id": "feed_a29701b8230b7c45",
-      "event_id": "feed_a29701b8230b7c45",
-      "fingerprint": "a29701b8230b7c45",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "body": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 3,
-      "source_names": [
-        "Decrypt",
-        "BBC Business",
-        "Cointelegraph"
-      ],
-      "source_urls": [
-        "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-        "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-        "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik"
-      ],
-      "declared_status": "reported",
-      "event_type": "security",
-      "event_label": "Hack / exploit / sécurité",
-      "event_time": "2026-12-15T14:01:02+00:00",
-      "first_seen_at": "2026-12-18T19:19:08.471929+00:00",
-      "last_seen_at": "2026-12-18T19:19:08.471929+00:00",
-      "freshness": {
-        "iso": "2026-12-15T14:01:02+00:00",
-        "hours": 77.3,
-        "label": "Cette semaine",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 100,
-        "level": "Élevé"
-      },
-      "impact": {
-        "score": 98,
-        "level": "Critique"
-      },
-      "direction": "pression négative potentielle",
-      "assets": [],
-      "sectors": [
-        "Exchanges",
-        "Cybersécurité"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance renforcée",
-        "checks": "3 sources concordantes. Vérifier la source primaire et la réaction du marché.",
-        "tone": "warn"
-      },
-      "confirmations": 3,
-      "relevance_score": 14,
-      "matched_topics": [
-        "crypto",
-        "security"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Hack / exploit / sécurité",
-      "article_ids": [
-        "feed_a29701b8230b7c45",
-        "feed_a28e913fa0601243",
-        "feed_d4b660d7fe59bdcc"
-      ],
-      "article_count": 3,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 64,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 35,
-        "reasons": [
-          "crypto_market_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_a29701b8230b7c45",
-        "feed_a28e913fa0601243",
-        "feed_d4b660d7fe59bdcc"
-      ],
-      "headline_original": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "REPORTED_SECURITY_INCIDENT",
-        "watch": "SECURITY_SOURCE_VERIFICATION",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 3,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_bfca1d36554c5caf",
@@ -9136,7 +9119,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_6b88e49f78f385b7",
@@ -9465,11 +9449,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-22T05:21:53+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.680292+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.680292+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.959330+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.959330+00:00",
       "freshness": {
         "iso": "2026-12-22T05:21:53+00:00",
-        "hours": 2.64,
+        "hours": 10.87,
         "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
@@ -9521,7 +9505,7 @@
         "feed_39f09ecc97cef8df"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -9542,6 +9526,9 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_39f09ecc97cef8df"
+      ],
       "headline_original": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
@@ -9558,6 +9545,151 @@
       ],
       "translation_status": "FALLBACK_ORIGINAL",
       "display_headline": "[EN] Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_4e5cd6a3144faafa",
+      "event_id": "feed_4e5cd6a3144faafa",
+      "fingerprint": "4e5cd6a3144faafa",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "body": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal"
+      ],
+      "declared_status": "reported",
+      "event_type": "etf",
+      "event_label": "ETF / institutionnels",
+      "event_time": "2026-12-22T14:04:58+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.900149+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.900149+00:00",
+      "freshness": {
+        "iso": "2026-12-22T14:04:58+00:00",
+        "hours": 2.15,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 89,
+        "level": "Critique"
+      },
+      "direction": "catalyseur potentiel, sens à confirmer",
+      "assets": [
+        "USDC"
+      ],
+      "sectors": [
+        "Stablecoins"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 12,
+      "matched_topics": [
+        "crypto",
+        "institutional"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "ETF / institutionnels",
+      "article_ids": [
+        "feed_4e5cd6a3144faafa"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 62,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
       "display_language": "en",
       "headline_fr_display": null,
       "headline_fr_display_status": "not_native_fr",
@@ -9612,11 +9744,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-21T19:25:26+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.507350+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.507350+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.932209+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.932209+00:00",
       "freshness": {
         "iso": "2026-12-21T19:25:26+00:00",
-        "hours": 12.58,
+        "hours": 20.81,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -9761,11 +9893,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-19T20:44:56+00:00",
-      "first_seen_at": "2026-12-22T08:00:07.007842+00:00",
-      "last_seen_at": "2026-12-22T08:00:07.007842+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.361608+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.361608+00:00",
       "freshness": {
         "iso": "2026-12-19T20:44:56+00:00",
-        "hours": 59.25,
+        "hours": 67.48,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9859,6 +9991,153 @@
       "headline_fr_quality_score": 100,
       "headline_fr_quality_status": "native",
       "headline_fr_quality_reasons": [],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_d49dc2ba64b9946a",
+      "event_id": "feed_d49dc2ba64b9946a",
+      "fingerprint": "d49dc2ba64b9946a",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "body": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs"
+      ],
+      "declared_status": "reported",
+      "event_type": "geopolitics",
+      "event_label": "Géopolitique / guerre / sanctions",
+      "event_time": "2026-12-22T10:14:15+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.915937+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.915937+00:00",
+      "freshness": {
+        "iso": "2026-12-22T10:14:15+00:00",
+        "hours": 5.99,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 85,
+        "level": "Critique"
+      },
+      "direction": "impact global potentiel, sens à confirmer",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1",
+        "IA",
+        "Marché global"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 12,
+      "matched_topics": [
+        "crypto",
+        "geopolitics"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Géopolitique / guerre / sanctions",
+      "article_ids": [
+        "feed_d49dc2ba64b9946a"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 61,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
       "news_intelligence": {
         "schema": "atlas_news_source_aware_article_triage_v1",
         "build": "news-truth-2026-10-31",
@@ -10027,7 +10306,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_b2a11c76f2c30f7a",
@@ -10177,7 +10457,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_f26ad4d1311e8df0",
@@ -10203,11 +10484,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-18T14:00:00+00:00",
-      "first_seen_at": "2026-12-22T08:00:07.208386+00:00",
-      "last_seen_at": "2026-12-22T08:00:07.208386+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.265786+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.265786+00:00",
       "freshness": {
         "iso": "2026-12-18T14:00:00+00:00",
-        "hours": 90.0,
+        "hours": 98.23,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -10351,11 +10632,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-21T16:48:15+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.510957+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.510957+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.935951+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.935951+00:00",
       "freshness": {
         "iso": "2026-12-21T16:48:15+00:00",
-        "hours": 15.2,
+        "hours": 23.43,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -10500,16 +10781,16 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-18T21:36:02+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.453713+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.453713+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.854545+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.854545+00:00",
       "freshness": {
         "iso": "2026-12-18T21:36:02+00:00",
-        "hours": 82.4,
+        "hours": 90.63,
         "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
-        "score": 75,
+        "score": 80,
         "level": "Assez élevé"
       },
       "impact": {
@@ -10559,7 +10840,7 @@
         "causal_claim": false
       },
       "operator_relevance": {
-        "score": 58,
+        "score": 59,
         "status": "eligible",
         "eligible": true,
         "market_anchor_score": 35,
@@ -10615,6 +10896,288 @@
         "multi_story_requires_separation": false,
         "independent_primary_confirmation_in_feed": false,
         "publisher_article_count": 2,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_01070d227cb34684",
+      "event_id": "feed_01070d227cb34684",
+      "fingerprint": "01070d227cb34684",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "body": "The payout follows Galaxy's decision to pull out of a $1.2 million acquisition in 2022 as crypto markets crumbled.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital"
+      ],
+      "declared_status": "reported",
+      "event_type": "regulation",
+      "event_label": "Régulation / justice",
+      "event_time": "2026-12-22T11:55:12+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.951743+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.951743+00:00",
+      "freshness": {
+        "iso": "2026-12-22T11:55:12+00:00",
+        "hours": 4.31,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 90,
+        "level": "Critique"
+      },
+      "direction": "orientation mixte selon la décision",
+      "assets": [],
+      "sectors": [],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Alerte prioritaire · observation",
+        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
+        "tone": "danger"
+      },
+      "confirmations": 1,
+      "relevance_score": 13,
+      "matched_topics": [
+        "crypto",
+        "regulation"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Régulation / justice",
+      "article_ids": [
+        "feed_01070d227cb34684"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 58,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 35,
+        "reasons": [
+          "crypto_market_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_0737887228155760",
+      "event_id": "feed_0737887228155760",
+      "fingerprint": "0737887228155760",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "body": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak"
+      ],
+      "declared_status": "reported",
+      "event_type": "regulation",
+      "event_label": "Régulation / justice",
+      "event_time": "2026-12-22T08:10:47+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.954525+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.954525+00:00",
+      "freshness": {
+        "iso": "2026-12-22T08:10:47+00:00",
+        "hours": 8.05,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 90,
+        "level": "Critique"
+      },
+      "direction": "orientation mixte selon la décision",
+      "assets": [],
+      "sectors": [],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Alerte prioritaire · observation",
+        "checks": "Vérifier la source primaire, la réaction du marché et Risk Sentinel. Aucun ordre automatique.",
+        "tone": "danger"
+      },
+      "confirmations": 1,
+      "relevance_score": 13,
+      "matched_topics": [
+        "crypto",
+        "regulation"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Régulation / justice",
+      "article_ids": [
+        "feed_0737887228155760"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 58,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 35,
+        "reasons": [
+          "crypto_market_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
         "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
@@ -11085,11 +11648,11 @@
       "event_type": "onchain_movement",
       "event_label": "Mouvement on-chain / transferts",
       "event_time": "2026-12-22T05:28:05+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.678677+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.678677+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.958229+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.958229+00:00",
       "freshness": {
         "iso": "2026-12-22T05:28:05+00:00",
-        "hours": 2.53,
+        "hours": 10.76,
         "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
@@ -11138,7 +11701,7 @@
         "feed_3e3b1ec53495db2e"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -11159,6 +11722,9 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_3e3b1ec53495db2e"
+      ],
       "headline_original": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
@@ -11229,12 +11795,12 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-20T15:01:04+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.449847+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.449847+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.851714+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.851714+00:00",
       "freshness": {
         "iso": "2026-12-20T15:01:04+00:00",
-        "hours": 40.98,
-        "label": "Récente · moins de 48 h",
+        "hours": 49.21,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -11494,7 +12060,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_eb8e4d5479a96fa6",
@@ -11786,7 +12353,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_ebce91d30e5e2f3b",
@@ -12552,11 +13120,11 @@
       "event_type": "onchain_movement",
       "event_label": "Mouvement on-chain / transferts",
       "event_time": "2026-12-18T17:08:44+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.458437+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.458437+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.857769+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.857769+00:00",
       "freshness": {
         "iso": "2026-12-18T17:08:44+00:00",
-        "hours": 86.86,
+        "hours": 95.09,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -12699,12 +13267,12 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-21T23:08:15+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.500999+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.500999+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.926053+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.926053+00:00",
       "freshness": {
         "iso": "2026-12-21T23:08:15+00:00",
-        "hours": 8.86,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 17.09,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -12823,6 +13391,149 @@
       }
     },
     {
+      "id": "feed_a231b44f8ffda283",
+      "event_id": "feed_a231b44f8ffda283",
+      "fingerprint": "a231b44f8ffda283",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "body": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining"
+      ],
+      "declared_status": "reported",
+      "event_type": "geopolitics",
+      "event_label": "Géopolitique / guerre / sanctions",
+      "event_time": "2026-12-22T12:21:50+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.907524+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.907524+00:00",
+      "freshness": {
+        "iso": "2026-12-22T12:21:50+00:00",
+        "hours": 3.87,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 84,
+        "level": "Fort"
+      },
+      "direction": "impact global potentiel, sens à confirmer",
+      "assets": [],
+      "sectors": [
+        "Marché global"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 12,
+      "matched_topics": [
+        "crypto",
+        "geopolitics"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Géopolitique / guerre / sanctions",
+      "article_ids": [
+        "feed_a231b44f8ffda283"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 56,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 35,
+        "reasons": [
+          "crypto_market_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_594b0481c36bbc36",
       "event_id": "feed_594b0481c36bbc36",
       "fingerprint": "594b0481c36bbc36",
@@ -12846,11 +13557,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-18T08:12:12+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.598774+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.598774+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.068738+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.068738+00:00",
       "freshness": {
         "iso": "2026-12-18T08:12:12+00:00",
-        "hours": 95.8,
+        "hours": 104.03,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -13417,6 +14128,150 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_14f5e694a5e64bde",
+      "event_id": "feed_14f5e694a5e64bde",
+      "fingerprint": "14f5e694a5e64bde",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "body": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+      "source_name": "Decrypt",
+      "source_url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+      "source_host": "decrypt.co",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Decrypt"
+      ],
+      "source_urls": [
+        "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what"
+      ],
+      "declared_status": "reported",
+      "event_type": "tokenomics",
+      "event_label": "Tokenomics / unlock / burn",
+      "event_time": "2026-12-22T13:06:49+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.838250+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.838250+00:00",
+      "freshness": {
+        "iso": "2026-12-22T13:06:49+00:00",
+        "hours": 3.12,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 60,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 70,
+        "level": "Fort"
+      },
+      "direction": "pression d’offre potentielle",
+      "assets": [
+        "ETH"
+      ],
+      "sectors": [
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance renforcée",
+        "checks": "Comparer la réaction 24 h / 7 j, les confirmations et la mémoire Atlas.",
+        "tone": "warn"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Tokenomics / unlock / burn",
+      "article_ids": [
+        "feed_14f5e694a5e64bde"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 56,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_51aca6768ca97021",
       "event_id": "feed_51aca6768ca97021",
       "fingerprint": "51aca6768ca97021",
@@ -13440,11 +14295,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-17T16:26:58+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.480624+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.480624+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.874009+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.874009+00:00",
       "freshness": {
         "iso": "2026-12-17T16:26:58+00:00",
-        "hours": 111.55,
+        "hours": 119.78,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -13592,11 +14447,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T12:49:28+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.689042+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.689042+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.965514+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.965514+00:00",
       "freshness": {
         "iso": "2026-12-21T12:49:28+00:00",
-        "hours": 19.18,
+        "hours": 27.41,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -13741,11 +14596,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-18T11:40:30+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.465221+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.465221+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.862649+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.862649+00:00",
       "freshness": {
         "iso": "2026-12-18T11:40:30+00:00",
-        "hours": 92.33,
+        "hours": 100.56,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -13889,11 +14744,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-16T20:36:03+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.484754+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.484754+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.877065+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.877065+00:00",
       "freshness": {
         "iso": "2026-12-16T20:36:03+00:00",
-        "hours": 131.4,
+        "hours": 139.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14015,156 +14870,6 @@
       }
     },
     {
-      "id": "feed_01cfa38a573105ef",
-      "event_id": "feed_01cfa38a573105ef",
-      "fingerprint": "01cfa38a573105ef",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "body": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Decrypt"
-      ],
-      "source_urls": [
-        "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-15T11:50:46+00:00",
-      "first_seen_at": "2026-12-18T19:19:08.475092+00:00",
-      "last_seen_at": "2026-12-18T19:19:08.475092+00:00",
-      "freshness": {
-        "iso": "2026-12-15T11:50:46+00:00",
-        "hours": 79.47,
-        "label": "Cette semaine",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 60,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 59,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "ETH"
-      ],
-      "sectors": [
-        "Layer 1",
-        "IA"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 11,
-      "matched_topics": [
-        "crypto",
-        "market_structure"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_01cfa38a573105ef"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 56,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_01cfa38a573105ef"
-      ],
-      "headline_original": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
       "id": "feed_719d54f7c8af2bfb",
       "event_id": "feed_719d54f7c8af2bfb",
       "fingerprint": "719d54f7c8af2bfb",
@@ -14187,12 +14892,12 @@
       "declared_status": "reported",
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-22T06:00:00+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.495173+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.495173+00:00",
+      "event_time": "2026-12-22T13:37:09+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.901334+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.901334+00:00",
       "freshness": {
-        "iso": "2026-12-22T06:00:00+00:00",
-        "hours": 2.0,
+        "iso": "2026-12-22T13:37:09+00:00",
+        "hours": 2.61,
         "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
@@ -14459,7 +15164,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_719d54f7c8af2bfb",
@@ -15353,7 +16059,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_9d7a4b41b07d472a",
@@ -15530,11 +16237,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-17T12:00:00+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.980775+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.980775+00:00",
+      "first_seen_at": "2026-12-22T16:13:53.925521+00:00",
+      "last_seen_at": "2026-12-22T16:13:53.925521+00:00",
       "freshness": {
         "iso": "2026-12-17T12:00:00+00:00",
-        "hours": 116.0,
+        "hours": 124.23,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15674,12 +16381,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T07:55:26+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.675472+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.675472+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.955997+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.955997+00:00",
       "freshness": {
         "iso": "2026-12-22T07:55:26+00:00",
-        "hours": 0.08,
-        "label": "Immédiate · moins de 2 h",
+        "hours": 8.31,
+        "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
       "evidence": {
@@ -15729,7 +16436,7 @@
         "feed_6710b9c11e88f2bc"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -15750,6 +16457,9 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_6710b9c11e88f2bc"
+      ],
       "headline_original": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
@@ -16239,6 +16949,295 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_98b859685dbe04ad",
+      "event_id": "feed_98b859685dbe04ad",
+      "fingerprint": "98b859685dbe04ad",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "body": "After a dramatic four-day run higher, Nasdaq-100 futures are down nearly 1.5%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-22T12:58:36+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.949365+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.949365+00:00",
+      "freshness": {
+        "iso": "2026-12-22T12:58:36+00:00",
+        "hours": 3.25,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 55,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_98b859685dbe04ad"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 53,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
+      "id": "feed_3b924c2679250825",
+      "event_id": "feed_3b924c2679250825",
+      "fingerprint": "3b924c2679250825",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "body": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins.",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "source_host": "coindesk.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "CoinDesk"
+      ],
+      "source_urls": [
+        "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-22T09:32:09+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.953185+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.953185+00:00",
+      "freshness": {
+        "iso": "2026-12-22T09:32:09+00:00",
+        "hours": 6.7,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 66,
+        "level": "Assez élevé"
+      },
+      "impact": {
+        "score": 55,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Exchanges",
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_3b924c2679250825"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 53,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_252d0bd41b19c2a8",
       "event_id": "feed_252d0bd41b19c2a8",
       "fingerprint": "252d0bd41b19c2a8",
@@ -16262,11 +17261,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T13:59:30+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.687159+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.687159+00:00",
+      "first_seen_at": "2026-12-22T16:13:52.964140+00:00",
+      "last_seen_at": "2026-12-22T16:13:52.964140+00:00",
       "freshness": {
         "iso": "2026-12-21T13:59:30+00:00",
-        "hours": 18.01,
+        "hours": 26.24,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16526,7 +17525,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_f9a120807a4886ff",
@@ -17121,1052 +18121,14 @@
         "read_only": true
       },
       "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_b468d4713fafe1cf",
-      "event_id": "feed_b468d4713fafe1cf",
-      "fingerprint": "b468d4713fafe1cf",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "body": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-18T05:30:56+00:00",
-      "first_seen_at": "2026-12-18T19:19:08.487671+00:00",
-      "last_seen_at": "2026-12-18T19:19:08.487671+00:00",
-      "freshness": {
-        "iso": "2026-12-18T05:30:56+00:00",
-        "hours": 13.8,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_b468d4713fafe1cf"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 53,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_b468d4713fafe1cf"
-      ],
-      "headline_original": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_5122e087fb96c06a",
-      "event_id": "feed_5122e087fb96c06a",
-      "fingerprint": "5122e087fb96c06a",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Bitcoin's scariest signal is here and it has a bullish history",
-      "body": "Your day-ahead look for Dec. 17, 2026",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-17T12:22:17+00:00",
-      "first_seen_at": "2026-12-18T19:19:08.499438+00:00",
-      "last_seen_at": "2026-12-18T19:19:08.499438+00:00",
-      "freshness": {
-        "iso": "2026-12-17T12:22:17+00:00",
-        "hours": 30.95,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_5122e087fb96c06a"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 53,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_5122e087fb96c06a"
-      ],
-      "headline_original": "Bitcoin's scariest signal is here and it has a bullish history",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Bitcoin's scariest signal is here and it has a bullish history",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_d3c458bc2dd20421",
-      "event_id": "feed_d3c458bc2dd20421",
-      "fingerprint": "d3c458bc2dd20421",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "body": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-17T09:38:54+00:00",
-      "first_seen_at": "2026-12-18T19:19:08.503073+00:00",
-      "last_seen_at": "2026-12-18T19:19:08.503073+00:00",
-      "freshness": {
-        "iso": "2026-12-17T09:38:54+00:00",
-        "hours": 33.67,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_d3c458bc2dd20421"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 53,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_d3c458bc2dd20421"
-      ],
-      "headline_original": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_f6a64c530f34648c",
-      "event_id": "feed_f6a64c530f34648c",
-      "fingerprint": "f6a64c530f34648c",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "For the first time in three years, bitcoin is falling harder than other coins",
-      "body": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-16T18:22:25+00:00",
-      "first_seen_at": "2026-12-18T07:16:44.252232+00:00",
-      "last_seen_at": "2026-12-18T07:16:44.252232+00:00",
-      "freshness": {
-        "iso": "2026-12-16T18:22:25+00:00",
-        "hours": 36.91,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_f6a64c530f34648c"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 53,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_f6a64c530f34648c"
-      ],
-      "headline_original": "For the first time in three years, bitcoin is falling harder than other coins",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] For the first time in three years, bitcoin is falling harder than other coins",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_1332ab42753bf010",
-      "event_id": "feed_1332ab42753bf010",
-      "fingerprint": "1332ab42753bf010",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Bitcoin's obituaries are back, and that's a good thing",
-      "body": "Failed rallies and a 68% drop mirror 2018 and 2022, while the sellers, the new owners and December's encryption scare point to a market further along than it looks, argues Onramp Chief Strategy Officer Brian Cubellis.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-16T14:00:00+00:00",
-      "first_seen_at": "2026-12-17T16:58:40.566404+00:00",
-      "last_seen_at": "2026-12-17T16:58:40.566404+00:00",
-      "freshness": {
-        "iso": "2026-12-16T14:00:00+00:00",
-        "hours": 26.98,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_1332ab42753bf010"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 53,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_1332ab42753bf010"
-      ],
-      "headline_original": "Bitcoin's obituaries are back, and that's a good thing",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Bitcoin's obituaries are back, and that's a good thing",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_a9748d89792ba128",
-      "event_id": "feed_a9748d89792ba128",
-      "fingerprint": "a9748d89792ba128",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "body": "Your day-ahead look for Dec. 16, 2026",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-16T12:21:44+00:00",
-      "first_seen_at": "2026-12-17T10:37:48.777267+00:00",
-      "last_seen_at": "2026-12-17T10:37:48.777267+00:00",
-      "freshness": {
-        "iso": "2026-12-16T12:21:44+00:00",
-        "hours": 22.27,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "USDT"
-      ],
-      "sectors": [
-        "Stablecoins"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_a9748d89792ba128"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 53,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_a9748d89792ba128"
-      ],
-      "headline_original": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
-      "id": "feed_2755c2f98e083137",
-      "event_id": "feed_2755c2f98e083137",
-      "fingerprint": "2755c2f98e083137",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-      "body": "The Nasdaq gained nearly 2%, helping bitcoin climb nearly 3% from session lows.",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-      "source_host": "coindesk.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "CoinDesk"
-      ],
-      "source_urls": [
-        "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
-      ],
-      "declared_status": "reported",
-      "event_type": "general",
-      "event_label": "Information de marché à qualifier",
-      "event_time": "2026-12-16T12:01:03+00:00",
-      "first_seen_at": "2026-12-17T10:37:48.778781+00:00",
-      "last_seen_at": "2026-12-17T10:37:48.778781+00:00",
-      "freshness": {
-        "iso": "2026-12-16T12:01:03+00:00",
-        "hours": 22.61,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 66,
-        "level": "Assez élevé"
-      },
-      "impact": {
-        "score": 55,
-        "level": "Modéré"
-      },
-      "direction": "orientation indéterminée",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Information de marché à qualifier",
-      "article_ids": [
-        "feed_2755c2f98e083137",
-        "feed_39c3597fe3e27354"
-      ],
-      "article_count": 2,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 53,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_2755c2f98e083137",
-        "feed_39c3597fe3e27354"
-      ],
-      "headline_original": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "GENERAL_NEWS_NO_EXECUTION",
-        "watch": "CONTEXT_ONLY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
     }
   ],
   "event_core": {
     "build": "40.6.418",
     "schema": "atlas_news_event_core_v1",
     "unique_events": 120,
-    "articles": 129,
-    "clustered_articles": 9,
+    "articles": 127,
+    "clustered_articles": 7,
     "contract": "one real event = one operator story; articles = confirmations"
   },
   "translation_fr": {
@@ -18212,9 +18174,9 @@
     "build": "news-truth-2026-10-31",
     "events_scanned": 120,
     "category_counts": {
-      "GENERAL_NEWS_NO_EXECUTION": 111,
+      "GENERAL_NEWS_NO_EXECUTION": 112,
       "MULTI_STORY_DIGEST": 1,
-      "REPORTED_SECURITY_INCIDENT": 8
+      "REPORTED_SECURITY_INCIDENT": 7
     },
     "generated_from_canonical_news_only": true,
     "second_collector": false,
