@@ -6,8 +6,8 @@
   "provider_name": "Gold API + Yahoo Finance Futures + BCE",
   "bridge_required": false,
   "public_page_mode": "github_actions_archive_reader",
-  "last_attempt_at": "2026-12-22T11:30:19.517Z",
-  "last_success_at": "2026-12-22T11:30:19.517Z",
+  "last_attempt_at": "2026-12-22T19:16:11.073Z",
+  "last_success_at": "2026-12-22T19:16:11.073Z",
   "last_error": null,
   "assets_expected": 5,
   "assets_received": 5,
@@ -70,11 +70,11 @@
       "gold": 349,
       "silver": 349,
       "platinum": 348,
-      "palladium": 321,
+      "palladium": 324,
       "copper": 346
     },
-    "oldest_at": "2026-12-21T05:20:00.000Z",
-    "newest_at": "2026-12-22T11:20:49.000Z",
+    "oldest_at": "2026-12-21T13:10:00.000Z",
+    "newest_at": "2026-12-22T19:06:32.000Z",
     "interval": "5m",
     "window_hours": 24,
     "source_id": "yahoo_finance"
@@ -84,17 +84,17 @@
     "complete_24h": true,
     "file": "history/spot_48h.json",
     "snapshots": 7,
-    "oldest_at": "2026-12-20T14:29:44.579Z",
-    "newest_at": "2026-12-22T11:30:19.517Z",
-    "span_hours": 45.009705,
+    "oldest_at": "2026-12-20T20:00:47.051Z",
+    "newest_at": "2026-12-22T19:16:11.073Z",
+    "span_hours": 47.256673,
     "retention_hours": 48,
     "minimum_complete_hours": 20,
     "source_id": "gold_api"
   },
   "fx": {
     "pair": "USD/EUR",
-    "source_date": "2026-12-21",
-    "eur_per_usd": 0.933968431867003
+    "source_date": "2026-12-22",
+    "eur_per_usd": 0.9354536950420954
   },
   "fallback": {
     "last_valid_snapshot_preserved": false,
@@ -116,6 +116,6 @@
     "history_never_fabricated": true,
     "intraday_futures_and_current_spot_separated": true
   },
-  "updated_at": "2026-12-22T11:30:19.517Z",
+  "updated_at": "2026-12-22T19:16:11.073Z",
   "collector": "tools/collect_public_metals.py"
 }
