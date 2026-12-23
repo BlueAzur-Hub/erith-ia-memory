@@ -24,7 +24,7 @@ async function fetchUsdCoinbase(c,d,opt={}){
 }
 async function fetchUsd(c,d,opt={}){
  if(!c?.id)throw Error("actif absent");
- const p=Number(d||1),api=typeof atlasChartApiDays==="function"?atlasChartApiDays(p):(p===36500?"max":String(p));
+ const p=Number(d||1),api=typeof atlasChartApiDays==="function"?atlasChartApiDays(p):(p===36500?"max":String(p));\n const boot=typeof atlasGetStoredChartResult==="function"?atlasGetStoredChartResult(c,p,"coinbase","USD"):null;\n if(boot&&historicalUsdCertified(boot)&&!(typeof atlasChartNeedsRefresh==="function"&&atlasChartNeedsRefresh(boot,p))) return {...boot,source:"Cache navigateur · série Coinbase Exchange USD",sourceMode:"browser-cache",refreshWarning:"Disquette historique USD locale active"};
  const url=`https://api.coingecko.com/api/v3/coins/${encodeURIComponent(c.id)}/market_chart?vs_currency=usd&days=${encodeURIComponent(api)}&precision=full`;
  try{
   const payload=await atlasFetchJson(url,{signal:opt.signal||null,timeoutMs:Number(opt.timeoutMs||ATLAS_CHART_DIRECT_TIMEOUT_MS)}),series=atlasNormalizeChartPayload(payload),volumeSeries=atlasNormalizeVolumePayload(payload),integrity=atlasValidateChartSeries({c,days:p,prices:series,payload,sourceMode:"coingecko-direct",quoteCurrency:"USD",historySourceFamily:"coingecko",historyInstrument:"market_chart?vs_currency=usd"});
