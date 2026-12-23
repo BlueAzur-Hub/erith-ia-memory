@@ -1,6 +1,6 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-12-23T15:05:58Z",
+  "source_qualification_at_utc": "2026-12-23T15:44:55Z",
   "source_observation_date_utc": "2026-12-23",
   "forward_archive_dates_utc": [
     "2026-10-16",
@@ -95,12 +95,39 @@
         "venue": "Binance",
         "pair": "ALGOUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 9.31532,
-        "roundtrip_cost_pct_assumed": 0.29282
+        "spread_bps_at_snapshot": 9.42951,
+        "roundtrip_cost_pct_assumed": 0.29396
       },
       "detections_archived": 4,
       "j1_observed": 3,
       "j7_observed": 2,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "catizen",
+      "symbol": "CATI",
+      "name": "Catizen",
+      "group": "primary_research",
+      "movement_class": "momentum_24h_7d",
+      "rank_at_snapshot": 586,
+      "change24h_pct_at_snapshot": 11.83875,
+      "change7d_pct_at_snapshot": 28.8851,
+      "volume24h_aggregate_usd": 6753713,
+      "spot": {
+        "venue": "Binance",
+        "pair": "CATIUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 13.43183,
+        "roundtrip_cost_pct_assumed": 0.3686
+      },
+      "detections_archived": 1,
+      "j1_observed": 0,
+      "j7_observed": 0,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
@@ -122,41 +149,14 @@
         "venue": "Bitget",
         "pair": "DGAIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 3.74933,
-        "roundtrip_cost_pct_assumed": 0.23751
+        "spread_bps_at_snapshot": 0.01386,
+        "roundtrip_cost_pct_assumed": 0.20004
       },
       "detections_archived": 6,
       "j1_observed": 5,
       "j7_observed": 5,
       "risks_and_missing_evidence": [
         "token_contract_not_verified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "four",
-      "symbol": "FORM",
-      "name": "Four",
-      "group": "primary_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 387,
-      "change24h_pct_at_snapshot": 9.16283,
-      "change7d_pct_at_snapshot": -1.1747,
-      "volume24h_aggregate_usd": 6725546,
-      "spot": {
-        "venue": "Binance",
-        "pair": "FORMUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 15.76044,
-        "roundtrip_cost_pct_assumed": 0.36181
-      },
-      "detections_archived": 1,
-      "j1_observed": 0,
-      "j7_observed": 0,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -175,8 +175,8 @@
         "venue": "Binance",
         "pair": "JTOUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 12.84522,
-        "roundtrip_cost_pct_assumed": 0.32801
+        "spread_bps_at_snapshot": 6.43708,
+        "roundtrip_cost_pct_assumed": 0.27748
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -202,8 +202,8 @@
         "venue": "Bitget",
         "pair": "MAGMAUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 6.38084,
-        "roundtrip_cost_pct_assumed": 0.34809
+        "spread_bps_at_snapshot": 8.82266,
+        "roundtrip_cost_pct_assumed": 0.3826
       },
       "detections_archived": 17,
       "j1_observed": 15,
@@ -228,8 +228,8 @@
         "venue": "Bitget",
         "pair": "POWERUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 9.64928,
-        "roundtrip_cost_pct_assumed": 0.33813
+        "spread_bps_at_snapshot": 12.42324,
+        "roundtrip_cost_pct_assumed": 0.32533
       },
       "detections_archived": 4,
       "j1_observed": 2,
@@ -254,8 +254,8 @@
         "venue": "Bitget",
         "pair": "SKYAIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 6.20155,
-        "roundtrip_cost_pct_assumed": 0.26908
+        "spread_bps_at_snapshot": 3.79399,
+        "roundtrip_cost_pct_assumed": 0.24533
       },
       "detections_archived": 14,
       "j1_observed": 11,
@@ -281,8 +281,8 @@
         "venue": "Binance",
         "pair": "STRKUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 1.86689,
-        "roundtrip_cost_pct_assumed": 0.21853
+        "spread_bps_at_snapshot": 1.81406,
+        "roundtrip_cost_pct_assumed": 0.218
       },
       "detections_archived": 5,
       "j1_observed": 3,
@@ -308,8 +308,8 @@
         "venue": "Binance",
         "pair": "WUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 16.35323,
-        "roundtrip_cost_pct_assumed": 0.36297
+        "spread_bps_at_snapshot": 16.40689,
+        "roundtrip_cost_pct_assumed": 0.36351
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -335,8 +335,8 @@
         "venue": "Binance",
         "pair": "ZECUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 1.42704,
-        "roundtrip_cost_pct_assumed": 0.21414
+        "spread_bps_at_snapshot": 1.45254,
+        "roundtrip_cost_pct_assumed": 0.2144
       },
       "detections_archived": 6,
       "j1_observed": 5,
@@ -378,33 +378,6 @@
       "trade_authorized": false
     },
     {
-      "coin_id": "catizen",
-      "symbol": "CATI",
-      "name": "Catizen",
-      "group": "additional_spot_research",
-      "movement_class": "momentum_24h_7d",
-      "rank_at_snapshot": 586,
-      "change24h_pct_at_snapshot": 11.83875,
-      "change7d_pct_at_snapshot": 28.8851,
-      "volume24h_aggregate_usd": 6753713,
-      "spot": {
-        "venue": "Binance",
-        "pair": "CATIUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 16.2206,
-        "roundtrip_cost_pct_assumed": 0.37442
-      },
-      "detections_archived": 1,
-      "j1_observed": 0,
-      "j7_observed": 0,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
       "coin_id": "cea-industries-bstocks-tokenized-stock",
       "symbol": "BNCB",
       "name": "CEA Industries (bStocks Tokenized Stock)",
@@ -418,12 +391,39 @@
         "venue": "Binance",
         "pair": "BNCBUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 33.84095,
-        "roundtrip_cost_pct_assumed": 0.53706
+        "spread_bps_at_snapshot": 33.38898,
+        "roundtrip_cost_pct_assumed": 0.53257
       },
       "detections_archived": 2,
       "j1_observed": 0,
       "j7_observed": 1,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "four",
+      "symbol": "FORM",
+      "name": "Four",
+      "group": "additional_spot_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 387,
+      "change24h_pct_at_snapshot": 9.16283,
+      "change7d_pct_at_snapshot": -1.1747,
+      "volume24h_aggregate_usd": 6725546,
+      "spot": {
+        "venue": "Binance",
+        "pair": "FORMUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 23.63135,
+        "roundtrip_cost_pct_assumed": 0.43974
+      },
+      "detections_archived": 1,
+      "j1_observed": 0,
+      "j7_observed": 0,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
@@ -445,8 +445,8 @@
         "venue": "Binance",
         "pair": "INITUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 9.66806,
-        "roundtrip_cost_pct_assumed": 0.39507
+        "spread_bps_at_snapshot": 16.86205,
+        "roundtrip_cost_pct_assumed": 0.48278
       },
       "detections_archived": 12,
       "j1_observed": 11,
@@ -500,8 +500,8 @@
         "venue": "Binance",
         "pair": "SOMIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 18.34301,
-        "roundtrip_cost_pct_assumed": 0.39797
+        "spread_bps_at_snapshot": 24.8139,
+        "roundtrip_cost_pct_assumed": 0.44724
       },
       "detections_archived": 1,
       "j1_observed": 0,
