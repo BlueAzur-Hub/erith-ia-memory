@@ -25,7 +25,7 @@ btn.onclick=async()=>{
   let store={};try{store=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
   const savedAt=Date.now();
   const record={series,volumeSeries,source:"Coinbase Exchange Spot BTC/USD · disquette 40.6.722",originalSource:"Coinbase Exchange Spot BTC/USD · disquette 40.6.722",sourceFamily:"coinbase",currency:"USD",quoteCurrency:"USD",blocked:false,kind:"coinbase-direct-candles",sourceMode:"coinbase-direct-candles",originalSourceMode:"coinbase-direct-candles",historyInstrument:"BTC-USD",periodDays:1,apiDays:1,pointCount:series.length,generatedAt:new Date(last).toISOString(),savedAt};
-  store["bitcoin:1:coinbase:USD"]=record;
+  store["bitcoin:USD:coinbase:1"]=record;
   localStorage.setItem(KEY,JSON.stringify(store));
   say("OK · "+series.length+" points BTC-USD · "+coverage.toFixed(2)+" h\nCache local installé. Ouverture Administrator…");
   setTimeout(()=>location.href="./?bootstrap=40.6.722",1200);
