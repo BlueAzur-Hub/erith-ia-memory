@@ -727,6 +727,15 @@
       "cost_evaluable": 2,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-23|2026-12-23T20:05:43Z",
+      "qualified_at_utc": "2026-12-23T20:05:43Z",
+      "candidates": 20,
+      "okx_pairs": 7,
+      "cost_evaluable": 5,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -5119,6 +5128,25 @@
       "entry_investment_usdt": "99.999999996396",
       "net_sellable_qty": "4086.090114",
       "break_even_bid_rise_pct": 0.726,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "algorand|2026-12-23",
+      "coin_id": "algorand",
+      "symbol": "ALGO",
+      "pair": "ALGO-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-23T20:06:05Z",
+      "entry_bid_usdt": "0.10793",
+      "entry_ask_usdt": "0.10799",
+      "entry_investment_usdt": "99.99999999297918",
+      "net_sellable_qty": "923.239177",
+      "break_even_bid_rise_pct": 0.658,
       "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
       "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
       "contract_identity_proven": false,
