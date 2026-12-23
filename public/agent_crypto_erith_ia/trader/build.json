@@ -1,14 +1,14 @@
 {
-  "build": "40.6.720",
+  "build": "40.6.722",
   "surface": "trader",
-  "release": "TRADER ADMINISTRATOR 40.6.720 · STANDALONE AETHER TRUST · PAGE-RAM TOKEN · OKX PRIVATE READ ONLY",
-  "parent_trader_build": "40.6.719",
-  "administrator_base": "40.6.720",
+  "release": "TRADER ADMINISTRATOR 40.6.722 · CHART SOURCE FAILOVER · STANDALONE AETHER TRUST · PAGE-RAM TOKEN · OKX PRIVATE READ ONLY",
+  "parent_trader_build": "40.6.720",
+  "administrator_base": "40.6.722",
   "market_core": "38.15.11",
-  "published": false,
-  "status": "UPLOAD_READY_PENDING_FIREFOX",
+  "published": true,
+  "status": "PUBLISHED_PENDING_FIREFOX",
   "terrain_verified": false,
-  "operator_validation": "PENDING_FIREFOX_TRADER_STANDALONE_AUTH_40_6_720",
+  "operator_validation": "PENDING_FIREFOX_TRADER_40_6_722",
   "execution": "disabled",
   "real_orders": false,
   "architecture": {
@@ -25,7 +25,7 @@
     "trader_adapter": "trader/trader-runtime-mirror.js",
     "trader_adapter_role": "presentation filter only",
     "visible_runtime_surfaces": [
-      "Trader header: TRADER · 40.6.720 + Prix live Binance + theme Metal/Glass + Administrator arrow",
+      "Trader header: TRADER · 40.6.722 + Prix live Binance + theme Metal/Glass + Administrator arrow",
       "Minimum nav: Livecheck + Marché + Graphique + Aether dynamic status",
       "Native status lane: Relancer + Rafraîchir + Décision + Sources + Chronos",
       "Graphique + Lecture Technique: native fullscreen/F11 geometry",
@@ -617,5 +617,14 @@
     "real_orders": false,
     "withdrawals": false,
     "administrator_app_js_modified": false
+  },
+  "chart_source_failover_406722": {
+    "inherited_from": "administrator 40.6.722",
+    "runtime_owner": "administrator/js/graph-native-usd.js",
+    "primary": "CoinGecko USD",
+    "fallback": "Coinbase Exchange native USD candles",
+    "duplicated_trader_chart_owner": false,
+    "trader_code_changed": false,
+    "truth": "Trader inherits the exact Administrator runtime; version synchronized without duplicating graph logic."
   }
 }
