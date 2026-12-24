@@ -1,19 +1,19 @@
-# Seven Heaven — suivi public BTC : 2026-12-24T11:46:40Z
+# Seven Heaven — suivi public BTC : 2026-12-24T19:00:39Z
 
 **Statut : DEGRADED_OR_UNVERIFIED** — lecture seule, couverture partielle documentée, aucune exécution réelle.
 
-Fenêtre UTC : 2026-12-23T11:46:40Z au 2026-12-24T11:46:40Z.
+Fenêtre UTC : 2026-12-23T19:00:39Z au 2026-12-24T19:00:39Z.
 
 ## Santé et provenance
 
-- **OKX Spot BTC-USDC 1H** : 23 bougies clôturées dans cette fenêtre ; dernière bougie 2026-12-24T10:00:00Z ; source fraîche : OUI.
-- **Liquidations dérivées** : 49 messages observés dans les archives ; 12 fenêtres de connexion par fournisseur (les périodes sans connexion sont inconnues, **pas des liquidations nulles**).
-- **Actualités de l'Interface** : 7 événements BTC ; relevé source 2026-12-24T09:28:13.832013+00:00.
+- **OKX Spot BTC-USDC 1H** : 23 bougies clôturées dans cette fenêtre ; dernière bougie 2026-12-24T18:00:00Z ; source fraîche : OUI.
+- **Liquidations dérivées** : 32 messages observés dans les archives ; 12 fenêtres de connexion par fournisseur (les périodes sans connexion sont inconnues, **pas des liquidations nulles**).
+- **Actualités de l'Interface** : 9 événements BTC ; relevé source 2026-12-24T16:52:57.343200+00:00.
 
 | Source dérivés | Messages observés | Fenêtres de connexion |
 |---|---:|---:|
-| bybit | 20 | 4 |
-| binance | 19 | 4 |
+| bybit | 8 | 4 |
+| binance | 14 | 4 |
 | okx | 10 | 4 |
 
 ## Interprétation autorisée
@@ -26,23 +26,23 @@ Les montants OKX en contrats ne sont pas convertis en USDT sans multiplicateur v
 
 | UTC | Ouverture (USDC) | Clôture (USDC) | Volume Spot BTC | Messages de liquidations observés | Couverture |
 |---|---:|---:|---:|---:|---|
-| 2026-12-23T23:00:00Z | 47010.7 | 46999.3 | 9.45898323 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-24T00:00:00Z | 47013.6 | 46979.1 | 24.49662265 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-24T01:00:00Z | 46971.8 | 47075.3 | 7.96265823 | 0 | SAMPLED_WITH_GAPS |
-| 2026-12-24T02:00:00Z | 47067.9 | 47130.5 | 10.80847132 | 14 | SAMPLED_WITH_GAPS |
-| 2026-12-24T03:00:00Z | 47130.2 | 47119.4 | 8.12955479 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-24T04:00:00Z | 47126.9 | 47166.6 | 5.63258878 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-24T05:00:00Z | 47152.3 | 47699.1 | 84.65472735 | 0 | NO_DOCUMENTED_OBSERVATION |
-| 2026-12-24T06:00:00Z | 47697 | 47585.9 | 38.00632321 | 0 | NO_DOCUMENTED_OBSERVATION |
 | 2026-12-24T07:00:00Z | 47579.7 | 47772.1 | 62.87427586 | 0 | NO_DOCUMENTED_OBSERVATION |
 | 2026-12-24T08:00:00Z | 47772.2 | 48045.6 | 119.56121246 | 0 | SAMPLED_WITH_GAPS |
 | 2026-12-24T09:00:00Z | 48045.7 | 48208.7 | 36.62165889 | 0 | SAMPLED_WITH_GAPS |
 | 2026-12-24T10:00:00Z | 48205.1 | 48192.7 | 21.69685133 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-24T11:00:00Z | 48193.4 | 48280.1 | 25.28307228 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-24T12:00:00Z | 48282 | 48470.2 | 34.79610358 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-24T13:00:00Z | 48465.5 | 48547.1 | 35.6932945 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-24T14:00:00Z | 48547.1 | 49015.9 | 167.5191453 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-24T15:00:00Z | 49015.4 | 49333.7 | 221.23885408 | 5 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-24T16:00:00Z | 49350.1 | 49773.7 | 199.78727851 | 10 | SAMPLED_WITH_GAPS |
+| 2026-12-24T17:00:00Z | 49772.8 | 49575.3 | 87.06211365 | 0 | NO_DOCUMENTED_OBSERVATION |
+| 2026-12-24T18:00:00Z | 49575.9 | 48668.2 | 174.4578767 | 0 | NO_DOCUMENTED_OBSERVATION |
 
 ## Étude de stratégie — structure EMA 5/13/34 (observation, pas backtest)
 
-- Source : OKX Spot BTC-USDC 1H ; 71 bougies consécutives du 2026-12-21T12:00:00Z au 2026-12-24T10:00:00Z.
-- Dernière clôture : 48192.7 USDC/BTC ; EMA 5 : 47975.88 ; EMA 13 : 47605.61 ; EMA 34 : 47128.64 USDC.
+- Source : OKX Spot BTC-USDC 1H ; 71 bougies consécutives du 2026-12-21T20:00:00Z au 2026-12-24T18:00:00Z.
+- Dernière clôture : 48668.2 USDC/BTC ; EMA 5 : 49076.48 ; EMA 13 : 48634.32 ; EMA 34 : 47806.81 USDC.
 - Structure horaire observée : **ALIGNEMENT_HAUSSIER_HORAIRE**.
 - **Stratégie Swing Trading NON validée** : cet échantillon horaire ne démontre ni rentabilité, ni règles de sortie, ni tenue sur plusieurs jours. Aucun conseil d'achat ou de vente.
 
