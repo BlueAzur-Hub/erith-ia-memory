@@ -1,7 +1,7 @@
 {
   "schema": "erith.radar.top50-retrospective-review.v1",
   "record_kind": "retrospective_descriptive_check_not_paper_trades",
-  "latest_archive_day_utc": "2026-12-24",
+  "latest_archive_day_utc": "2026-12-25",
   "archive_days_scanned": 60,
   "selection_scope": "Top50 historical daily snapshots only; separate criteria from prospective Top1000",
   "selection_filters": {
@@ -15,23 +15,6 @@
   "trade_executions_recorded": false,
   "note": "Pure retrospective, with possible selection and survivorship bias. Only an exact future dated public snapshot with the same asset id is compared; missing is null, not zero.",
   "observations": [
-    {
-      "id": "quant-network",
-      "symbol": "QNT",
-      "rank": 36,
-      "observed_at": "2026-10-26T20:31:21.738Z",
-      "price_usd": 201.87514606419774,
-      "change24h_pct": 4.85671,
-      "change7d_pct": 4.5526,
-      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
-      "future_7d_date": "2026-11-02",
-      "observed_followup_at": "2026-11-02T23:34:38.915Z",
-      "observed_followup_price_usd": 194.0439652519642,
-      "followup_change_pct": -3.88,
-      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
-      "source_path": "data/history/2026-10-26.jsonl",
-      "followup_source_path": "data/history/2026-11-02.jsonl"
-    },
     {
       "id": "bitway",
       "symbol": "BTW",
@@ -1028,12 +1011,12 @@
       "change7d_pct": 17.5434,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-25",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-25T13:54:22.982Z",
+      "observed_followup_price_usd": 4.491725992607924,
+      "followup_change_pct": 1.38,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-18.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-25.jsonl"
     },
     {
       "id": "quant-network",
@@ -1045,12 +1028,12 @@
       "change7d_pct": 7.6943,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-25",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-25T13:54:22.982Z",
+      "observed_followup_price_usd": 120.8314319868731,
+      "followup_change_pct": -1.64,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-18.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-25.jsonl"
     },
     {
       "id": "hyperliquid",
@@ -1062,12 +1045,12 @@
       "change7d_pct": 12.2382,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-25",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-25T13:54:22.982Z",
+      "observed_followup_price_usd": 69.4330197766157,
+      "followup_change_pct": 4.63,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-18.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-25.jsonl"
     },
     {
       "id": "sui",
@@ -1079,12 +1062,12 @@
       "change7d_pct": 3.2045,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-25",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-25T13:54:22.982Z",
+      "observed_followup_price_usd": 0.5922493149442579,
+      "followup_change_pct": 0.04,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-18.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-25.jsonl"
     },
     {
       "id": "ethereum",
@@ -1096,12 +1079,12 @@
       "change7d_pct": 6.3025,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-25",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-25T13:54:22.982Z",
+      "observed_followup_price_usd": 1588.3295237473951,
+      "followup_change_pct": 4.11,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-18.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-25.jsonl"
     },
     {
       "id": "ethena",
@@ -1305,6 +1288,23 @@
       "followup_change_pct": null,
       "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
       "source_path": "data/history/2026-12-24.jsonl",
+      "followup_source_path": null
+    },
+    {
+      "id": "zcash",
+      "symbol": "ZEC",
+      "rank": 11,
+      "observed_at": "2026-12-25T13:54:22.982Z",
+      "price_usd": 808.1223436627662,
+      "change24h_pct": 6.39158,
+      "change7d_pct": 28.0941,
+      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
+      "future_7d_date": "2027-01-01",
+      "observed_followup_at": null,
+      "observed_followup_price_usd": null,
+      "followup_change_pct": null,
+      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "source_path": "data/history/2026-12-25.jsonl",
       "followup_source_path": null
     }
   ]
