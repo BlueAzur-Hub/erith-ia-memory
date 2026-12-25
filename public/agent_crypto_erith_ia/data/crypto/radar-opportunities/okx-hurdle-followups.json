@@ -736,6 +736,15 @@
       "cost_evaluable": 5,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-25|2026-12-25T00:36:26Z",
+      "qualified_at_utc": "2026-12-25T00:36:26Z",
+      "candidates": 20,
+      "okx_pairs": 11,
+      "cost_evaluable": 5,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -5091,6 +5100,19 @@
           "bid_depth_proven_for_hypothetical_size": true,
           "window": "24h",
           "elapsed_hours": 30.65
+        },
+        {
+          "observed_at_utc": "2026-12-25T00:36:49Z",
+          "observed_bid_usdt": "805.78",
+          "observed_bid_change_pct": 4.6834,
+          "status": "INSUFFICIENT_BEST_BID_DEPTH",
+          "real_orders": 0,
+          "orders_enabled": false,
+          "execution_proven": false,
+          "liquidity_at_other_levels_unknown": true,
+          "hypothetical_pnl_usdt": null,
+          "window": "48h",
+          "elapsed_hours": 47.92
         }
       ]
     },
@@ -5126,6 +5148,19 @@
           "bid_depth_proven_for_hypothetical_size": true,
           "window": "24h",
           "elapsed_hours": 30.65
+        },
+        {
+          "observed_at_utc": "2026-12-25T00:36:49Z",
+          "observed_bid_usdt": "0.06594",
+          "observed_bid_change_pct": 19.5214,
+          "status": "INSUFFICIENT_BEST_BID_DEPTH",
+          "real_orders": 0,
+          "orders_enabled": false,
+          "execution_proven": false,
+          "liquidity_at_other_levels_unknown": true,
+          "hypothetical_pnl_usdt": null,
+          "window": "48h",
+          "elapsed_hours": 47.92
         }
       ]
     },
@@ -5233,6 +5268,101 @@
           "elapsed_hours": 23.39
         }
       ]
+    },
+    {
+      "id": "hedera-hashgraph|2026-12-25",
+      "coin_id": "hedera-hashgraph",
+      "symbol": "HBAR",
+      "pair": "HBAR-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-25T00:36:49Z",
+      "entry_bid_usdt": "0.04781",
+      "entry_ask_usdt": "0.04783",
+      "entry_investment_usdt": "99.999999965334",
+      "net_sellable_qty": "2084.478335",
+      "break_even_bid_rise_pct": 0.6442,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "gala|2026-12-25",
+      "coin_id": "gala",
+      "symbol": "GALA",
+      "pair": "GALA-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-25T00:36:49Z",
+      "entry_bid_usdt": "0.000962",
+      "entry_ask_usdt": "0.000964",
+      "entry_investment_usdt": "99.999999999133464",
+      "net_sellable_qty": "103423.857677",
+      "break_even_bid_rise_pct": 0.8113,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "notcoin|2026-12-25",
+      "coin_id": "notcoin",
+      "symbol": "NOT",
+      "pair": "NOT-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-25T00:36:49Z",
+      "entry_bid_usdt": "0.0002821",
+      "entry_ask_usdt": "0.0002824",
+      "entry_investment_usdt": "99.99998669184",
+      "net_sellable_qty": "353047.3",
+      "break_even_bid_rise_pct": 0.7091,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "catizen|2026-12-25",
+      "coin_id": "catizen",
+      "symbol": "CATI",
+      "pair": "CATI-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-25T00:36:49Z",
+      "entry_bid_usdt": "0.04302",
+      "entry_ask_usdt": "0.04313",
+      "entry_investment_usdt": "99.9998326644",
+      "net_sellable_qty": "2311.62",
+      "break_even_bid_rise_pct": 0.8596,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "immutable-x|2026-12-25",
+      "coin_id": "immutable-x",
+      "symbol": "IMX",
+      "pair": "IMX-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-25T00:36:49Z",
+      "entry_bid_usdt": "0.07219",
+      "entry_ask_usdt": "0.07226",
+      "entry_investment_usdt": "99.99999996978288",
+      "net_sellable_qty": "1379.748114",
+      "break_even_bid_rise_pct": 0.6997,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
     }
   ]
 }
