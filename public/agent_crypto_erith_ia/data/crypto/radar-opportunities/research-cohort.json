@@ -1,6 +1,6 @@
 {
   "schema": "erith.radar.research-cohort.v1",
-  "source_qualification_at_utc": "2026-12-25T15:40:24Z",
+  "source_qualification_at_utc": "2026-12-25T20:00:35Z",
   "source_observation_date_utc": "2026-12-25",
   "forward_archive_dates_utc": [
     "2026-10-16",
@@ -97,8 +97,8 @@
         "venue": "Binance",
         "pair": "CATIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 6.50724,
-        "roundtrip_cost_pct_assumed": 0.26575
+        "spread_bps_at_snapshot": 4.65441,
+        "roundtrip_cost_pct_assumed": 0.26506
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -124,14 +124,41 @@
         "venue": "Bitget",
         "pair": "GWEIUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 7.64324,
-        "roundtrip_cost_pct_assumed": 0.32491
+        "spread_bps_at_snapshot": 10.2494,
+        "roundtrip_cost_pct_assumed": 0.32918
       },
       "detections_archived": 5,
       "j1_observed": 4,
       "j7_observed": 3,
       "risks_and_missing_evidence": [
         "token_contract_not_verified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "gala",
+      "symbol": "GALA",
+      "name": "GALA",
+      "group": "primary_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 364,
+      "change24h_pct_at_snapshot": 18.91141,
+      "change7d_pct_at_snapshot": -11.7139,
+      "volume24h_aggregate_usd": 49193787,
+      "spot": {
+        "venue": "Binance",
+        "pair": "GALAUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 11.17943,
+        "roundtrip_cost_pct_assumed": 0.31655
+      },
+      "detections_archived": 2,
+      "j1_observed": 1,
+      "j7_observed": 1,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "book_time_unverified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -150,8 +177,8 @@
         "venue": "Binance",
         "pair": "HBARUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 2.12427,
-        "roundtrip_cost_pct_assumed": 0.2211
+        "spread_bps_at_snapshot": 2.12022,
+        "roundtrip_cost_pct_assumed": 0.22106
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -177,8 +204,8 @@
         "venue": "Binance",
         "pair": "IMXUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.84083,
-        "roundtrip_cost_pct_assumed": 0.33794
+        "spread_bps_at_snapshot": 13.8217,
+        "roundtrip_cost_pct_assumed": 0.33775
       },
       "detections_archived": 1,
       "j1_observed": 0,
@@ -204,8 +231,8 @@
         "venue": "OKX",
         "pair": "LIT-USDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 6.17043,
-        "roundtrip_cost_pct_assumed": 0.26146
+        "spread_bps_at_snapshot": 6.09224,
+        "roundtrip_cost_pct_assumed": 0.26068
       },
       "detections_archived": 8,
       "j1_observed": 7,
@@ -230,8 +257,8 @@
         "venue": "Bitget",
         "pair": "BIRBUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 13.48739,
-        "roundtrip_cost_pct_assumed": 0.33917
+        "spread_bps_at_snapshot": 8.62523,
+        "roundtrip_cost_pct_assumed": 0.29808
       },
       "detections_archived": 4,
       "j1_observed": 3,
@@ -256,8 +283,8 @@
         "venue": "Binance",
         "pair": "PUMPUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 3.24939,
-        "roundtrip_cost_pct_assumed": 0.25834
+        "spread_bps_at_snapshot": 3.22841,
+        "roundtrip_cost_pct_assumed": 0.23211
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -283,8 +310,8 @@
         "venue": "Binance",
         "pair": "STRKUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 1.6193,
-        "roundtrip_cost_pct_assumed": 0.23048
+        "spread_bps_at_snapshot": 1.62483,
+        "roundtrip_cost_pct_assumed": 0.24032
       },
       "detections_archived": 6,
       "j1_observed": 4,
@@ -310,39 +337,12 @@
         "venue": "Binance",
         "pair": "ZECUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 1.25478,
-        "roundtrip_cost_pct_assumed": 0.21242
+        "spread_bps_at_snapshot": 1.24463,
+        "roundtrip_cost_pct_assumed": 0.21232
       },
       "detections_archived": 7,
       "j1_observed": 6,
       "j7_observed": 4,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "zero-gravity",
-      "symbol": "0G",
-      "name": "0G",
-      "group": "primary_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 468,
-      "change24h_pct_at_snapshot": 6.89733,
-      "change7d_pct_at_snapshot": -3.2784,
-      "volume24h_aggregate_usd": 4804343,
-      "spot": {
-        "venue": "Binance",
-        "pair": "0GUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 13.76462,
-        "roundtrip_cost_pct_assumed": 0.33718
-      },
-      "detections_archived": 5,
-      "j1_observed": 3,
-      "j7_observed": 3,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
@@ -364,41 +364,14 @@
         "venue": "Bitget",
         "pair": "BRUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 21.40346,
-        "roundtrip_cost_pct_assumed": 0.42191
+        "spread_bps_at_snapshot": 18.42752,
+        "roundtrip_cost_pct_assumed": 0.40028
       },
       "detections_archived": 12,
       "j1_observed": 10,
       "j7_observed": 9,
       "risks_and_missing_evidence": [
         "token_contract_not_verified"
-      ],
-      "identity_certified": false,
-      "trade_authorized": false
-    },
-    {
-      "coin_id": "gala",
-      "symbol": "GALA",
-      "name": "GALA",
-      "group": "additional_spot_research",
-      "movement_class": "rebound_24h_only",
-      "rank_at_snapshot": 364,
-      "change24h_pct_at_snapshot": 18.91141,
-      "change7d_pct_at_snapshot": -11.7139,
-      "volume24h_aggregate_usd": 49193787,
-      "spot": {
-        "venue": "Binance",
-        "pair": "GALAUSDT",
-        "quote": "USDT",
-        "spread_bps_at_snapshot": 21.55172,
-        "roundtrip_cost_pct_assumed": 0.41475
-      },
-      "detections_archived": 2,
-      "j1_observed": 1,
-      "j7_observed": 1,
-      "risks_and_missing_evidence": [
-        "token_contract_not_verified",
-        "book_time_unverified"
       ],
       "identity_certified": false,
       "trade_authorized": false
@@ -417,8 +390,8 @@
         "venue": "Binance",
         "pair": "ZROUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 16.01281,
-        "roundtrip_cost_pct_assumed": 0.35958
+        "spread_bps_at_snapshot": 16.11604,
+        "roundtrip_cost_pct_assumed": 0.36061
       },
       "detections_archived": 8,
       "j1_observed": 6,
@@ -444,8 +417,8 @@
         "venue": "Binance",
         "pair": "CKBUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 15.77287,
-        "roundtrip_cost_pct_assumed": 0.35719
+        "spread_bps_at_snapshot": 15.78532,
+        "roundtrip_cost_pct_assumed": 0.35731
       },
       "detections_archived": 3,
       "j1_observed": 2,
@@ -471,8 +444,8 @@
         "venue": "Binance",
         "pair": "NOTUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 35.14938,
-        "roundtrip_cost_pct_assumed": 0.55008
+        "spread_bps_at_snapshot": 35.02627,
+        "roundtrip_cost_pct_assumed": 0.54885
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -498,8 +471,8 @@
         "venue": "Binance",
         "pair": "POWRUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 44.05286,
-        "roundtrip_cost_pct_assumed": 0.63858
+        "spread_bps_at_snapshot": 21.71553,
+        "roundtrip_cost_pct_assumed": 0.41639
       },
       "detections_archived": 2,
       "j1_observed": 1,
@@ -507,7 +480,6 @@
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "extreme_24h_move",
-        "high_hypothetical_cost",
         "book_time_unverified"
       ],
       "identity_certified": false,
@@ -527,12 +499,39 @@
         "venue": "Binance",
         "pair": "AUSDT",
         "quote": "USDT",
-        "spread_bps_at_snapshot": 17.71479,
-        "roundtrip_cost_pct_assumed": 0.50472
+        "spread_bps_at_snapshot": 17.49781,
+        "roundtrip_cost_pct_assumed": 0.37438
       },
       "detections_archived": 3,
       "j1_observed": 2,
       "j7_observed": 2,
+      "risks_and_missing_evidence": [
+        "token_contract_not_verified",
+        "book_time_unverified"
+      ],
+      "identity_certified": false,
+      "trade_authorized": false
+    },
+    {
+      "coin_id": "zero-gravity",
+      "symbol": "0G",
+      "name": "0G",
+      "group": "additional_spot_research",
+      "movement_class": "rebound_24h_only",
+      "rank_at_snapshot": 468,
+      "change24h_pct_at_snapshot": 6.89733,
+      "change7d_pct_at_snapshot": -3.2784,
+      "volume24h_aggregate_usd": 4804343,
+      "spot": {
+        "venue": "Binance",
+        "pair": "0GUSDT",
+        "quote": "USDT",
+        "spread_bps_at_snapshot": 13.7836,
+        "roundtrip_cost_pct_assumed": 0.46106
+      },
+      "detections_archived": 5,
+      "j1_observed": 3,
+      "j7_observed": 3,
       "risks_and_missing_evidence": [
         "token_contract_not_verified",
         "book_time_unverified"
