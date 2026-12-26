@@ -1934,6 +1934,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-26",
+      "date_utc": "2026-12-26",
+      "first_seen_at_utc": "2026-12-26T06:26:13.464Z",
+      "source_times_utc": [
+        "2026-12-26T05:48:55.716Z",
+        "2026-12-26T05:48:36.859Z"
+      ],
+      "universe_eligible": 300,
+      "policy_matches": 8,
+      "selected": [
+        {
+          "coin_id": "cap-4",
+          "symbol": "CAP",
+          "source_at_utc": "2026-12-26T05:48:55.716Z",
+          "rank": 183,
+          "price_usd": 0.10710856296415197
+        },
+        {
+          "coin_id": "celium",
+          "symbol": "SN51",
+          "source_at_utc": "2026-12-26T05:48:55.716Z",
+          "rank": 210,
+          "price_usd": 20.537434106230073
+        },
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "source_at_utc": "2026-12-26T05:48:55.716Z",
+          "rank": 184,
+          "price_usd": 0.1309470770195547
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -4232,6 +4267,27 @@
       "sha256": "087a9858d805c1df3fa98c74958d7d94e7ee904abb208d18b470986fa7ed2e72",
       "recorded_at_utc": "2026-12-25T18:55:30.581Z",
       "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-24",
+      "file": "observations/2026-12-26T062613464Z--2026-12-24.json",
+      "sha256": "097bdd35912f7e931459ebb29b19d027ede79af3b810b83d472f23526c9e02f9",
+      "recorded_at_utc": "2026-12-26T06:26:13.464Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-25",
+      "file": "observations/2026-12-26T062613464Z--2026-12-25.json",
+      "sha256": "10d14b7d958482b42ecc636fa608bbe5c952c06ed46dcbb98e5a0c797bd5c5ab",
+      "recorded_at_utc": "2026-12-26T06:26:13.464Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-26",
+      "file": "observations/2026-12-26T062613464Z--2026-12-26.json",
+      "sha256": "db24cae58740c90b89c3a88c6d5e0dfe03e6c4c90263fb9e76b78c6ce0c37f3c",
+      "recorded_at_utc": "2026-12-26T06:26:13.464Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
 }
