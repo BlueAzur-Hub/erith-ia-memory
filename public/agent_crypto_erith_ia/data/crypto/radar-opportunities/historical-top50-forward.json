@@ -1,7 +1,7 @@
 {
   "schema": "erith.radar.top50-retrospective-review.v1",
   "record_kind": "retrospective_descriptive_check_not_paper_trades",
-  "latest_archive_day_utc": "2026-12-26",
+  "latest_archive_day_utc": "2026-12-27",
   "archive_days_scanned": 60,
   "selection_scope": "Top50 historical daily snapshots only; separate criteria from prospective Top1000",
   "selection_filters": {
@@ -15,23 +15,6 @@
   "trade_executions_recorded": false,
   "note": "Pure retrospective, with possible selection and survivorship bias. Only an exact future dated public snapshot with the same asset id is compared; missing is null, not zero.",
   "observations": [
-    {
-      "id": "pepe",
-      "symbol": "PEPE",
-      "rank": 48,
-      "observed_at": "2026-10-28T21:41:06.490Z",
-      "price_usd": 0.000005048983817040276,
-      "change24h_pct": 10.62249,
-      "change7d_pct": 7.4718,
-      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
-      "future_7d_date": "2026-11-04",
-      "observed_followup_at": "2026-11-04T23:42:48.894Z",
-      "observed_followup_price_usd": 0.000004996757317106377,
-      "followup_change_pct": -1.03,
-      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
-      "source_path": "data/history/2026-10-28.jsonl",
-      "followup_source_path": "data/history/2026-11-04.jsonl"
-    },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
@@ -1062,12 +1045,12 @@
       "change7d_pct": 33.1449,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2026-12-27",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2026-12-27T08:53:53.747Z",
+      "observed_followup_price_usd": 33.40636908968547,
+      "followup_change_pct": 6.49,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-20.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2026-12-27.jsonl"
     },
     {
       "id": "zcash",
@@ -1271,6 +1254,40 @@
       "followup_change_pct": null,
       "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
       "source_path": "data/history/2026-12-26.jsonl",
+      "followup_source_path": null
+    },
+    {
+      "id": "bittensor",
+      "symbol": "TAO",
+      "rank": 37,
+      "observed_at": "2026-12-27T08:53:53.747Z",
+      "price_usd": 184.58299198601193,
+      "change24h_pct": 7.34586,
+      "change7d_pct": 4.7282,
+      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
+      "future_7d_date": "2027-01-03",
+      "observed_followup_at": null,
+      "observed_followup_price_usd": null,
+      "followup_change_pct": null,
+      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "source_path": "data/history/2026-12-27.jsonl",
+      "followup_source_path": null
+    },
+    {
+      "id": "uniswap",
+      "symbol": "UNI",
+      "rank": 28,
+      "observed_at": "2026-12-27T08:53:53.747Z",
+      "price_usd": 4.687906959189499,
+      "change24h_pct": 6.69083,
+      "change7d_pct": 2.7009,
+      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
+      "future_7d_date": "2027-01-03",
+      "observed_followup_at": null,
+      "observed_followup_price_usd": null,
+      "followup_change_pct": null,
+      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "source_path": "data/history/2026-12-27.jsonl",
       "followup_source_path": null
     }
   ]
