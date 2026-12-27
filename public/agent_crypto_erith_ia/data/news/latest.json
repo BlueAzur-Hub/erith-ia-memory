@@ -1,7 +1,7 @@
 {
   "schema": "atlas_news_sentinel_world_to_market_v1",
   "version": "V1.1-alpha.26.47.6",
-  "generated_at": "2026-12-27T00:08:32.715946+00:00",
+  "generated_at": "2026-12-27T06:38:59.301039+00:00",
   "status": "ok",
   "observation_only": true,
   "archive_only": true,
@@ -11,8 +11,8 @@
   "causal_claim": false,
   "message": "Flux mondial et crypto filtré par pertinence marché. Aucun conseil financier, aucun ordre automatique.",
   "summary": {
-    "events_24h": 6,
-    "operator_eligible_24h": 6,
+    "events_24h": 5,
+    "operator_eligible_24h": 5,
     "context_only_24h": 0,
     "critical_24h": 2,
     "strong_24h": 0,
@@ -23,8 +23,8 @@
     "decision": "Surveillance renforcée",
     "driver_coverage": {
       "macro_liquidity": {
-        "events_72h": 2,
-        "distinct_sources": 2
+        "events_72h": 1,
+        "distinct_sources": 1
       },
       "institutional_flows": {
         "events_72h": 3,
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched_count": 50,
       "qualified_count": 5,
-      "latency_ms": 162,
+      "latency_ms": 145,
       "error": null
     },
     {
@@ -70,7 +70,7 @@
       "status": "ok",
       "fetched_count": 31,
       "qualified_count": 0,
-      "latency_ms": 145,
+      "latency_ms": 117,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "fetched_count": 10,
       "qualified_count": 10,
-      "latency_ms": 172,
+      "latency_ms": 148,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "fetched_count": 30,
       "qualified_count": 2,
-      "latency_ms": 389,
+      "latency_ms": 428,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "status": "ok",
       "fetched_count": 15,
       "qualified_count": 15,
-      "latency_ms": 134,
+      "latency_ms": 111,
       "error": null
     },
     {
@@ -114,7 +114,7 @@
       "status": "ok",
       "fetched_count": 30,
       "qualified_count": 27,
-      "latency_ms": 84,
+      "latency_ms": 253,
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "status": "ok",
       "fetched_count": 36,
       "qualified_count": 29,
-      "latency_ms": 234,
+      "latency_ms": 61,
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "status": "ok",
       "fetched_count": 15,
       "qualified_count": 6,
-      "latency_ms": 704,
+      "latency_ms": 501,
       "error": null
     },
     {
@@ -147,7 +147,7 @@
       "status": "ok",
       "fetched_count": 20,
       "qualified_count": 17,
-      "latency_ms": 170,
+      "latency_ms": 154,
       "error": null
     },
     {
@@ -158,7 +158,7 @@
       "status": "ok",
       "fetched_count": 24,
       "qualified_count": 2,
-      "latency_ms": 246,
+      "latency_ms": 142,
       "error": null
     },
     {
@@ -169,7 +169,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 286,
+      "latency_ms": 293,
       "error": null
     },
     {
@@ -180,7 +180,7 @@
       "status": "ok",
       "fetched_count": 7,
       "qualified_count": 6,
-      "latency_ms": 354,
+      "latency_ms": 347,
       "error": null
     },
     {
@@ -191,7 +191,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 344,
+      "latency_ms": 243,
       "error": null
     },
     {
@@ -202,7 +202,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 324,
+      "latency_ms": 307,
       "error": null
     },
     {
@@ -213,7 +213,7 @@
       "status": "ok",
       "fetched_count": 25,
       "qualified_count": 25,
-      "latency_ms": 219,
+      "latency_ms": 140,
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 123,
+      "latency_ms": 179,
       "error": null
     }
   ],
@@ -253,11 +253,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-25T08:44:07+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.636371+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.636371+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.660047+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.660047+00:00",
       "freshness": {
         "iso": "2026-12-25T08:44:07+00:00",
-        "hours": 39.41,
+        "hours": 45.91,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -719,11 +719,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-23T17:40:18+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.658808+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.658808+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.682081+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.682081+00:00",
       "freshness": {
         "iso": "2026-12-23T17:40:18+00:00",
-        "hours": 78.47,
+        "hours": 84.98,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1024,11 +1024,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-20T20:00:56+00:00",
-      "first_seen_at": "2026-12-27T00:08:32.202541+00:00",
-      "last_seen_at": "2026-12-27T00:08:32.202541+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.960034+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.960034+00:00",
       "freshness": {
         "iso": "2026-12-20T20:00:56+00:00",
-        "hours": 148.13,
+        "hours": 154.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1174,11 +1174,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-24T18:53:52+00:00",
-      "first_seen_at": "2026-12-27T00:08:32.198175+00:00",
-      "last_seen_at": "2026-12-27T00:08:32.198175+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.955792+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.955792+00:00",
       "freshness": {
         "iso": "2026-12-24T18:53:52+00:00",
-        "hours": 53.24,
+        "hours": 59.75,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1323,11 +1323,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-23T11:40:57+00:00",
-      "first_seen_at": "2026-12-27T00:08:32.200615+00:00",
-      "last_seen_at": "2026-12-27T00:08:32.200615+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.958166+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.958166+00:00",
       "freshness": {
         "iso": "2026-12-23T11:40:57+00:00",
-        "hours": 84.46,
+        "hours": 90.97,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1472,11 +1472,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-21T02:39:08+00:00",
-      "first_seen_at": "2026-12-27T00:08:32.199396+00:00",
-      "last_seen_at": "2026-12-27T00:08:32.199396+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.956983+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.956983+00:00",
       "freshness": {
         "iso": "2026-12-21T02:39:08+00:00",
-        "hours": 141.49,
+        "hours": 148.0,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2080,11 +2080,11 @@
       "event_type": "market_structure_regulation",
       "event_label": "Réglementation / structure de marché",
       "event_time": "2026-12-23T17:14:51+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.660044+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.660044+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.683360+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.683360+00:00",
       "freshness": {
         "iso": "2026-12-23T17:14:51+00:00",
-        "hours": 78.89,
+        "hours": 85.4,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2381,11 +2381,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T19:01:03+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.812256+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.812256+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.445709+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.445709+00:00",
       "freshness": {
         "iso": "2026-12-21T19:01:03+00:00",
-        "hours": 125.12,
+        "hours": 131.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2687,11 +2687,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-21T12:48:18+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.819972+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.819972+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.453415+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.453415+00:00",
       "freshness": {
         "iso": "2026-12-21T12:48:18+00:00",
-        "hours": 131.34,
+        "hours": 137.84,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2836,11 +2836,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-24T16:26:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.643535+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.643535+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.666984+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.666984+00:00",
       "freshness": {
         "iso": "2026-12-24T16:26:00+00:00",
-        "hours": 55.71,
+        "hours": 62.22,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2987,11 +2987,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-22T15:00:17+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.934093+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.934093+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.725874+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.725874+00:00",
       "freshness": {
         "iso": "2026-12-22T15:00:17+00:00",
-        "hours": 105.14,
+        "hours": 111.64,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -3136,11 +3136,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-21T16:52:41+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.857990+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.857990+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.608152+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.608152+00:00",
       "freshness": {
         "iso": "2026-12-21T16:52:41+00:00",
-        "hours": 127.26,
+        "hours": 133.77,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -3436,11 +3436,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-25T13:00:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.687143+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.687143+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.483312+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.483312+00:00",
       "freshness": {
         "iso": "2026-12-25T13:00:00+00:00",
-        "hours": 35.14,
+        "hours": 41.65,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -3583,11 +3583,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-22T12:56:57+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.808304+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.808304+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.441547+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.441547+00:00",
       "freshness": {
         "iso": "2026-12-22T12:56:57+00:00",
-        "hours": 107.19,
+        "hours": 113.7,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4026,11 +4026,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-24T09:08:08+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.648097+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.648097+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.672072+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.672072+00:00",
       "freshness": {
         "iso": "2026-12-24T09:08:08+00:00",
-        "hours": 63.01,
+        "hours": 69.51,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4176,12 +4176,12 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-26T18:00:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.622840+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.622840+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.647913+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.647913+00:00",
       "freshness": {
         "iso": "2026-12-26T18:00:00+00:00",
-        "hours": 6.14,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 12.65,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -4323,11 +4323,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-24T10:56:22+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.646683+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.646683+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.670731+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.670731+00:00",
       "freshness": {
         "iso": "2026-12-24T10:56:22+00:00",
-        "hours": 61.2,
+        "hours": 67.71,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4772,11 +4772,11 @@
       "event_type": "tokenomics",
       "event_label": "Tokenomics / unlock / burn",
       "event_time": "2026-12-21T14:28:41+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.814502+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.814502+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.447876+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.447876+00:00",
       "freshness": {
         "iso": "2026-12-21T14:28:41+00:00",
-        "hours": 129.66,
+        "hours": 136.17,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4922,11 +4922,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T19:01:02+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.799920+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.799920+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.432889+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.432889+00:00",
       "freshness": {
         "iso": "2026-12-22T19:01:02+00:00",
-        "hours": 101.12,
+        "hours": 107.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -5226,11 +5226,11 @@
       "event_type": "energy",
       "event_label": "Énergie / pétrole / matières premières",
       "event_time": "2026-12-25T18:01:02+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.776329+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.776329+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.410893+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.410893+00:00",
       "freshness": {
         "iso": "2026-12-25T18:01:02+00:00",
-        "hours": 30.12,
+        "hours": 36.63,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -5526,11 +5526,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-25T21:50:46+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.625566+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.625566+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.650590+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.650590+00:00",
       "freshness": {
         "iso": "2026-12-25T21:50:46+00:00",
-        "hours": 26.3,
+        "hours": 32.8,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -5974,11 +5974,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-25T06:45:19+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.695097+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.695097+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.494835+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.494835+00:00",
       "freshness": {
         "iso": "2026-12-25T06:45:19+00:00",
-        "hours": 41.39,
+        "hours": 47.89,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -6124,12 +6124,12 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-25T06:12:21+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.696923+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.696923+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.496620+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.496620+00:00",
       "freshness": {
         "iso": "2026-12-25T06:12:21+00:00",
-        "hours": 41.94,
-        "label": "Récente · moins de 48 h",
+        "hours": 48.44,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -6572,11 +6572,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-24T02:53:07+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.651438+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.651438+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.675436+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.675436+00:00",
       "freshness": {
         "iso": "2026-12-24T02:53:07+00:00",
-        "hours": 69.26,
+        "hours": 75.76,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6717,11 +6717,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-25T18:00:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.627651+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.627651+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.652526+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.652526+00:00",
       "freshness": {
         "iso": "2026-12-25T18:00:00+00:00",
-        "hours": 30.14,
+        "hours": 36.65,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -7164,11 +7164,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-23T20:01:02+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.789334+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.789334+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.422245+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.422245+00:00",
       "freshness": {
         "iso": "2026-12-23T20:01:02+00:00",
-        "hours": 76.12,
+        "hours": 82.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -7314,11 +7314,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-24T12:24:16+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.644953+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.644953+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.668997+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.668997+00:00",
       "freshness": {
         "iso": "2026-12-24T12:24:16+00:00",
-        "hours": 59.74,
+        "hours": 66.25,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -7915,11 +7915,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-25T13:31:41+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.632923+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.632923+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.656890+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.656890+00:00",
       "freshness": {
         "iso": "2026-12-25T13:31:41+00:00",
-        "hours": 34.61,
+        "hours": 41.12,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -8062,11 +8062,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-24T17:31:54+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.641703+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.641703+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.665255+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.665255+00:00",
       "freshness": {
         "iso": "2026-12-24T17:31:54+00:00",
-        "hours": 54.61,
+        "hours": 61.12,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -8937,11 +8937,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-20T15:01:04+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.824546+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.824546+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.459317+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.459317+00:00",
       "freshness": {
         "iso": "2026-12-20T15:01:04+00:00",
-        "hours": 153.12,
+        "hours": 159.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9082,11 +9082,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-26T12:00:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.624280+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.624280+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.649338+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.649338+00:00",
       "freshness": {
         "iso": "2026-12-26T12:00:00+00:00",
-        "hours": 12.14,
+        "hours": 18.65,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -9522,11 +9522,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-23T18:08:28+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.657527+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.657527+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.680827+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.680827+00:00",
       "freshness": {
         "iso": "2026-12-23T18:08:28+00:00",
-        "hours": 78.0,
+        "hours": 84.51,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9815,11 +9815,11 @@
       "event_type": "tokenomics",
       "event_label": "Tokenomics / unlock / burn",
       "event_time": "2026-12-22T13:06:49+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.806563+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.806563+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.439818+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.439818+00:00",
       "freshness": {
         "iso": "2026-12-22T13:06:49+00:00",
-        "hours": 107.03,
+        "hours": 113.54,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9962,11 +9962,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T11:30:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.691544+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.691544+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.491381+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.491381+00:00",
       "freshness": {
         "iso": "2026-12-25T11:30:00+00:00",
-        "hours": 36.64,
+        "hours": 43.15,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -10108,11 +10108,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T14:01:03+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.784179+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.784179+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.417567+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.417567+00:00",
       "freshness": {
         "iso": "2026-12-24T14:01:03+00:00",
-        "hours": 58.12,
+        "hours": 64.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -10556,11 +10556,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T13:33:38+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.631016+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.631016+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.655620+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.655620+00:00",
       "freshness": {
         "iso": "2026-12-25T13:33:38+00:00",
-        "hours": 34.58,
+        "hours": 41.09,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -10704,11 +10704,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T12:30:44+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.662719+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.662719+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.686359+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.686359+00:00",
       "freshness": {
         "iso": "2026-12-23T12:30:44+00:00",
-        "hours": 83.63,
+        "hours": 90.14,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -11303,12 +11303,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-26T17:30:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.672962+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.672962+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.471665+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.471665+00:00",
       "freshness": {
         "iso": "2026-12-26T17:30:00+00:00",
-        "hours": 6.64,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 13.15,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -11450,12 +11450,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-26T12:30:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.675517+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.675517+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.473744+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.473744+00:00",
       "freshness": {
         "iso": "2026-12-26T12:30:00+00:00",
-        "hours": 11.64,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 18.15,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -11598,11 +11598,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-26T02:00:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.678451+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.678451+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.476049+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.476049+00:00",
       "freshness": {
         "iso": "2026-12-26T02:00:00+00:00",
-        "hours": 22.14,
+        "hours": 28.65,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -11745,11 +11745,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T17:00:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.680784+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.680784+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.478399+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.478399+00:00",
       "freshness": {
         "iso": "2026-12-25T17:00:00+00:00",
-        "hours": 31.14,
+        "hours": 37.65,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -11893,11 +11893,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T14:24:30+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.685784+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.685784+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.481875+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.481875+00:00",
       "freshness": {
         "iso": "2026-12-25T14:24:30+00:00",
-        "hours": 33.73,
+        "hours": 40.24,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -12041,11 +12041,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T12:30:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.689487+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.689487+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.485326+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.485326+00:00",
       "freshness": {
         "iso": "2026-12-25T12:30:00+00:00",
-        "hours": 35.64,
+        "hours": 42.15,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -12188,11 +12188,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T13:17:43+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.701237+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.701237+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.498813+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.498813+00:00",
       "freshness": {
         "iso": "2026-12-24T13:17:43+00:00",
-        "hours": 58.85,
+        "hours": 65.35,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -12337,11 +12337,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T07:41:12+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.703261+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.703261+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.501015+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.501015+00:00",
       "freshness": {
         "iso": "2026-12-24T07:41:12+00:00",
-        "hours": 64.46,
+        "hours": 70.96,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14259,12 +14259,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-26T17:01:03+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.773556+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.773556+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.408221+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.408221+00:00",
       "freshness": {
         "iso": "2026-12-26T17:01:03+00:00",
-        "hours": 7.12,
-        "label": "Fraîche · moins de 12 h",
+        "hours": 13.63,
+        "label": "Récente · moins de 48 h",
         "inferred": false
       },
       "evidence": {
@@ -14404,11 +14404,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T16:04:58+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.629792+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.629792+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.654585+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.654585+00:00",
       "freshness": {
         "iso": "2026-12-25T16:04:58+00:00",
-        "hours": 32.06,
+        "hours": 38.57,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -14551,11 +14551,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T09:42:25+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.635302+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.635302+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.658973+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.658973+00:00",
       "freshness": {
         "iso": "2026-12-25T09:42:25+00:00",
-        "hours": 38.44,
+        "hours": 44.94,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -14698,11 +14698,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T16:01:02+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.781808+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.781808+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.415626+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.415626+00:00",
       "freshness": {
         "iso": "2026-12-24T16:01:02+00:00",
-        "hours": 56.12,
+        "hours": 62.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14846,11 +14846,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T21:01:03+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.786563+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.786563+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.420698+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.420698+00:00",
       "freshness": {
         "iso": "2026-12-23T21:01:03+00:00",
-        "hours": 75.12,
+        "hours": 81.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14994,11 +14994,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T12:40:51+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.794368+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.794368+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.427301+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.427301+00:00",
       "freshness": {
         "iso": "2026-12-23T12:40:51+00:00",
-        "hours": 83.46,
+        "hours": 89.97,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15141,11 +15141,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T11:00:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.666712+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.666712+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.690645+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.690645+00:00",
       "freshness": {
         "iso": "2026-12-23T11:00:00+00:00",
-        "hours": 85.14,
+        "hours": 91.65,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15288,11 +15288,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T10:43:50+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.797827+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.797827+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.430963+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.430963+00:00",
       "freshness": {
         "iso": "2026-12-23T10:43:50+00:00",
-        "hours": 85.41,
+        "hours": 91.92,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15436,11 +15436,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T09:38:14+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.669697+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.669697+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.693408+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.693408+00:00",
       "freshness": {
         "iso": "2026-12-23T09:38:14+00:00",
-        "hours": 86.5,
+        "hours": 93.01,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15584,11 +15584,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T15:18:13+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.804636+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.804636+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.437735+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.437735+00:00",
       "freshness": {
         "iso": "2026-12-22T15:18:13+00:00",
-        "hours": 104.84,
+        "hours": 111.35,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15879,11 +15879,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T13:35:36+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.816566+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.816566+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.449998+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.449998+00:00",
       "freshness": {
         "iso": "2026-12-21T13:35:36+00:00",
-        "hours": 130.55,
+        "hours": 137.06,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16026,11 +16026,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T13:27:48+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.818588+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.818588+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.452102+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.452102+00:00",
       "freshness": {
         "iso": "2026-12-21T13:27:48+00:00",
-        "hours": 130.68,
+        "hours": 137.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16173,11 +16173,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T10:37:09+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.821908+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.821908+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.456804+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.456804+00:00",
       "freshness": {
         "iso": "2026-12-21T10:37:09+00:00",
-        "hours": 133.52,
+        "hours": 140.03,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16323,11 +16323,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T09:37:58+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.693666+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.693666+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.493458+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.493458+00:00",
       "freshness": {
         "iso": "2026-12-25T09:37:58+00:00",
-        "hours": 38.51,
+        "hours": 45.02,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -16470,11 +16470,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T05:37:00+00:00",
-      "first_seen_at": "2026-12-27T00:08:32.196969+00:00",
-      "last_seen_at": "2026-12-27T00:08:32.196969+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.954582+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.954582+00:00",
       "freshness": {
         "iso": "2026-12-24T05:37:00+00:00",
-        "hours": 66.53,
+        "hours": 73.03,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16752,11 +16752,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-23T11:38:12+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.795847+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.795847+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.428992+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.428992+00:00",
       "freshness": {
         "iso": "2026-12-23T11:38:12+00:00",
-        "hours": 84.51,
+        "hours": 91.01,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16897,11 +16897,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T06:12:18+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.705292+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.705292+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.503177+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.503177+00:00",
       "freshness": {
         "iso": "2026-12-24T06:12:18+00:00",
-        "hours": 65.94,
+        "hours": 72.44,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17042,11 +17042,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T13:16:26+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.792108+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.792108+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.425004+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.425004+00:00",
       "freshness": {
         "iso": "2026-12-23T13:16:26+00:00",
-        "hours": 82.87,
+        "hours": 89.38,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17185,11 +17185,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T16:01:02+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.802623+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.802623+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.435778+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.435778+00:00",
       "freshness": {
         "iso": "2026-12-22T16:01:02+00:00",
-        "hours": 104.12,
+        "hours": 110.63,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17328,11 +17328,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T10:05:07+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.810299+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.810299+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.443488+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.443488+00:00",
       "freshness": {
         "iso": "2026-12-22T10:05:07+00:00",
-        "hours": 110.06,
+        "hours": 116.56,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17471,11 +17471,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T04:27:05+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.650134+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.650134+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.674127+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.674127+00:00",
       "freshness": {
         "iso": "2026-12-24T04:27:05+00:00",
-        "hours": 67.69,
+        "hours": 74.2,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17616,11 +17616,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T19:00:13+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.655719+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.655719+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.679400+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.679400+00:00",
       "freshness": {
         "iso": "2026-12-23T19:00:13+00:00",
-        "hours": 77.14,
+        "hours": 83.65,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17759,11 +17759,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T11:46:08+00:00",
-      "first_seen_at": "2026-12-27T00:08:31.664757+00:00",
-      "last_seen_at": "2026-12-27T00:08:31.664757+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.688494+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.688494+00:00",
       "freshness": {
         "iso": "2026-12-23T11:46:08+00:00",
-        "hours": 84.37,
+        "hours": 90.88,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17904,11 +17904,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T08:58:08+00:00",
-      "first_seen_at": "2026-12-27T00:08:32.204662+00:00",
-      "last_seen_at": "2026-12-27T00:08:32.204662+00:00",
+      "first_seen_at": "2026-12-27T06:38:58.962410+00:00",
+      "last_seen_at": "2026-12-27T06:38:58.962410+00:00",
       "freshness": {
         "iso": "2026-12-23T08:58:08+00:00",
-        "hours": 87.17,
+        "hours": 93.68,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17953,7 +17953,7 @@
         "feed_a9b66b82651f3f8d"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 5,
       "source_tier_label": "Agrégateur / découverte",
       "market_reaction": {
@@ -17974,6 +17974,9 @@
       "source_discovery_locale": "fr-FR",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_a9b66b82651f3f8d"
+      ],
       "headline_original": "Les prises de bénéfices effacent les gains du marché crypto liés aux recherches quantiques d’Anthropic - Traders Union",
       "language_original": "fr",
       "translation_contract_build": "40.4.291",
