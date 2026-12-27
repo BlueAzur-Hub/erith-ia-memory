@@ -1,7 +1,7 @@
 {
   "schema": "atlas_news_sentinel_world_to_market_v1",
   "version": "V1.1-alpha.26.47.6",
-  "generated_at": "2026-12-27T14:02:05.441330+00:00",
+  "generated_at": "2026-12-27T19:12:33.938143+00:00",
   "status": "ok",
   "observation_only": true,
   "archive_only": true,
@@ -11,24 +11,24 @@
   "causal_claim": false,
   "message": "Flux mondial et crypto filtré par pertinence marché. Aucun conseil financier, aucun ordre automatique.",
   "summary": {
-    "events_24h": 4,
-    "operator_eligible_24h": 4,
+    "events_24h": 3,
+    "operator_eligible_24h": 3,
     "context_only_24h": 0,
-    "critical_24h": 1,
+    "critical_24h": 0,
     "strong_24h": 0,
     "sources_ok": 16,
     "sources_total": 16,
     "sources_failed": 0,
-    "lead_event_id": "feed_ad43b1f757d01b7d",
-    "decision": "Surveillance renforcée",
+    "lead_event_id": "feed_9582e65e6ee1bfcb",
+    "decision": "Surveillance normale",
     "driver_coverage": {
       "macro_liquidity": {
         "events_72h": 0,
         "distinct_sources": 0
       },
       "institutional_flows": {
-        "events_72h": 3,
-        "distinct_sources": 2
+        "events_72h": 1,
+        "distinct_sources": 1
       },
       "regulation": {
         "events_72h": 3,
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched_count": 50,
       "qualified_count": 6,
-      "latency_ms": 60,
+      "latency_ms": 346,
       "error": null
     },
     {
@@ -68,9 +68,9 @@
       "group": "world",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "fetched_count": 25,
+      "fetched_count": 24,
       "qualified_count": 0,
-      "latency_ms": 31,
+      "latency_ms": 183,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "fetched_count": 10,
       "qualified_count": 10,
-      "latency_ms": 97,
+      "latency_ms": 141,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "fetched_count": 30,
       "qualified_count": 2,
-      "latency_ms": 345,
+      "latency_ms": 504,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "status": "ok",
       "fetched_count": 15,
       "qualified_count": 15,
-      "latency_ms": 48,
+      "latency_ms": 310,
       "error": null
     },
     {
@@ -113,8 +113,8 @@
       "url": "https://cointelegraph.com/rss",
       "status": "ok",
       "fetched_count": 30,
-      "qualified_count": 27,
-      "latency_ms": 207,
+      "qualified_count": 28,
+      "latency_ms": 171,
       "error": null
     },
     {
@@ -124,8 +124,8 @@
       "url": "https://decrypt.co/feed",
       "status": "ok",
       "fetched_count": 36,
-      "qualified_count": 29,
-      "latency_ms": 101,
+      "qualified_count": 28,
+      "latency_ms": 91,
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "status": "ok",
       "fetched_count": 15,
       "qualified_count": 6,
-      "latency_ms": 326,
+      "latency_ms": 673,
       "error": null
     },
     {
@@ -147,7 +147,7 @@
       "status": "ok",
       "fetched_count": 20,
       "qualified_count": 17,
-      "latency_ms": 133,
+      "latency_ms": 213,
       "error": null
     },
     {
@@ -158,7 +158,7 @@
       "status": "ok",
       "fetched_count": 24,
       "qualified_count": 0,
-      "latency_ms": 72,
+      "latency_ms": 209,
       "error": null
     },
     {
@@ -169,7 +169,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 222,
+      "latency_ms": 213,
       "error": null
     },
     {
@@ -180,7 +180,7 @@
       "status": "ok",
       "fetched_count": 6,
       "qualified_count": 5,
-      "latency_ms": 296,
+      "latency_ms": 363,
       "error": null
     },
     {
@@ -191,7 +191,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 242,
+      "latency_ms": 263,
       "error": null
     },
     {
@@ -202,7 +202,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 246,
+      "latency_ms": 233,
       "error": null
     },
     {
@@ -213,7 +213,7 @@
       "status": "ok",
       "fetched_count": 25,
       "qualified_count": 25,
-      "latency_ms": 241,
+      "latency_ms": 123,
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "status": "empty",
       "fetched_count": 0,
       "qualified_count": 0,
-      "latency_ms": 84,
+      "latency_ms": 155,
       "error": null
     }
   ],
@@ -253,11 +253,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-25T08:44:07+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.907152+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.907152+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.865376+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.865376+00:00",
       "freshness": {
         "iso": "2026-12-25T08:44:07+00:00",
-        "hours": 53.3,
+        "hours": 58.47,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -719,11 +719,11 @@
       "event_type": "macro",
       "event_label": "Macroéconomie / banque centrale",
       "event_time": "2026-12-23T17:40:18+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.926069+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.926069+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.894367+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.894367+00:00",
       "freshness": {
         "iso": "2026-12-23T17:40:18+00:00",
-        "hours": 92.36,
+        "hours": 97.54,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1024,11 +1024,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-20T20:00:56+00:00",
-      "first_seen_at": "2026-12-27T14:02:05.145108+00:00",
-      "last_seen_at": "2026-12-27T14:02:05.145108+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.363242+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.363242+00:00",
       "freshness": {
         "iso": "2026-12-20T20:00:56+00:00",
-        "hours": 162.02,
+        "hours": 167.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1174,11 +1174,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-24T18:53:52+00:00",
-      "first_seen_at": "2026-12-27T14:02:05.141476+00:00",
-      "last_seen_at": "2026-12-27T14:02:05.141476+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.355665+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.355665+00:00",
       "freshness": {
         "iso": "2026-12-24T18:53:52+00:00",
-        "hours": 67.14,
+        "hours": 72.31,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1323,11 +1323,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-23T11:40:57+00:00",
-      "first_seen_at": "2026-12-27T14:02:05.143525+00:00",
-      "last_seen_at": "2026-12-27T14:02:05.143525+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.361641+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.361641+00:00",
       "freshness": {
         "iso": "2026-12-23T11:40:57+00:00",
-        "hours": 98.35,
+        "hours": 103.53,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -1472,11 +1472,11 @@
       "event_type": "etf_flow",
       "event_label": "ETF / flux institutionnels",
       "event_time": "2026-12-21T02:39:08+00:00",
-      "first_seen_at": "2026-12-27T14:02:05.142526+00:00",
-      "last_seen_at": "2026-12-27T14:02:05.142526+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.360067+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.360067+00:00",
       "freshness": {
         "iso": "2026-12-21T02:39:08+00:00",
-        "hours": 155.38,
+        "hours": 160.56,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2080,11 +2080,11 @@
       "event_type": "market_structure_regulation",
       "event_label": "Réglementation / structure de marché",
       "event_time": "2026-12-23T17:14:51+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.927107+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.927107+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.895993+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.895993+00:00",
       "freshness": {
         "iso": "2026-12-23T17:14:51+00:00",
-        "hours": 92.79,
+        "hours": 97.96,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2381,11 +2381,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T19:01:03+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.835349+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.835349+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.799637+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.799637+00:00",
       "freshness": {
         "iso": "2026-12-21T19:01:03+00:00",
-        "hours": 139.02,
+        "hours": 144.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2687,11 +2687,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-21T12:48:18+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.843283+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.843283+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.817972+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.817972+00:00",
       "freshness": {
         "iso": "2026-12-21T12:48:18+00:00",
-        "hours": 145.23,
+        "hours": 150.4,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2836,11 +2836,11 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-24T16:26:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.913170+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.913170+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.875250+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.875250+00:00",
       "freshness": {
         "iso": "2026-12-24T16:26:00+00:00",
-        "hours": 69.6,
+        "hours": 74.78,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -2987,11 +2987,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-22T15:00:17+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.857003+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.857003+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.109770+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.109770+00:00",
       "freshness": {
         "iso": "2026-12-22T15:00:17+00:00",
-        "hours": 119.03,
+        "hours": 124.2,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -3136,11 +3136,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-21T16:52:41+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.936937+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.936937+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.952460+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.952460+00:00",
       "freshness": {
         "iso": "2026-12-21T16:52:41+00:00",
-        "hours": 141.16,
+        "hours": 146.33,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -3436,11 +3436,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-25T13:00:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.726957+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.726957+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.028208+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.028208+00:00",
       "freshness": {
         "iso": "2026-12-25T13:00:00+00:00",
-        "hours": 49.03,
+        "hours": 54.21,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -3583,11 +3583,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-22T12:56:57+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.830733+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.830733+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.788850+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.788850+00:00",
       "freshness": {
         "iso": "2026-12-22T12:56:57+00:00",
-        "hours": 121.09,
+        "hours": 126.26,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4026,11 +4026,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-24T09:08:08+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.917783+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.917783+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.881243+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.881243+00:00",
       "freshness": {
         "iso": "2026-12-24T09:08:08+00:00",
-        "hours": 76.9,
+        "hours": 82.07,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4176,11 +4176,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-26T18:00:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.897181+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.897181+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.844404+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.844404+00:00",
       "freshness": {
         "iso": "2026-12-26T18:00:00+00:00",
-        "hours": 20.03,
+        "hours": 25.21,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -4323,11 +4323,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-24T10:56:22+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.916605+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.916605+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.879468+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.879468+00:00",
       "freshness": {
         "iso": "2026-12-24T10:56:22+00:00",
-        "hours": 75.1,
+        "hours": 80.27,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4772,11 +4772,11 @@
       "event_type": "tokenomics",
       "event_label": "Tokenomics / unlock / burn",
       "event_time": "2026-12-21T14:28:41+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.837376+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.837376+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.805256+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.805256+00:00",
       "freshness": {
         "iso": "2026-12-21T14:28:41+00:00",
-        "hours": 143.56,
+        "hours": 148.73,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -4922,11 +4922,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T19:01:02+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.823609+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.823609+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.776580+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.776580+00:00",
       "freshness": {
         "iso": "2026-12-22T19:01:02+00:00",
-        "hours": 115.02,
+        "hours": 120.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -5226,12 +5226,12 @@
       "event_type": "energy",
       "event_label": "Énergie / pétrole / matières premières",
       "event_time": "2026-12-25T18:01:02+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.805449+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.805449+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.748344+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.748344+00:00",
       "freshness": {
         "iso": "2026-12-25T18:01:02+00:00",
-        "hours": 44.02,
-        "label": "Récente · moins de 48 h",
+        "hours": 49.19,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -5526,11 +5526,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-25T21:50:46+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.899274+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.899274+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.847905+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.847905+00:00",
       "freshness": {
         "iso": "2026-12-25T21:50:46+00:00",
-        "hours": 40.19,
+        "hours": 45.36,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -5974,11 +5974,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-25T06:45:19+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.737967+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.737967+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.039173+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.039173+00:00",
       "freshness": {
         "iso": "2026-12-25T06:45:19+00:00",
-        "hours": 55.28,
+        "hours": 60.45,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6124,11 +6124,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-25T06:12:21+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.740373+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.740373+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.041771+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.041771+00:00",
       "freshness": {
         "iso": "2026-12-25T06:12:21+00:00",
-        "hours": 55.83,
+        "hours": 61.0,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6572,11 +6572,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-24T02:53:07+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.920510+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.920510+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.885558+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.885558+00:00",
       "freshness": {
         "iso": "2026-12-24T02:53:07+00:00",
-        "hours": 83.15,
+        "hours": 88.32,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -6717,12 +6717,12 @@
       "event_type": "etf",
       "event_label": "ETF / institutionnels",
       "event_time": "2026-12-25T18:00:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.901043+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.901043+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.854407+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.854407+00:00",
       "freshness": {
         "iso": "2026-12-25T18:00:00+00:00",
-        "hours": 44.03,
-        "label": "Récente · moins de 48 h",
+        "hours": 49.21,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -7164,11 +7164,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-23T20:01:02+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.814487+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.814487+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.762732+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.762732+00:00",
       "freshness": {
         "iso": "2026-12-23T20:01:02+00:00",
-        "hours": 90.02,
+        "hours": 95.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -7314,11 +7314,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-24T12:24:16+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.914354+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.914354+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.877195+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.877195+00:00",
       "freshness": {
         "iso": "2026-12-24T12:24:16+00:00",
-        "hours": 73.63,
+        "hours": 78.8,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -7741,157 +7741,6 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_969d1c090e338270",
-      "event_id": "feed_969d1c090e338270",
-      "fingerprint": "969d1c090e338270",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "body": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
-      "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
-      "source_host": "cointelegraph.com",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Cointelegraph"
-      ],
-      "source_urls": [
-        "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything"
-      ],
-      "declared_status": "reported",
-      "event_type": "geopolitics",
-      "event_label": "Géopolitique / guerre / sanctions",
-      "event_time": "2026-12-20T19:00:00+00:00",
-      "first_seen_at": "2026-12-22T08:00:06.526783+00:00",
-      "last_seen_at": "2026-12-22T08:00:06.526783+00:00",
-      "freshness": {
-        "iso": "2026-12-20T19:00:00+00:00",
-        "hours": 37.0,
-        "label": "Récente · moins de 48 h",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 54,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 85,
-        "level": "Critique"
-      },
-      "direction": "impact global potentiel, sens à confirmer",
-      "assets": [
-        "BTC"
-      ],
-      "sectors": [
-        "Layer 1",
-        "IA",
-        "Marché global"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance",
-        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
-        "tone": "neutral"
-      },
-      "confirmations": 1,
-      "relevance_score": 12,
-      "matched_topics": [
-        "crypto",
-        "geopolitics"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Géopolitique / guerre / sanctions",
-      "article_ids": [
-        "feed_969d1c090e338270"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 61,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 45,
-        "reasons": [
-          "asset_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_969d1c090e338270"
-      ],
-      "headline_original": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "MULTI_STORY_DIGEST",
-        "watch": "REVIEW_STORIES_SEPARATELY",
-        "money_role": "UNCLASSIFIED",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": true,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      },
-      "semantic_refresh_build": "40.6.418"
-    },
-    {
       "id": "feed_1f52fe55c8bf2ada",
       "event_id": "feed_1f52fe55c8bf2ada",
       "fingerprint": "1f52fe55c8bf2ada",
@@ -7915,11 +7764,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-25T13:31:41+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.904510+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.904510+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.860614+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.860614+00:00",
       "freshness": {
         "iso": "2026-12-25T13:31:41+00:00",
-        "hours": 48.51,
+        "hours": 53.68,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -8062,11 +7911,11 @@
       "event_type": "security",
       "event_label": "Hack / exploit / sécurité",
       "event_time": "2026-12-24T17:31:54+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.911381+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.911381+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.872856+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.872856+00:00",
       "freshness": {
         "iso": "2026-12-24T17:31:54+00:00",
-        "hours": 68.5,
+        "hours": 73.68,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -8914,151 +8763,6 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
-      "id": "feed_fcaf6ff731b5290d",
-      "event_id": "feed_fcaf6ff731b5290d",
-      "fingerprint": "fcaf6ff731b5290d",
-      "version": "V1.1-alpha.26.47.6",
-      "origin": "github_news_collector",
-      "headline": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "body": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
-      "source_name": "Decrypt",
-      "source_url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-      "source_host": "decrypt.co",
-      "source_group": "crypto",
-      "source_class": "Média crypto spécialisé",
-      "source_count": 1,
-      "source_names": [
-        "Decrypt"
-      ],
-      "source_urls": [
-        "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
-      ],
-      "declared_status": "reported",
-      "event_type": "security",
-      "event_label": "Hack / exploit / sécurité",
-      "event_time": "2026-12-20T15:01:04+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.847126+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.847126+00:00",
-      "freshness": {
-        "iso": "2026-12-20T15:01:04+00:00",
-        "hours": 167.02,
-        "label": "Cette semaine",
-        "inferred": false
-      },
-      "evidence": {
-        "score": 60,
-        "level": "Moyen"
-      },
-      "impact": {
-        "score": 94,
-        "level": "Critique"
-      },
-      "direction": "pression négative potentielle",
-      "assets": [],
-      "sectors": [
-        "Exchanges"
-      ],
-      "manipulation": {
-        "score": 30,
-        "level": "Faible"
-      },
-      "priced": {
-        "label": "À comparer au marché",
-        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
-      },
-      "decision": {
-        "action": "Surveillance renforcée",
-        "checks": "Comparer la réaction 24 h / 7 j, les confirmations et la mémoire Atlas.",
-        "tone": "warn"
-      },
-      "confirmations": 1,
-      "relevance_score": 8,
-      "matched_topics": [
-        "crypto"
-      ],
-      "driver_domains": [],
-      "driver_coverage_build": "40.4.291",
-      "causal_claim": false,
-      "observation_only": true,
-      "event_core_build": "40.6.418",
-      "event_core_schema": "atlas_news_event_core_v1",
-      "taxonomy_build": "40.6.421",
-      "canonical_topic": "Hack / exploit / sécurité",
-      "article_ids": [
-        "feed_fcaf6ff731b5290d"
-      ],
-      "article_count": 1,
-      "cluster_reason": "same_url",
-      "source_tier": 4,
-      "source_tier_label": "Média crypto spécialisé",
-      "market_reaction": {
-        "score": null,
-        "status": "not_measured",
-        "causal_claim": false
-      },
-      "operator_relevance": {
-        "score": 57,
-        "status": "eligible",
-        "eligible": true,
-        "market_anchor_score": 35,
-        "reasons": [
-          "crypto_market_anchor"
-        ]
-      },
-      "source_language": "en",
-      "source_discovery_locale": "source-native",
-      "source_routing_build": "40.4.291",
-      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
-      "merged_event_ids": [
-        "feed_fcaf6ff731b5290d"
-      ],
-      "headline_original": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "language_original": "en",
-      "translation_contract_build": "40.4.291",
-      "translation_contract_schema": "atlas_news_native_fr_v1",
-      "native_fr_contract_build": "40.4.291",
-      "native_fr_contract_schema": "atlas_news_native_fr_v1",
-      "browser_translation": false,
-      "machine_translation": false,
-      "headline_fr": null,
-      "translation_engine": "none-native-first",
-      "translation_quality_score": 0,
-      "translation_quality_flags": [
-        "source_not_native_french"
-      ],
-      "translation_status": "FALLBACK_ORIGINAL",
-      "display_headline": "[EN] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "display_language": "en",
-      "headline_fr_display": null,
-      "headline_fr_display_status": "not_native_fr",
-      "headline_fr_status": "not_translated",
-      "headline_fr_engine": "none-native-first",
-      "headline_fr_quality_score": 0,
-      "headline_fr_quality_status": "archive_only",
-      "headline_fr_quality_reasons": [
-        "source_not_native_french"
-      ],
-      "news_intelligence": {
-        "schema": "atlas_news_source_aware_article_triage_v1",
-        "build": "news-truth-2026-10-31",
-        "category": "REPORTED_SECURITY_INCIDENT",
-        "watch": "SECURITY_SOURCE_VERIFICATION",
-        "money_role": "REPORTED_THEFT_NOT_PROFIT",
-        "reported_usd_loss": null,
-        "reported_usd_profit": null,
-        "automated_trading_profit_proven": false,
-        "bot_is_ai_agent_confirmed": false,
-        "claim_conflict_requires_review": false,
-        "multi_story_requires_separation": false,
-        "independent_primary_confirmation_in_feed": false,
-        "publisher_article_count": 1,
-        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
-        "market_causality_proven": false,
-        "direct_market_trade_approved": false,
-        "read_only": true
-      }
-    },
-    {
       "id": "feed_b4bdbae681b5a1c4",
       "event_id": "feed_b4bdbae681b5a1c4",
       "fingerprint": "b4bdbae681b5a1c4",
@@ -9082,11 +8786,11 @@
       "event_type": "regulation",
       "event_label": "Régulation / justice",
       "event_time": "2026-12-26T12:00:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.898261+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.898261+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.846252+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.846252+00:00",
       "freshness": {
         "iso": "2026-12-26T12:00:00+00:00",
-        "hours": 26.03,
+        "hours": 31.21,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -9522,11 +9226,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-23T18:08:28+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.924984+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.924984+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.892743+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.892743+00:00",
       "freshness": {
         "iso": "2026-12-23T18:08:28+00:00",
-        "hours": 91.89,
+        "hours": 97.07,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9815,11 +9519,11 @@
       "event_type": "tokenomics",
       "event_label": "Tokenomics / unlock / burn",
       "event_time": "2026-12-22T13:06:49+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.829260+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.829260+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.785907+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.785907+00:00",
       "freshness": {
         "iso": "2026-12-22T13:06:49+00:00",
-        "hours": 120.92,
+        "hours": 126.1,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -9962,11 +9666,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T11:30:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.732190+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.732190+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.034147+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.034147+00:00",
       "freshness": {
         "iso": "2026-12-25T11:30:00+00:00",
-        "hours": 50.53,
+        "hours": 55.71,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -10108,11 +9812,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T14:01:03+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.811535+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.811535+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.758304+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.758304+00:00",
       "freshness": {
         "iso": "2026-12-24T14:01:03+00:00",
-        "hours": 72.02,
+        "hours": 77.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -10556,11 +10260,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T13:33:38+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.903479+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.903479+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.858656+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.858656+00:00",
       "freshness": {
         "iso": "2026-12-25T13:33:38+00:00",
-        "hours": 48.47,
+        "hours": 53.65,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -10704,11 +10408,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T12:30:44+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.929487+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.929487+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.899585+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.899585+00:00",
       "freshness": {
         "iso": "2026-12-23T12:30:44+00:00",
-        "hours": 97.52,
+        "hours": 102.7,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -11303,11 +11007,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-26T17:30:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.710945+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.710945+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.011457+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.011457+00:00",
       "freshness": {
         "iso": "2026-12-26T17:30:00+00:00",
-        "hours": 20.53,
+        "hours": 25.71,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -11450,11 +11154,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-26T12:30:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.712862+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.712862+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.014202+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.014202+00:00",
       "freshness": {
         "iso": "2026-12-26T12:30:00+00:00",
-        "hours": 25.53,
+        "hours": 30.71,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -11598,11 +11302,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-26T02:00:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.714795+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.714795+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.017285+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.017285+00:00",
       "freshness": {
         "iso": "2026-12-26T02:00:00+00:00",
-        "hours": 36.03,
+        "hours": 41.21,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -11745,12 +11449,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T17:00:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.717017+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.717017+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.020202+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.020202+00:00",
       "freshness": {
         "iso": "2026-12-25T17:00:00+00:00",
-        "hours": 45.03,
-        "label": "Récente · moins de 48 h",
+        "hours": 50.21,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -11893,12 +11597,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T14:24:30+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.725268+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.725268+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.024559+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.024559+00:00",
       "freshness": {
         "iso": "2026-12-25T14:24:30+00:00",
-        "hours": 47.63,
-        "label": "Récente · moins de 48 h",
+        "hours": 52.8,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -12041,11 +11745,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T12:30:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.729557+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.729557+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.031447+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.031447+00:00",
       "freshness": {
         "iso": "2026-12-25T12:30:00+00:00",
-        "hours": 49.53,
+        "hours": 54.71,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -12188,11 +11892,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T13:17:43+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.742925+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.742925+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.044346+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.044346+00:00",
       "freshness": {
         "iso": "2026-12-24T13:17:43+00:00",
-        "hours": 72.74,
+        "hours": 77.91,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -12337,11 +12041,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T07:41:12+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.745526+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.745526+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.047189+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.047189+00:00",
       "freshness": {
         "iso": "2026-12-24T07:41:12+00:00",
-        "hours": 78.35,
+        "hours": 83.52,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14236,6 +13940,150 @@
       "semantic_refresh_build": "40.6.418"
     },
     {
+      "id": "feed_9582e65e6ee1bfcb",
+      "event_id": "feed_9582e65e6ee1bfcb",
+      "fingerprint": "9582e65e6ee1bfcb",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "The West is building walls. Build your plan B first",
+      "body": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-27T14:00:00+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.839735+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.839735+00:00",
+      "freshness": {
+        "iso": "2026-12-27T14:00:00+00:00",
+        "hours": 5.21,
+        "label": "Fraîche · moins de 12 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 55,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [
+        "BTC"
+      ],
+      "sectors": [
+        "Layer 1"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_9582e65e6ee1bfcb"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 52,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 45,
+        "reasons": [
+          "asset_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "The West is building walls. Build your plan B first",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] The West is building walls. Build your plan B first",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_6e20c0145cd4e5bb",
       "event_id": "feed_6e20c0145cd4e5bb",
       "fingerprint": "6e20c0145cd4e5bb",
@@ -14259,11 +14107,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-27T12:00:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.896066+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.896066+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.842586+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.842586+00:00",
       "freshness": {
         "iso": "2026-12-27T12:00:00+00:00",
-        "hours": 2.03,
+        "hours": 7.21,
         "label": "Fraîche · moins de 12 h",
         "inferred": false
       },
@@ -14312,7 +14160,7 @@
         "feed_6e20c0145cd4e5bb"
       ],
       "article_count": 1,
-      "cluster_reason": "single_article",
+      "cluster_reason": "same_url",
       "source_tier": 4,
       "source_tier_label": "Média crypto spécialisé",
       "market_reaction": {
@@ -14333,6 +14181,9 @@
       "source_discovery_locale": "source-native",
       "source_routing_build": "40.4.291",
       "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "merged_event_ids": [
+        "feed_6e20c0145cd4e5bb"
+      ],
       "headline_original": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "language_original": "en",
       "translation_contract_build": "40.4.291",
@@ -14403,11 +14254,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-26T17:01:03+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.802985+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.802985+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.744097+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.744097+00:00",
       "freshness": {
         "iso": "2026-12-26T17:01:03+00:00",
-        "hours": 21.02,
+        "hours": 26.19,
         "label": "Récente · moins de 48 h",
         "inferred": false
       },
@@ -14548,12 +14399,12 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T16:04:58+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.902624+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.902624+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.857296+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.857296+00:00",
       "freshness": {
         "iso": "2026-12-25T16:04:58+00:00",
-        "hours": 45.95,
-        "label": "Récente · moins de 48 h",
+        "hours": 51.13,
+        "label": "Cette semaine",
         "inferred": false
       },
       "evidence": {
@@ -14695,11 +14546,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T09:42:25+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.906236+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.906236+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.863870+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.863870+00:00",
       "freshness": {
         "iso": "2026-12-25T09:42:25+00:00",
-        "hours": 52.33,
+        "hours": 57.5,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14842,11 +14693,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T16:01:02+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.809334+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.809334+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.755141+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.755141+00:00",
       "freshness": {
         "iso": "2026-12-24T16:01:02+00:00",
-        "hours": 70.02,
+        "hours": 75.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -14990,11 +14841,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T21:01:03+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.813403+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.813403+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.760903+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.760903+00:00",
       "freshness": {
         "iso": "2026-12-23T21:01:03+00:00",
-        "hours": 89.02,
+        "hours": 94.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15138,11 +14989,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T12:40:51+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.818752+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.818752+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.769220+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.769220+00:00",
       "freshness": {
         "iso": "2026-12-23T12:40:51+00:00",
-        "hours": 97.35,
+        "hours": 102.53,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15406,7 +15257,8 @@
         "market_causality_proven": false,
         "direct_market_trade_approved": false,
         "read_only": true
-      }
+      },
+      "semantic_refresh_build": "40.6.418"
     },
     {
       "id": "feed_ceb72f1463c57f4a",
@@ -15432,11 +15284,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T10:43:50+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.821959+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.821959+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.773970+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.773970+00:00",
       "freshness": {
         "iso": "2026-12-23T10:43:50+00:00",
-        "hours": 99.3,
+        "hours": 104.48,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -15729,11 +15581,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T15:18:13+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.827587+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.827587+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.783315+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.783315+00:00",
       "freshness": {
         "iso": "2026-12-22T15:18:13+00:00",
-        "hours": 118.73,
+        "hours": 123.91,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16024,11 +15876,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T13:35:36+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.839023+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.839023+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.813360+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.813360+00:00",
       "freshness": {
         "iso": "2026-12-21T13:35:36+00:00",
-        "hours": 144.44,
+        "hours": 149.62,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16171,11 +16023,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T13:27:48+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.841002+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.841002+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.815985+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.815985+00:00",
       "freshness": {
         "iso": "2026-12-21T13:27:48+00:00",
-        "hours": 144.57,
+        "hours": 149.75,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16318,11 +16170,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-21T10:37:09+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.844951+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.844951+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.820564+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.820564+00:00",
       "freshness": {
         "iso": "2026-12-21T10:37:09+00:00",
-        "hours": 147.42,
+        "hours": 152.59,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16468,11 +16320,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-25T09:37:58+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.736136+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.736136+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.037236+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.037236+00:00",
       "freshness": {
         "iso": "2026-12-25T09:37:58+00:00",
-        "hours": 52.4,
+        "hours": 57.58,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16615,11 +16467,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T05:37:00+00:00",
-      "first_seen_at": "2026-12-27T14:02:05.140449+00:00",
-      "last_seen_at": "2026-12-27T14:02:05.140449+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.354109+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.354109+00:00",
       "freshness": {
         "iso": "2026-12-24T05:37:00+00:00",
-        "hours": 80.42,
+        "hours": 85.59,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -16897,11 +16749,11 @@
       "event_type": "geopolitics",
       "event_label": "Géopolitique / guerre / sanctions",
       "event_time": "2026-12-23T11:38:12+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.819911+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.819911+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.771121+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.771121+00:00",
       "freshness": {
         "iso": "2026-12-23T11:38:12+00:00",
-        "hours": 98.4,
+        "hours": 103.57,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17042,11 +16894,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T06:12:18+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.748114+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.748114+00:00",
+      "first_seen_at": "2026-12-27T19:12:33.049898+00:00",
+      "last_seen_at": "2026-12-27T19:12:33.049898+00:00",
       "freshness": {
         "iso": "2026-12-24T06:12:18+00:00",
-        "hours": 79.83,
+        "hours": 85.0,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17187,11 +17039,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T13:16:26+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.817097+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.817097+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.766379+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.766379+00:00",
       "freshness": {
         "iso": "2026-12-23T13:16:26+00:00",
-        "hours": 96.76,
+        "hours": 101.94,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17330,11 +17182,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T16:01:02+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.825985+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.825985+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.780442+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.780442+00:00",
       "freshness": {
         "iso": "2026-12-22T16:01:02+00:00",
-        "hours": 118.02,
+        "hours": 123.19,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17473,11 +17325,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-22T10:05:07+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.833162+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.833162+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.794136+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.794136+00:00",
       "freshness": {
         "iso": "2026-12-22T10:05:07+00:00",
-        "hours": 123.95,
+        "hours": 129.12,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17593,6 +17445,148 @@
       }
     },
     {
+      "id": "feed_993f98e6230b181e",
+      "event_id": "feed_993f98e6230b181e",
+      "fingerprint": "993f98e6230b181e",
+      "version": "V1.1-alpha.26.47.6",
+      "origin": "github_news_collector",
+      "headline": "The $10B question: Where is crypto safe after 2026?",
+      "body": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+      "source_name": "Cointelegraph",
+      "source_url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
+      "source_host": "cointelegraph.com",
+      "source_group": "crypto",
+      "source_class": "Média crypto spécialisé",
+      "source_count": 1,
+      "source_names": [
+        "Cointelegraph"
+      ],
+      "source_urls": [
+        "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026"
+      ],
+      "declared_status": "reported",
+      "event_type": "general",
+      "event_label": "Information de marché à qualifier",
+      "event_time": "2026-12-27T18:00:00+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.837040+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.837040+00:00",
+      "freshness": {
+        "iso": "2026-12-27T18:00:00+00:00",
+        "hours": 1.21,
+        "label": "Immédiate · moins de 2 h",
+        "inferred": false
+      },
+      "evidence": {
+        "score": 54,
+        "level": "Moyen"
+      },
+      "impact": {
+        "score": 54,
+        "level": "Modéré"
+      },
+      "direction": "orientation indéterminée",
+      "assets": [],
+      "sectors": [
+        "IA"
+      ],
+      "manipulation": {
+        "score": 30,
+        "level": "Faible"
+      },
+      "priced": {
+        "label": "À comparer au marché",
+        "detail": "Le collecteur qualifie l'événement ; l'interface compare ensuite le contexte au snapshot courant sans prouver de causalité."
+      },
+      "decision": {
+        "action": "Surveillance",
+        "checks": "Conserver le contexte et attendre une confirmation supplémentaire.",
+        "tone": "neutral"
+      },
+      "confirmations": 1,
+      "relevance_score": 8,
+      "matched_topics": [
+        "crypto"
+      ],
+      "driver_domains": [],
+      "driver_coverage_build": "40.4.291",
+      "causal_claim": false,
+      "observation_only": true,
+      "event_core_build": "40.6.418",
+      "event_core_schema": "atlas_news_event_core_v1",
+      "taxonomy_build": "40.6.421",
+      "canonical_topic": "Information de marché à qualifier",
+      "article_ids": [
+        "feed_993f98e6230b181e"
+      ],
+      "article_count": 1,
+      "cluster_reason": "single_article",
+      "source_tier": 4,
+      "source_tier_label": "Média crypto spécialisé",
+      "market_reaction": {
+        "score": null,
+        "status": "not_measured",
+        "causal_claim": false
+      },
+      "operator_relevance": {
+        "score": 46,
+        "status": "eligible",
+        "eligible": true,
+        "market_anchor_score": 35,
+        "reasons": [
+          "crypto_market_anchor"
+        ]
+      },
+      "source_language": "en",
+      "source_discovery_locale": "source-native",
+      "source_routing_build": "40.4.291",
+      "source_routing_schema": "atlas_news_french_first_source_routing_v1",
+      "headline_original": "The $10B question: Where is crypto safe after 2026?",
+      "language_original": "en",
+      "translation_contract_build": "40.4.291",
+      "translation_contract_schema": "atlas_news_native_fr_v1",
+      "native_fr_contract_build": "40.4.291",
+      "native_fr_contract_schema": "atlas_news_native_fr_v1",
+      "browser_translation": false,
+      "machine_translation": false,
+      "headline_fr": null,
+      "translation_engine": "none-native-first",
+      "translation_quality_score": 0,
+      "translation_quality_flags": [
+        "source_not_native_french"
+      ],
+      "translation_status": "FALLBACK_ORIGINAL",
+      "display_headline": "[EN] The $10B question: Where is crypto safe after 2026?",
+      "display_language": "en",
+      "headline_fr_display": null,
+      "headline_fr_display_status": "not_native_fr",
+      "headline_fr_status": "not_translated",
+      "headline_fr_engine": "none-native-first",
+      "headline_fr_quality_score": 0,
+      "headline_fr_quality_status": "archive_only",
+      "headline_fr_quality_reasons": [
+        "source_not_native_french"
+      ],
+      "news_intelligence": {
+        "schema": "atlas_news_source_aware_article_triage_v1",
+        "build": "news-truth-2026-10-31",
+        "category": "GENERAL_NEWS_NO_EXECUTION",
+        "watch": "CONTEXT_ONLY",
+        "money_role": "UNCLASSIFIED",
+        "reported_usd_loss": null,
+        "reported_usd_profit": null,
+        "automated_trading_profit_proven": false,
+        "bot_is_ai_agent_confirmed": false,
+        "claim_conflict_requires_review": false,
+        "multi_story_requires_separation": false,
+        "independent_primary_confirmation_in_feed": false,
+        "publisher_article_count": 1,
+        "source_truth": "RSS_SUMMARY_ONLY_NOT_FULL_ARTICLE_FACT_CHECK",
+        "market_causality_proven": false,
+        "direct_market_trade_approved": false,
+        "read_only": true
+      }
+    },
+    {
       "id": "feed_ce7852c198fd966b",
       "event_id": "feed_ce7852c198fd966b",
       "fingerprint": "ce7852c198fd966b",
@@ -17616,11 +17610,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-24T04:27:05+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.919461+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.919461+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.883877+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.883877+00:00",
       "freshness": {
         "iso": "2026-12-24T04:27:05+00:00",
-        "hours": 81.58,
+        "hours": 86.76,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17761,11 +17755,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T19:00:13+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.923802+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.923802+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.890753+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.890753+00:00",
       "freshness": {
         "iso": "2026-12-23T19:00:13+00:00",
-        "hours": 91.03,
+        "hours": 96.21,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -17904,11 +17898,11 @@
       "event_type": "general",
       "event_label": "Information de marché à qualifier",
       "event_time": "2026-12-23T11:46:08+00:00",
-      "first_seen_at": "2026-12-27T14:02:04.931196+00:00",
-      "last_seen_at": "2026-12-27T14:02:04.931196+00:00",
+      "first_seen_at": "2026-12-27T19:12:32.902794+00:00",
+      "last_seen_at": "2026-12-27T19:12:32.902794+00:00",
       "freshness": {
         "iso": "2026-12-23T11:46:08+00:00",
-        "hours": 98.27,
+        "hours": 103.44,
         "label": "Cette semaine",
         "inferred": false
       },
@@ -18077,9 +18071,8 @@
     "build": "news-truth-2026-10-31",
     "events_scanned": 120,
     "category_counts": {
-      "GENERAL_NEWS_NO_EXECUTION": 111,
-      "MULTI_STORY_DIGEST": 1,
-      "REPORTED_SECURITY_INCIDENT": 8
+      "GENERAL_NEWS_NO_EXECUTION": 113,
+      "REPORTED_SECURITY_INCIDENT": 7
     },
     "generated_from_canonical_news_only": true,
     "second_collector": false,
