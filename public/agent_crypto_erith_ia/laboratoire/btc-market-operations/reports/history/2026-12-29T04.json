@@ -1,0 +1,592 @@
+{
+  "derivatives": {
+    "claim_24_7": false,
+    "claim_market_total": false,
+    "connection_windows_in_24h": 9,
+    "coverage": "SAMPLED_WINDOWS_WITH_UNOBSERVED_GAPS",
+    "events_observed_in_24h": 24,
+    "fresh_coverage_evidence": false,
+    "last_window_end_utc": "2026-12-29T02:44:04Z",
+    "okx_notional_usdt_unavailable": true,
+    "providers": {
+      "binance": {
+        "last_event_utc": "2026-12-29T02:41:18.181Z",
+        "market_total_certified": false,
+        "observed_windows": 3,
+        "recorded_events": 10,
+        "stream_has_gaps": true
+      },
+      "bybit": {
+        "last_event_utc": "2026-12-28T19:29:25.732Z",
+        "market_total_certified": false,
+        "observed_windows": 3,
+        "recorded_events": 3,
+        "stream_has_gaps": true
+      },
+      "okx": {
+        "last_event_utc": "2026-12-28T08:22:36.037Z",
+        "market_total_certified": false,
+        "observed_windows": 3,
+        "recorded_events": 11,
+        "stream_has_gaps": true
+      }
+    }
+  },
+  "generated_at_utc": "2026-12-29T04:46:39Z",
+  "hourly": [
+    {
+      "causal_claim": false,
+      "close_usdc": "48381.2",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T05:00:00Z",
+      "news_published_in_hour": 1,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48310",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "16.56129342",
+      "spot_volume_usdc": "800143.484959305"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48363.3",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T06:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48376.5",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "26.43550378",
+      "spot_volume_usdc": "1277247.467293904"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "47976.6",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T07:00:00Z",
+      "news_published_in_hour": 1,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48360.2",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "76.03364667",
+      "spot_volume_usdc": "3650434.515095102"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48175.4",
+      "coverage_status": "SAMPLED_WITH_GAPS",
+      "hour_utc": "2026-12-28T08:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 7,
+        "bybit": 2,
+        "okx": 11
+      },
+      "open_usdc": "47973.1",
+      "providers_with_any_connection_in_hour": [
+        "binance",
+        "bybit",
+        "okx"
+      ],
+      "spot_volume_btc": "65.11667655",
+      "spot_volume_usdc": "3135468.501432623"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48294.5",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T09:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48193.6",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "27.18286919",
+      "spot_volume_usdc": "1312223.936918236"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48158.2",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T10:00:00Z",
+      "news_published_in_hour": 2,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48294.6",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "19.4530652",
+      "spot_volume_usdc": "937493.062869099"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48116.9",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T11:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48159",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "31.38072115",
+      "spot_volume_usdc": "1514935.548936431"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48283.8",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T12:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48115.8",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "64.01949218",
+      "spot_volume_usdc": "3080711.902753228"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48585.3",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T13:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48281",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "168.48859472",
+      "spot_volume_usdc": "8199050.792995659"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48497.4",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T14:00:00Z",
+      "news_published_in_hour": 1,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48577.8",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "46.80879646",
+      "spot_volume_usdc": "2269237.650460813"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48516.7",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T15:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48489.2",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "104.64616508",
+      "spot_volume_usdc": "5098550.342195452"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48612.9",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T16:00:00Z",
+      "news_published_in_hour": 3,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48517",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "122.1076846",
+      "spot_volume_usdc": "5903534.368927259"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48566.9",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T17:00:00Z",
+      "news_published_in_hour": 1,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48607.2",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "24.78204726",
+      "spot_volume_usdc": "1204072.000824019"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48424.3",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T18:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48572.8",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "28.3135791",
+      "spot_volume_usdc": "1373154.687398601"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48562.8",
+      "coverage_status": "SAMPLED_WITH_GAPS",
+      "hour_utc": "2026-12-28T19:00:00Z",
+      "news_published_in_hour": 1,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 1,
+        "bybit": 1,
+        "okx": 0
+      },
+      "open_usdc": "48426.8",
+      "providers_with_any_connection_in_hour": [
+        "binance",
+        "bybit",
+        "okx"
+      ],
+      "spot_volume_btc": "15.64988763",
+      "spot_volume_usdc": "758961.234720666"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48636.7",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T20:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48555.4",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "116.657019",
+      "spot_volume_usdc": "5667505.960577181"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48600.4",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T21:00:00Z",
+      "news_published_in_hour": 1,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48633.4",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "80.03727217",
+      "spot_volume_usdc": "3901026.579341645"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48677.2",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T22:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48600.2",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "43.39975393",
+      "spot_volume_usdc": "2110856.063180505"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48983.7",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-28T23:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48676.1",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "92.48937525",
+      "spot_volume_usdc": "4528460.07873419"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48903.6",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-29T00:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48980.2",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "55.08376444",
+      "spot_volume_usdc": "2697621.176151747"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48933.3",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-29T01:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48908.1",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "81.84952923",
+      "spot_volume_usdc": "4014562.160426348"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "48861.3",
+      "coverage_status": "SAMPLED_WITH_GAPS",
+      "hour_utc": "2026-12-29T02:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 2,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48934.8",
+      "providers_with_any_connection_in_hour": [
+        "binance",
+        "bybit",
+        "okx"
+      ],
+      "spot_volume_btc": "156.2845581",
+      "spot_volume_usdc": "7634653.69122074"
+    },
+    {
+      "causal_claim": false,
+      "close_usdc": "49110.9",
+      "coverage_status": "NO_DOCUMENTED_OBSERVATION",
+      "hour_utc": "2026-12-29T03:00:00Z",
+      "news_published_in_hour": 0,
+      "observed_derivative_liquidation_messages_by_provider": {
+        "binance": 0,
+        "bybit": 0,
+        "okx": 0
+      },
+      "open_usdc": "48855.4",
+      "providers_with_any_connection_in_hour": [],
+      "spot_volume_btc": "255.86712059",
+      "spot_volume_usdc": "12549420.341628352"
+    }
+  ],
+  "limitations": [
+    "GitHub cron may be delayed or dropped; no 24/7 claim",
+    "Derivatives subscriptions are partial or venue-sampled; not market totals",
+    "No recorded feed event does not imply no liquidation",
+    "News event timestamp is not proof of a price catalyst",
+    "Exchange original market samples not cryptographically signed",
+    "Spot quote USDC is not derivatives notional USDT",
+    "Not personal financial advice and never an order"
+  ],
+  "news": {
+    "causality_proven": false,
+    "event_examples": [
+      {
+        "causal_claim": false,
+        "driver_domains": [],
+        "event_at_utc": "2026-12-28T05:08:50Z",
+        "event_id": "feed_6b1295c0f7e2892e",
+        "event_ms": 1798434530000,
+        "headline": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+        "source_name": "CoinDesk",
+        "source_url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [],
+        "event_at_utc": "2026-12-28T07:54:30Z",
+        "event_id": "feed_6ee6b1162714ef81",
+        "event_ms": 1798444470000,
+        "headline": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+        "source_name": "CoinDesk",
+        "source_url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [],
+        "event_at_utc": "2026-12-28T10:20:49Z",
+        "event_id": "feed_1935d1127ffb6f6a",
+        "event_ms": 1798453249000,
+        "headline": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+        "source_name": "CoinDesk",
+        "source_url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [],
+        "event_at_utc": "2026-12-28T10:36:35Z",
+        "event_id": "feed_00fa87112e0de651",
+        "event_ms": 1798454195000,
+        "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+        "source_name": "Cointelegraph",
+        "source_url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [],
+        "event_at_utc": "2026-12-28T14:17:03Z",
+        "event_id": "feed_0abd654066f82bb1",
+        "event_ms": 1798467423000,
+        "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+        "source_name": "Cointelegraph",
+        "source_url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [
+          "macro_liquidity"
+        ],
+        "event_at_utc": "2026-12-28T16:22:15Z",
+        "event_id": "feed_945598a234c799c7",
+        "event_ms": 1798474935000,
+        "headline": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+        "source_name": "Decrypt",
+        "source_url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [
+          "macro_liquidity"
+        ],
+        "event_at_utc": "2026-12-28T16:43:29Z",
+        "event_id": "feed_6c52f31bad55c3d5",
+        "event_ms": 1798476209000,
+        "headline": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+        "source_name": "Cointelegraph",
+        "source_url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [],
+        "event_at_utc": "2026-12-28T16:58:01Z",
+        "event_id": "feed_39135cf04df34b7b",
+        "event_ms": 1798477081000,
+        "headline": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+        "source_name": "Decrypt",
+        "source_url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [],
+        "event_at_utc": "2026-12-28T17:50:47Z",
+        "event_id": "feed_6da5fc7091f47a68",
+        "event_ms": 1798480247000,
+        "headline": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+        "source_name": "Decrypt",
+        "source_url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [
+          "institutional_flows"
+        ],
+        "event_at_utc": "2026-12-28T19:17:10Z",
+        "event_id": "feed_17a9a6f20bae86f7",
+        "event_ms": 1798485430000,
+        "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+        "source_name": "Cointelegraph",
+        "source_url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
+      },
+      {
+        "causal_claim": false,
+        "driver_domains": [],
+        "event_at_utc": "2026-12-28T21:59:07Z",
+        "event_id": "feed_719d54f7c8af2bfb",
+        "event_ms": 1798495147000,
+        "headline": "Here’s what happened in crypto today",
+        "source_name": "Cointelegraph",
+        "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      }
+    ],
+    "events_relevant_to_btc_24h": 11,
+    "owner": "Interface Administrator",
+    "source_generated_at": "2026-12-28T23:01:29.024132+00:00"
+  },
+  "observation_only": true,
+  "orders_enabled": false,
+  "real_orders": 0,
+  "schema": "seven.crypto.btc-evidence-monitor.v1",
+  "spot": {
+    "age_after_close_ms": 2799183,
+    "archive_last_success_at": "2026-12-29T04:46:38.685000+00:00",
+    "bar": "1H",
+    "closed_hours_in_window": 23,
+    "fresh": true,
+    "instrument": "BTC-USDC",
+    "latest_hour_utc": "2026-12-29T03:00:00Z",
+    "market_type": "SPOT",
+    "source_exchange_signed": false,
+    "venue": "OKX"
+  },
+  "status": "DEGRADED_OR_UNVERIFIED",
+  "strategy_context": {
+    "bar": "1H",
+    "ema_13_usdc": 48778.68,
+    "ema_34_usdc": 48807.4,
+    "ema_5_usdc": 48933.7,
+    "from_utc": "2026-12-26T05:00:00Z",
+    "instrument": "BTC-USDC",
+    "last_close_usdc": 49110.9,
+    "limitations": [
+      "Hourly EMA structure, not a tested multi-day swing strategy",
+      "No entry/exit decisions, fees, slippage or performance backtest",
+      "Observations are not a signal or investment recommendation"
+    ],
+    "observed_condition": "STRUCTURE_HORAIRE_MIXTE",
+    "observed_hours": 71,
+    "orders_enabled": false,
+    "status": "OBSERVED_NOT_BACKTESTED",
+    "strategy": "SWING_EMA_5_13_34",
+    "strategy_validated": false,
+    "to_utc": "2026-12-29T03:00:00Z",
+    "venue": "OKX"
+  },
+  "window_end_utc": "2026-12-29T04:46:39Z",
+  "window_start_utc": "2026-12-28T04:46:39Z"
+}
