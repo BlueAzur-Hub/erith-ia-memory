@@ -1,9 +1,9 @@
 {
   "schema": "agent_crypto_public_metals_collection_manifest_v1",
   "version": "2.3.0",
-  "generated_at": "2026-12-30T16:02:28.878Z",
+  "generated_at": "2026-12-30T22:06:41.176Z",
   "build_target": "28.2.67",
-  "state": "ready",
+  "state": "partial",
   "assets": [
     "XAU",
     "XAG",
@@ -14,8 +14,14 @@
   "current_provider": "gold_api",
   "history_provider": "yahoo_finance",
   "fx_provider": "ecb",
-  "status": "ready",
-  "errors": [],
+  "status": "partial",
+  "errors": [
+    "Yahoo intraday GC=F: Yahoo intraday GC=F: série absente",
+    "Yahoo intraday SI=F: Yahoo intraday SI=F: série absente",
+    "Yahoo intraday PL=F: Yahoo intraday PL=F: série absente",
+    "Yahoo intraday PA=F: Yahoo intraday PA=F: série absente",
+    "Yahoo intraday HG=F: Yahoo intraday HG=F: série absente"
+  ],
   "files": {
     "latest": "data/metals/latest.json",
     "status": "data/metals/status.json",
@@ -48,5 +54,5 @@
     "spot_history_retention_hours": 48,
     "last_valid_data_preserved_on_failure": true
   },
-  "fingerprint": "sha256:2f57e04d8580005d9c0efb7b8724d24e694581fa24b80507563237ec95788ba8"
+  "fingerprint": "sha256:f11209a052fd0400f4a8dfcf4ad756a6219f40119dffb03000ab79f18ec5dfee"
 }
