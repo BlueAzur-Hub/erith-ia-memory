@@ -790,6 +790,15 @@
       "cost_evaluable": 8,
       "orders_enabled": false,
       "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
+    },
+    {
+      "id": "2026-12-30|2026-12-30T16:00:42Z",
+      "qualified_at_utc": "2026-12-30T16:00:42Z",
+      "candidates": 20,
+      "okx_pairs": 13,
+      "cost_evaluable": 6,
+      "orders_enabled": false,
+      "selection": "ALL_20_RADAR_CANDIDATES_NO_BACKFILL"
     }
   ],
   "studies": [
@@ -6057,6 +6066,25 @@
       "entry_investment_usdt": "99.9999999851736",
       "net_sellable_qty": "1221.222425",
       "break_even_bid_rise_pct": 0.7502,
+      "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
+      "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
+      "contract_identity_proven": false,
+      "orders_enabled": false,
+      "executed_order": false,
+      "followups": []
+    },
+    {
+      "id": "memecoin-2|2026-12-30",
+      "coin_id": "memecoin-2",
+      "symbol": "MEME",
+      "pair": "MEME-USDT",
+      "quote": "USDT",
+      "entry_book_at_utc": "2026-12-30T16:00:56Z",
+      "entry_bid_usdt": "0.000394",
+      "entry_ask_usdt": "0.0003945",
+      "entry_investment_usdt": "99.9999740466",
+      "net_sellable_qty": "252726.4",
+      "break_even_bid_rise_pct": 0.7298,
       "fee_assumption": "BASE buy 10 bps; USDT sell 10 bps; stress 20 bps each side",
       "status": "HYPOTHETICAL_COST_STUDY_NO_FILL",
       "contract_identity_proven": false,
