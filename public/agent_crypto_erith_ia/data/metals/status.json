@@ -6,8 +6,8 @@
   "provider_name": "Gold API + Yahoo Finance Futures + BCE",
   "bridge_required": false,
   "public_page_mode": "github_actions_archive_reader",
-  "last_attempt_at": "2026-12-31T06:11:43.717Z",
-  "last_success_at": "2026-12-31T06:11:43.717Z",
+  "last_attempt_at": "2026-12-31T16:22:20.438Z",
+  "last_success_at": "2026-12-31T16:22:20.438Z",
   "last_error": "Yahoo intraday GC=F: Yahoo intraday GC=F: série absente | Yahoo intraday SI=F: Yahoo intraday SI=F: série absente | Yahoo intraday PL=F: Yahoo intraday PL=F: série absente | Yahoo intraday PA=F: Yahoo intraday PA=F: série absente | Yahoo intraday HG=F: Yahoo intraday HG=F: série absente",
   "assets_expected": 5,
   "assets_received": 5,
@@ -84,17 +84,17 @@
     "complete_24h": true,
     "file": "history/spot_48h.json",
     "snapshots": 6,
-    "oldest_at": "2026-12-29T12:27:42.268Z",
-    "newest_at": "2026-12-31T06:11:43.717Z",
-    "span_hours": 41.733736,
+    "oldest_at": "2026-12-29T22:14:18.443Z",
+    "newest_at": "2026-12-31T16:22:20.438Z",
+    "span_hours": 42.133888,
     "retention_hours": 48,
     "minimum_complete_hours": 20,
     "source_id": "gold_api"
   },
   "fx": {
     "pair": "USD/EUR",
-    "source_date": "2026-12-30",
-    "eur_per_usd": 0.9436633009342266
+    "source_date": "2026-12-31",
+    "eur_per_usd": 0.944733112895607
   },
   "fallback": {
     "last_valid_snapshot_preserved": false,
@@ -116,6 +116,6 @@
     "history_never_fabricated": true,
     "intraday_futures_and_current_spot_separated": true
   },
-  "updated_at": "2026-12-31T06:11:43.717Z",
+  "updated_at": "2026-12-31T16:22:20.438Z",
   "collector": "tools/collect_public_metals.py"
 }
