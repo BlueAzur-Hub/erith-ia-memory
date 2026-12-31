@@ -2109,6 +2109,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2026-12-31",
+      "date_utc": "2026-12-31",
+      "first_seen_at_utc": "2026-12-31T16:38:20.623Z",
+      "source_times_utc": [
+        "2026-12-31T16:23:36.041Z",
+        "2026-12-31T15:49:17.216Z"
+      ],
+      "universe_eligible": 335,
+      "policy_matches": 24,
+      "selected": [
+        {
+          "coin_id": "cow-protocol",
+          "symbol": "COW",
+          "source_at_utc": "2026-12-31T15:49:17.216Z",
+          "rank": 268,
+          "price_usd": 0.13772240274042874
+        },
+        {
+          "coin_id": "kamino",
+          "symbol": "KMNO",
+          "source_at_utc": "2026-12-31T16:23:36.041Z",
+          "rank": 187,
+          "price_usd": 0.02017282203590219
+        },
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "source_at_utc": "2026-12-31T16:23:36.041Z",
+          "rank": 82,
+          "price_usd": 0.07749040572935567
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -4631,6 +4666,20 @@
       "sha256": "bef47c43d6012ea1d7dfd009b1781e0b561b14fce836bbe0b4abfa4cbccf21b6",
       "recorded_at_utc": "2026-12-30T22:17:45.797Z",
       "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-30",
+      "file": "observations/2026-12-31T163820623Z--2026-12-30.json",
+      "sha256": "66d9def20f1650b9ded3041e7ee92352300d7e973c52375b96bc6794a444614f",
+      "recorded_at_utc": "2026-12-31T16:38:20.623Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-31",
+      "file": "observations/2026-12-31T163820623Z--2026-12-31.json",
+      "sha256": "010133ce4a2eca783e580934d7e6221853ef25f443fc4e661fa853a90a78f0b1",
+      "recorded_at_utc": "2026-12-31T16:38:20.623Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
 }
