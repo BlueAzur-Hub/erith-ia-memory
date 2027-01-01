@@ -2144,6 +2144,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2027-01-01",
+      "date_utc": "2027-01-01",
+      "first_seen_at_utc": "2027-01-01T01:30:43.834Z",
+      "source_times_utc": [
+        "2027-01-01T01:25:27.329Z",
+        "2027-01-01T00:43:56.089Z"
+      ],
+      "universe_eligible": 329,
+      "policy_matches": 7,
+      "selected": [
+        {
+          "coin_id": "wink",
+          "symbol": "WIN",
+          "source_at_utc": "2027-01-01T00:43:56.089Z",
+          "rank": 271,
+          "price_usd": 0.00008304869779616678
+        },
+        {
+          "coin_id": "cow-protocol",
+          "symbol": "COW",
+          "source_at_utc": "2027-01-01T00:43:56.089Z",
+          "rank": 270,
+          "price_usd": 0.1347122170921905
+        },
+        {
+          "coin_id": "kamino",
+          "symbol": "KMNO",
+          "source_at_utc": "2027-01-01T01:25:27.329Z",
+          "rank": 184,
+          "price_usd": 0.020514954117638255
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -4679,6 +4714,27 @@
       "file": "observations/2026-12-31T163820623Z--2026-12-31.json",
       "sha256": "010133ce4a2eca783e580934d7e6221853ef25f443fc4e661fa853a90a78f0b1",
       "recorded_at_utc": "2026-12-31T16:38:20.623Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
+    },
+    {
+      "cohort_id": "2026-12-30",
+      "file": "observations/2027-01-01T013043834Z--2026-12-30.json",
+      "sha256": "723b849a48f477316e950d824bc19c090959bc00ef0c1e33db7e2be2a21a344d",
+      "recorded_at_utc": "2027-01-01T01:30:43.834Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-31",
+      "file": "observations/2027-01-01T013043834Z--2026-12-31.json",
+      "sha256": "a6f26fbc8b71065405a19db2267f5cdbd442d5b22527ca68f8c4f4459ad9321c",
+      "recorded_at_utc": "2027-01-01T01:30:43.834Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2027-01-01",
+      "file": "observations/2027-01-01T013043834Z--2027-01-01.json",
+      "sha256": "c179d433e4aee56e5ddad34eeafaac396cecf29ed7fadaca3ea3e2f1760c51f5",
+      "recorded_at_utc": "2027-01-01T01:30:43.834Z",
       "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
