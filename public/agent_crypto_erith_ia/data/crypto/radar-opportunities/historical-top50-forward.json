@@ -1,7 +1,7 @@
 {
   "schema": "erith.radar.top50-retrospective-review.v1",
   "record_kind": "retrospective_descriptive_check_not_paper_trades",
-  "latest_archive_day_utc": "2027-01-01",
+  "latest_archive_day_utc": "2027-01-02",
   "archive_days_scanned": 60,
   "selection_scope": "Top50 historical daily snapshots only; separate criteria from prospective Top1000",
   "selection_filters": {
@@ -1079,9 +1079,9 @@
       "change7d_pct": 20.2443,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2027-01-01",
-      "observed_followup_at": "2027-01-01T08:27:12.299Z",
-      "observed_followup_price_usd": 1022.6930365286998,
-      "followup_change_pct": 27.58,
+      "observed_followup_at": "2027-01-01T23:43:41.880Z",
+      "observed_followup_price_usd": 995.0532305920343,
+      "followup_change_pct": 24.13,
       "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-25.jsonl",
       "followup_source_path": "data/history/2027-01-01.jsonl"
@@ -1096,9 +1096,9 @@
       "change7d_pct": 9.7718,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2027-01-01",
-      "observed_followup_at": "2027-01-01T08:27:12.299Z",
-      "observed_followup_price_usd": 401.46972895627755,
-      "followup_change_pct": -1.32,
+      "observed_followup_at": "2027-01-01T23:43:41.880Z",
+      "observed_followup_price_usd": 388.47465459403276,
+      "followup_change_pct": -4.51,
       "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-25.jsonl",
       "followup_source_path": "data/history/2027-01-01.jsonl"
@@ -1113,12 +1113,12 @@
       "change7d_pct": 5.2354,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2027-01-02",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2027-01-02T14:33:51.890Z",
+      "observed_followup_price_usd": 143.5025594641936,
+      "followup_change_pct": -22.4,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-26.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2027-01-02.jsonl"
     },
     {
       "id": "canton-network",
@@ -1130,12 +1130,12 @@
       "change7d_pct": 15.4462,
       "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
       "future_7d_date": "2027-01-02",
-      "observed_followup_at": null,
-      "observed_followup_price_usd": null,
-      "followup_change_pct": null,
-      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "observed_followup_at": "2027-01-02T14:33:51.890Z",
+      "observed_followup_price_usd": 0.09941584491925437,
+      "followup_change_pct": 9.36,
+      "followup_status": "OBSERVED_MARKET_SNAPSHOT",
       "source_path": "data/history/2026-12-26.jsonl",
-      "followup_source_path": null
+      "followup_source_path": "data/history/2027-01-02.jsonl"
     },
     {
       "id": "venice-token",
@@ -1322,6 +1322,40 @@
       "followup_change_pct": null,
       "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
       "source_path": "data/history/2026-12-31.jsonl",
+      "followup_source_path": null
+    },
+    {
+      "id": "quant-network",
+      "symbol": "QNT",
+      "rank": 43,
+      "observed_at": "2027-01-01T23:43:41.880Z",
+      "price_usd": 120.77322658039415,
+      "change24h_pct": 5.43528,
+      "change7d_pct": 0.0024,
+      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
+      "future_7d_date": "2027-01-08",
+      "observed_followup_at": null,
+      "observed_followup_price_usd": null,
+      "followup_change_pct": null,
+      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "source_path": "data/history/2027-01-01.jsonl",
+      "followup_source_path": null
+    },
+    {
+      "id": "venice-token",
+      "symbol": "VVV",
+      "rank": 42,
+      "observed_at": "2027-01-01T23:43:41.880Z",
+      "price_usd": 36.36024122494208,
+      "change24h_pct": 4.1655,
+      "change7d_pct": 13.1277,
+      "selection_rule": "TOP50_RETROSPECTIVE_MOMENTUM_WITH_EUR_VOLUME_AND_CAP_FILTER",
+      "future_7d_date": "2027-01-08",
+      "observed_followup_at": null,
+      "observed_followup_price_usd": null,
+      "followup_change_pct": null,
+      "followup_status": "FOLLOWUP_SNAPSHOT_MISSING",
+      "source_path": "data/history/2027-01-01.jsonl",
       "followup_source_path": null
     }
   ]
