@@ -2179,6 +2179,41 @@
         }
       ],
       "selection_frozen": true
+    },
+    {
+      "id": "2027-01-02",
+      "date_utc": "2027-01-02",
+      "first_seen_at_utc": "2027-01-02T06:55:20.321Z",
+      "source_times_utc": [
+        "2027-01-02T06:30:15.675Z",
+        "2027-01-02T06:02:32.273Z"
+      ],
+      "universe_eligible": 299,
+      "policy_matches": 3,
+      "selected": [
+        {
+          "coin_id": "spark-2",
+          "symbol": "SPK",
+          "source_at_utc": "2027-01-02T06:02:32.273Z",
+          "rank": 338,
+          "price_usd": 0.015452175244325596
+        },
+        {
+          "coin_id": "venice-token",
+          "symbol": "VVV",
+          "source_at_utc": "2027-01-02T06:30:15.675Z",
+          "rank": 42,
+          "price_usd": 36.20545342204378
+        },
+        {
+          "coin_id": "dgrid-ai",
+          "symbol": "DGAI",
+          "source_at_utc": "2027-01-02T06:30:15.675Z",
+          "rank": 188,
+          "price_usd": 0.7499901775430824
+        }
+      ],
+      "selection_frozen": true
     }
   ],
   "records": [
@@ -4771,6 +4806,27 @@
       "sha256": "174d139610d366d44c4ea7ad30c31d8bf5d318a36232e16afe0ee00c7d6fc101",
       "recorded_at_utc": "2027-01-01T22:23:42.833Z",
       "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2026-12-31",
+      "file": "observations/2027-01-02T065520321Z--2026-12-31.json",
+      "sha256": "a783042df1fcd964f6c1eee2646f7acd86391697865b225ebf65d798374e3a33",
+      "recorded_at_utc": "2027-01-02T06:55:20.321Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2027-01-01",
+      "file": "observations/2027-01-02T065520321Z--2027-01-01.json",
+      "sha256": "b96b0836f140f84439c2c2a165be71de003953b0212976b728363b71c0cebf04",
+      "recorded_at_utc": "2027-01-02T06:55:20.321Z",
+      "kind": "LATER_PUBLIC_BID"
+    },
+    {
+      "cohort_id": "2027-01-02",
+      "file": "observations/2027-01-02T065520321Z--2027-01-02.json",
+      "sha256": "e9f6237db108e96df679af19da9d71e07adaeb0e0910d24db82120572f63b877",
+      "recorded_at_utc": "2027-01-02T06:55:20.321Z",
+      "kind": "FIRST_PUBLIC_SCREEN"
     }
   ]
 }
